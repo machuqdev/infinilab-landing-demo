@@ -1,0 +1,216 @@
+{
+  "about": {
+    "eyebrow": "About",
+    "title": "Dedicated to delivering excellence",
+    "description": "Everyone has a story. Here is ours.",
+    "timeline": {
+      "item1": {
+        "title": "The Beginning: Engineered for Growth Since 2018.",
+        "description": "Infinilab began in 2018 when founders Howard and Hien engineered a custom e-commerce engine to conquer the dropshipping market. As demand for our technology surged, we pivoted to empower global merchants with high-conversion online stores and retail solutions. Today, we've evolved into an AI-first engineering hub scaling complex systems for 50+ partners worldwide."
+      },
+      "item2": {
+        "title": "Mission",
+        "description": "At Infinilab, we're on a mission to bring together the personal service of local IT providers with the power of a national network. We believe that's simpler than it sounds. Our offices offer high-touch IT services that clients love from highly experienced local team members."
+      },
+      "item3": {
+        "title": "We are global",
+        "description": "Our national network allows us to offer best-in-class services like dedicated vCIOs, specialized security and compliance advisory services, a 24/7 help desk, and more."
+      }
+    },
+    "whyUs": {
+      "eyebrow": "Why us",
+      "text": "We understand that business can be chaotic. That's where we come in. We're focused on adding some much-needed balance to the mix. We accomplish that by forging real partnerships with our clients. When you work with us, you're working with a team who understands your pain points and your goals. We'll help you find order in the midst of the chaos.",
+      "learnMore": "Learn more"
+    },
+    "coreValues": {
+      "badge": "Our core values",
+      "heading": "Our culture is built around five key attributes that differentiate us from our competition.",
+      "passionate": {
+        "title": "Passionate",
+        "description": "We are intensely enthusiastic about providing a superior experience."
+      },
+      "respectful": {
+        "title": "Respectful",
+        "description": "We are polite and kind to one another, even when it gets tough."
+      },
+      "ownership": {
+        "title": "Ownership",
+        "description": "We are empowered to do our jobs and work towards a common goal."
+      },
+      "collaborative": {
+        "title": "Collaborative",
+        "description": "We combine our talents across disciplines to create a seamless experience."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "We hold every deliverable to an enterprise-grade standard, every time."
+      }
+    },
+    "teamBlurb": {
+      "title": "A team built on experience",
+      "description": "We're continuing to build our network nationally, bringing together a vibrant team with best-in-class service and technical skills alike. With more than 30 employees, our team is growing fast.",
+      "cta": "Meet the team"
+    },
+    "betterTogether": {
+      "title": "Better together",
+      "paragraph1": "We know that work is important, but so is play! We respect all of our partnerships, and we make every effort to engage in fun ways that solve critical problems and leave a smile on your face at the same time.",
+      "paragraph2": "We love our job and love helping our clients. Life is just too short to not enjoy every minute!",
+      "cta": "Get in touch"
+    }
+  },
+  "careers": {
+    "hero": {
+      "eyebrow": "Careers",
+      "title": "Shape the Future of AI Engineering.",
+      "description": "Join a dynamic team of innovators who are redefining IT services. Build your career at the speed of AI."
+    },
+    "peopleFirst": {
+      "badge": "People First",
+      "text": "At Infinilab, your growth is our engine. We believe that when we prioritize team happiness, work-life balance, and continuous AI-driven learning, everyone wins. We don't just \"hire developers\"; we empower product-thinkers to lead the next wave of global digital transformation."
+    },
+    "launchpad": {
+      "title": "Infinilab is Your Launchpad.",
+      "paragraph1": "We are a fast-growing hub serving elite clients across the VN, US, Australia, UK, and Europe. Even as we scale, we keep our spirit agile. You'll work in small, AI-accelerated squads where your voice matters every day. Whether you're an intern or a senior specialist, there is a clear path for you to become a core leader in our engineering ecosystem.",
+      "paragraph2": "Even as we grow, we're keeping it small. You'll work in smaller, fast-paced teams—making a difference to our clients and our company, every day. When you're ready to grow your career, we have a place for you at Infinilab."
+    },
+    "benefits": {
+      "badge": "Benefits",
+      "title": "Best-in-class benefits",
+      "items": {
+        "salary": {
+          "title": "13th Month Salary & Performance Bonuses",
+          "description": "A standard 13th-month salary plus competitive project-based bonuses. Great work is always rewarded at Infinilab."
+        },
+        "healthcare": {
+          "title": "Premium Healthcare",
+          "description": "Comprehensive social, health, and unemployment insurance, plus private health insurance packages (Bao Viet/PVI) for you and your family."
+        },
+        "flexible": {
+          "title": "Flexible Work & Leaves",
+          "description": "12-14 days of paid annual leave plus additional seniority days. Flexible timekeeping and remote work options to help you stay productive on your terms."
+        },
+        "training": {
+          "title": "AI Training & Certifications",
+          "description": "We invest in your brain. Full reimbursement for professional certifications (AWS, Azure, Google Cloud) and access to our internal AI training workshops."
+        },
+        "equipment": {
+          "title": "Modern Tech & Equipment",
+          "description": "Work with the latest tools and high-performance hardware (MacBooks/Laptops) to support our AI-accelerated development workflows."
+        },
+        "referral": {
+          "title": "Referral Rewards",
+          "description": "A lucrative referral program for bringing top talent into our team. Help us grow and earn significant recruitment bonuses."
+        },
+        "trips": {
+          "title": "Yearly Trips & Fun Events",
+          "description": "Annual company retreats, quarterly team-building activities, and weekly “Happy Hour” gatherings to recharge and connect."
+        },
+        "workplace": {
+          "title": "Vibrant Workplace",
+          "description": "A modern, open-office space in Hanoi with free snacks, coffee, and a culture of transparency where there is no gap between managers and staff."
+        }
+      }
+    },
+    "onboarding": {
+      "title": "Come on board! Learn more about INFINILAB",
+      "description": "Infinilab is a global engineering hub for high-growth organizations worldwide. Discover who we are and why we're different. Let's build the future together.",
+      "cta": "Learn about company"
+    }
+  },
+  "team": {
+    "hero": {
+      "eyebrow": "Infinilab Team",
+      "title": "The Minds Behind the Innovation.",
+      "description": "High-performance delivery backed by a product-first mindset."
+    },
+    "intro": "We empower product-thinkers, not just developers. By staying at the bleeding edge of AI and emerging tech, our team ensures your business wins with the fastest, most scalable solutions in the market. We invest in elite talent to guarantee enterprise-grade excellence for every partner.",
+    "leadershipHeading": "Meet the leadership team",
+    "membersHeading": "Meet some of our 30+ team members",
+    "location": "Cau Giay, Hanoi, Vietnam",
+    "hiringBadge": "We are hiring",
+    "expertise": {
+      "title": "Our Expertise. Your Growth.",
+      "description": "Leverage our team's deep industry knowledge and AI-accelerated workflows. Whether you need a dedicated Offshore Development Center (ODC) or a custom AI build, we integrate seamlessly into your team to tackle your toughest challenges.",
+      "cta": "Get in touch"
+    }
+  },
+  "leadership": {
+    "viewMore": "View more",
+    "viewLess": "View less",
+    "members": {
+      "hien": {
+        "name": "Hien Nguyen",
+        "role": "CEO",
+        "bio": "Mr. Hien Nguyen is the CEO of Infinilab, bringing nearly a decade of experience in technology and digital transformation. With a strong academic background in both Economics and Information Technology, he combines business strategy with deep technical understanding to build practical and scalable technology solutions."
+      },
+      "huy": {
+        "name": "Huy Le",
+        "role": "COO",
+        "bio": "Mr. Huy Le is an experienced Information Technology professional with nearly a decade of experience working in the technology sector. Throughout his career, he has contributed to various large enterprises in Vietnam, specializing in business analysis and technology consulting to help organizations design and implement effective digital solutions."
+      },
+      "howard": {
+        "name": "Howard Pham",
+        "role": "Chief Technology Officer (CTO)",
+        "bio": "Mr. Howard Pham is the Chief Technology Officer at Infinilab, bringing nearly a decade of experience in software engineering and product development. Throughout his career, he has worked with both leading technology companies in Vietnam and emerging startups, contributing to the development of scalable and innovative digital products."
+      },
+      "liam": {
+        "name": "Liam Nguyen",
+        "role": "Head of Partnerships",
+        "bio": "Mr. Liam Nguyen is the Head of Partnerships at Infinilab, bringing over five years of experience in marketing, community building, and strategic partnerships. He has worked closely with organizations both in Vietnam and internationally to develop collaborative initiatives and expand technology ecosystems."
+      }
+    }
+  },
+  "teamMembers": {
+    "showMore": "Show {count} more team members",
+    "showLess": "Show less",
+    "roles": {
+      "duc": "Chief Advisor – Securities Manager at Techcombank",
+      "viet": "Senior Mobile Developer",
+      "thanh": "Senior SE",
+      "kid": "Senior Mobile Developer",
+      "duy": "Senior SE – DevOps",
+      "leo": "Senior SE",
+      "dung": "Senior SE, Blockchain Developer",
+      "trinh": "AI Researcher, Royal Holloway London",
+      "linh": "Business Analyst",
+      "thuy": "HR Manager"
+    }
+  },
+  "whyUs": {
+    "hero": {
+      "eyebrow": "Why us",
+      "title": "Empowering Global Growth with AI-First Engineering.",
+      "description": "Innovation is our story. Excellence is our standard."
+    },
+    "intro": "Driven by a passion for technical breakthroughs, we combine years of seasoned expertise with AI-accelerated workflows to deliver high-impact custom solutions. We don't just build software; we engineer your competitive advantage—every single time.",
+    "pillars": {
+      "people": {
+        "title": "People: The Best Minds, AI-Enhanced.",
+        "description": "You deserve elite talent. Our team consists of highly skilled engineers who master the latest tech stacks and AI tools. We blend youthful energy with enterprise-grade expertise to ensure your project is handled by specialists who understand global standards."
+      },
+      "purpose": {
+        "title": "Purpose: Innovation with Intent.",
+        "description": "Your growth is our mission. We simplify complex architectures and optimize your costs by staying at the bleeding edge of AI and emerging tech. We are technical visionaries dedicated to future-proofing your business in a rapidly changing digital world."
+      },
+      "process": {
+        "title": "Process: AI-Accelerated Agility.",
+        "description": "It's not just what we build, but how fast and precisely we do it. Our AI-enhanced Agile Factory compresses development cycles by 40%, ensuring consistent, high-quality results and strict global compliance (ISO/GDPR) for every deployment."
+      }
+    },
+    "howWeDoIt": {
+      "title": "How we do it",
+      "paragraph1": "We don't just execute; we lead. By acting as your Strategic Technology Partner, we align modern tech stacks with your specific business goals.",
+      "paragraph2": "We blend technical mastery with commercial insight to build scalable, cloud-native ecosystems that grow as you grow. Our stability and long-term vision empower you to unleash the full transformative power of technology.",
+      "cta": "Explore our services"
+    },
+    "impact": {
+      "badge": "Our impact",
+      "heading": "Engineered for Growth: We boost your revenue, eliminate operational bottlenecks through AI automation, and maximize your ROI with precision engineering.",
+      "cta": "Schedule a Free Consultation"
+    },
+    "management": {
+      "title": "Executive Management",
+      "cta": "Explore our team"
+    }
+  }
+}

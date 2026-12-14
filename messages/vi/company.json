@@ -1,0 +1,216 @@
+{
+  "about": {
+    "eyebrow": "Về chúng tôi",
+    "title": "Tận tâm kiến tạo sự xuất sắc",
+    "description": "Mỗi doanh nghiệp đều có một câu chuyện. Đây là câu chuyện của chúng tôi.",
+    "timeline": {
+      "item1": {
+        "title": "Khởi đầu: Thiết kế để bứt phá từ năm 2018.",
+        "description": "Infinilab khởi đầu từ năm 2018 khi hai nhà sáng lập Howard và Hiển xây dựng nền tảng thương mại điện tử chuyên biệt để khai phá thị trường dropshipping. Khi nhu cầu công nghệ bùng nổ, chúng tôi chuyển hướng hỗ trợ các nhà bán hàng toàn cầu với giải pháp bán lẻ và cửa hàng trực tuyến tỷ lệ chuyển đổi cao. Ngày nay, chúng tôi đã phát triển thành trung tâm công nghệ AI-first quy mô lớn cho hơn 50 đối tác trên khắp thế giới."
+      },
+      "item2": {
+        "title": "Sứ mệnh",
+        "description": "Tại Infinilab, sứ mệnh của chúng tôi là kết hợp dịch vụ chăm sóc tận tâm của các chuyên gia công nghệ địa phương với sức mạnh mạng lưới kỹ thuật toàn diện. Chúng tôi mang đến dịch vụ IT cá nhân hóa cao cấp từ những chuyên gia giàu kinh nghiệm mà khách hàng hoàn toàn tin cậy."
+      },
+      "item3": {
+        "title": "Tầm nhìn toàn cầu",
+        "description": "Mạng lưới kỹ thuật của chúng tôi cung cấp các dịch vụ hàng đầu như Giám đốc Công nghệ ảo (vCIO), tư vấn tuân thủ và bảo mật chuyên sâu, trung tâm hỗ trợ 24/7 và nhiều hơn thế nữa."
+      }
+    },
+    "whyUs": {
+      "eyebrow": "Vì sao chọn chúng tôi",
+      "text": "Chúng tôi thấu hiểu môi trường kinh doanh có thể rất nhiều biến động. Đó là lý do Infinilab đồng hành cùng bạn. Chúng tôi tập trung mang lại sự cân bằng cần thiết thông qua việc xây dựng mối quan hệ đối tác thực thụ. Làm việc với chúng tôi, bạn có được một đội ngũ thấu hiểu trọn vẹn mục tiêu và thách thức của bạn, giúp biến phức tạp thành trật tự và hiệu quả.",
+      "learnMore": "Tìm hiểu thêm"
+    },
+    "coreValues": {
+      "badge": "Giá trị cốt lõi",
+      "heading": "Văn hóa của chúng tôi được định hình từ 5 giá trị cốt lõi tạo nên sự khác biệt vượt trội.",
+      "passionate": {
+        "title": "Đam mê",
+        "description": "Luôn cháy hết mình để mang lại trải nghiệm vượt trội cho đối tác."
+      },
+      "respectful": {
+        "title": "Tôn trọng",
+        "description": "Lịch sự, chân thành và thấu hiểu lẫn nhau ngay cả trong những thời điểm khó khăn nhất."
+      },
+      "ownership": {
+        "title": "Trách nhiệm làm chủ",
+        "description": "Chủ động trong công việc và cùng hướng tới mục tiêu chung với tinh thần trách nhiệm cao nhất."
+      },
+      "collaborative": {
+        "title": "Hợp tác đa ngành",
+        "description": "Kết hợp tài năng đa lĩnh vực để tạo nên trải nghiệm sản phẩm liền mạch và tối ưu."
+      },
+      "excellence": {
+        "title": "Chất lượng chuẩn mực",
+        "description": "Đặt tiêu chuẩn doanh nghiệp quốc tế vào từng dòng code và sản phẩm bàn giao."
+      }
+    },
+    "teamBlurb": {
+      "title": "Đội ngũ xây dựng trên nền tảng kinh nghiệm",
+      "description": "Chúng tôi không ngừng mở rộng mạng lưới kỹ thuật, quy tụ đội ngũ nhân sự tài năng với kỹ năng chuyên môn xuất sắc và dịch vụ chuẩn mực. Với hơn 30 thành viên, Infinilab đang phát triển vô cùng mạnh mẽ.",
+      "cta": "Gặp gỡ đội ngũ"
+    },
+    "betterTogether": {
+      "title": "Cùng nhau bứt phá",
+      "paragraph1": "Công việc rất quan trọng, nhưng niềm vui cũng vậy! Chúng tôi trân trọng mọi đối tác và luôn nỗ lực tạo nên phong cách làm việc tràn đầy năng lượng, giải quyết các bài toán hóc búa nhưng vẫn giữ nụ cười trên môi.",
+      "paragraph2": "Chúng tôi yêu công việc của mình và đam mê giúp khách hàng thành công. Cuộc sống quá ngắn để không tận hưởng từng phút giây!",
+      "cta": "Liên hệ với chúng tôi"
+    }
+  },
+  "careers": {
+    "hero": {
+      "eyebrow": "Tuyển dụng",
+      "title": "Định hình tương lai kỹ thuật cùng AI.",
+      "description": "Gia nhập đội ngũ đổi mới sáng tạo năng động đang tái định nghĩa dịch vụ công nghệ. Phát triển sự nghiệp vượt bậc với tốc độ của AI."
+    },
+    "peopleFirst": {
+      "badge": "Con người là số 1",
+      "text": "Tại Infinilab, sự phát triển của bạn là động lực của chúng tôi. Chúng tôi tin rằng khi ưu tiên niềm vui của đội ngũ, sự cân bằng cuộc sống - công việc và học hỏi AI liên tục, tất cả mọi người đều chiến thắng. Chúng tôi không chỉ \"tuyển lập trình viên\"; chúng tôi trao quyền cho những người có tư duy sản phẩm dẫn đầu làn sóng chuyển đổi số toàn cầu."
+    },
+    "launchpad": {
+      "title": "Infinilab là bệ phóng của bạn.",
+      "paragraph1": "Chúng tôi là trung tâm kỹ thuật phát triển nhanh phục vụ các khách hàng hàng đầu tại Việt Nam, Mỹ, Úc, Anh và Châu Âu. Dù quy mô ngày càng mở rộng, chúng tôi luôn giữ tinh thần linh hoạt và tinh gọn. Bạn sẽ làm việc trong các nhóm nhỏ ứng dụng AI tốc độ cao, nơi tiếng nói của bạn được lắng nghe mỗi ngày.",
+      "paragraph2": "Dù quy mô phát triển, chúng tôi vẫn duy trì văn hóa gần gũi và gắn kết. Bạn sẽ làm việc trong những đội ngũ nhịp độ nhanh, tạo ra ảnh hưởng thực sự cho khách hàng và công ty mỗi ngày. Khi bạn sẵn sàng bứt phá sự nghiệp, Infinilab luôn có vị trí xứng đáng dành cho bạn."
+    },
+    "benefits": {
+      "badge": "Phúc lợi",
+      "title": "Chế độ đãi ngộ hàng đầu",
+      "items": {
+        "salary": {
+          "title": "Lương tháng 13 & Thưởng hiệu suất",
+          "description": "Lương tháng 13 đảm bảo cùng các khoản thưởng dự án hấp dẫn. Đóng góp xuất sắc luôn được ghi nhận xứng đáng tại Infinilab."
+        },
+        "healthcare": {
+          "title": "Chăm sóc sức khỏe toàn diện",
+          "description": "Đầy đủ bảo hiểm xã hội, y tế, thất nghiệp theo luật định cùng gói bảo hiểm sức khỏe cao cấp (Bảo Việt / PVI) cho bạn và gia đình."
+        },
+        "flexible": {
+          "title": "Linh hoạt thời gian & Nghỉ phép",
+          "description": "12-14 ngày nghỉ phép có lương mỗi năm cùng ngày phép thâm niên. Thời gian làm việc linh hoạt và hỗ trợ làm việc từ xa giúp bạn tối ưu hiệu suất."
+        },
+        "training": {
+          "title": "Đào tạo AI & Chứng chỉ quốc tế",
+          "description": "Chúng tôi đầu tư cho sự phát triển của bạn. Hoàn trả 100% chi phí thi chứng chỉ quốc tế (AWS, Azure, GCP) và tham gia các hội thảo AI nội bộ chuyên sâu."
+        },
+        "equipment": {
+          "title": "Trang thiết bị hiện đại",
+          "description": "Cung cấp thiết bị phần cứng mạnh mẽ (MacBook / Laptop hiệu năng cao) phục vụ quy trình phát triển tăng tốc bằng AI."
+        },
+        "referral": {
+          "title": "Thưởng giới thiệu nhân tài",
+          "description": "Chương trình thưởng giới thiệu ứng viên hấp dẫn khi bạn giúp kết nối nhân tài gia nhập đội ngũ."
+        },
+        "trips": {
+          "title": "Du lịch hàng năm & Sự kiện gắn kết",
+          "description": "Company trip hàng năm, teambuilding định kỳ hàng quý và “Happy Hour” hàng tuần để nạp lại năng lượng và gắn kết đồng đội."
+        },
+        "workplace": {
+          "title": "Môi trường làm việc mở & Năng động",
+          "description": "Không gian văn phòng hiện đại tại Cầu Giấy, Hà Nội với trà, cà phê, đồ ăn nhẹ miễn phí cùng văn hóa minh bạch, không khoảng cách cấp bậc."
+        }
+      }
+    },
+    "onboarding": {
+      "title": "Gia nhập cùng chúng tôi! Tìm hiểu thêm về INFINILAB",
+      "description": "Infinilab là trung tâm kỹ thuật công nghệ toàn cầu cho các tổ chức tăng trưởng cao. Khám phá bản sắc của chúng tôi và cùng nhau xây dựng tương lai.",
+      "cta": "Tìm hiểu về công ty"
+    }
+  },
+  "team": {
+    "hero": {
+      "eyebrow": "Đội ngũ Infinilab",
+      "title": "Những bộ óc phía sau sự đổi mới.",
+      "description": "Năng lực thực thi vượt trội trên nền tảng tư duy sản phẩm xuất sắc."
+    },
+    "intro": "Chúng tôi trao quyền cho những người có tư duy sản phẩm, không đơn thuần chỉ là lập trình viên. Bằng việc tiên phong ứng dụng AI và công nghệ mới, đội ngũ của chúng tôi đảm bảo mang lại giải pháp tốc độ và khả năng mở rộng hàng đầu thị trường, cam kết chất lượng doanh nghiệp cho từng đối tác.",
+    "leadershipHeading": "Ban lãnh đạo",
+    "membersHeading": "Gặp gỡ hơn 30 thành viên tài năng",
+    "location": "Cầu Giấy, Hà Nội, Việt Nam",
+    "hiringBadge": "Chúng tôi đang tuyển dụng",
+    "expertise": {
+      "title": "Chuyên môn của chúng tôi. Tăng trưởng của bạn.",
+      "description": "Tận dụng sự am hiểu ngành sâu sắc và quy trình tăng tốc bằng AI của chúng tôi. Dù bạn cần một trung tâm phát triển phần mềm chuyên trách (ODC) hay giải pháp AI tuỳ biến, chúng tôi tích hợp liền mạch vào đội ngũ của bạn để giải quyết các bài toán khó khăn nhất.",
+      "cta": "Liên hệ hợp tác"
+    }
+  },
+  "leadership": {
+    "viewMore": "Xem thêm",
+    "viewLess": "Thu gọn",
+    "members": {
+      "hien": {
+        "name": "Hiển Nguyễn",
+        "role": "CEO (Tổng Giám Đốc)",
+        "bio": "Anh Hiển Nguyễn là CEO của Infinilab với gần 10 năm kinh nghiệm trong lĩnh vực công nghệ và chuyển đổi số. Nền tảng học thuật vững chắc về cả Kinh tế và Công nghệ thông tin giúp anh kết hợp chiến lược kinh doanh nhạy bén với am hiểu kỹ thuật sâu rộng để xây dựng các giải pháp công nghệ quy mô và thực tiễn."
+      },
+      "huy": {
+        "name": "Huy Lê",
+        "role": "COO (Giám Đốc Vận Hành)",
+        "bio": "Anh Huy Lê là chuyên gia CNTT giàu kinh nghiệm với gần một thập kỷ hoạt động trong ngành. Anh từng đóng góp vào nhiều tập đoàn lớn tại Việt Nam, chuyên sâu về phân tích nghiệp vụ (BA) và tư vấn công nghệ, giúp các tổ chức thiết kế và triển khai giải pháp số hiệu quả."
+      },
+      "howard": {
+        "name": "Howard Phạm",
+        "role": "CTO (Giám Đốc Công Nghệ)",
+        "bio": "Anh Howard Phạm là Giám đốc Công nghệ tại Infinilab, mang đến gần 10 năm kinh nghiệm trong kỹ thuật phần mềm và phát triển sản phẩm. Anh từng làm việc tại các công ty công nghệ hàng đầu Việt Nam cũng như các startup triển vọng, xây dựng các sản phẩm số sáng tạo với khả năng mở rộng cao."
+      },
+      "liam": {
+        "name": "Liam Nguyễn",
+        "role": "Head of Partnerships (Trưởng Ban Hợp Tác)",
+        "bio": "Anh Liam Nguyễn là Trưởng ban Hợp tác Chiến lược tại Infinilab với hơn 5 năm kinh nghiệm trong marketing, phát triển cộng đồng và quan hệ đối tác. Anh làm việc chặt chẽ với các tổ chức trong nước và quốc tế để triển khai các sáng kiến hợp tác và mở rộng hệ sinh thái công nghệ."
+      }
+    }
+  },
+  "teamMembers": {
+    "showMore": "Xem thêm {count} thành viên khác",
+    "showLess": "Thu gọn",
+    "roles": {
+      "duc": "Cố vấn cấp cao – Quản lý Chứng khoán tại Techcombank",
+      "viet": "Senior Mobile Developer",
+      "thanh": "Senior Software Engineer",
+      "kid": "Senior Mobile Developer",
+      "duy": "Senior SE – DevOps Engineer",
+      "leo": "Senior Software Engineer",
+      "dung": "Senior SE – Blockchain Developer",
+      "trinh": "Nghiên cứu sinh AI, Royal Holloway London",
+      "linh": "Chuyên viên Phân tích Nghiệp vụ (BA)",
+      "thuy": "Trưởng phòng Nhân sự (HRM)"
+    }
+  },
+  "whyUs": {
+    "hero": {
+      "eyebrow": "Vì sao chọn chúng tôi",
+      "title": "Thúc đẩy tăng trưởng toàn cầu với kỹ thuật AI-First.",
+      "description": "Đổi mới sáng tạo là câu chuyện của chúng tôi. Xuất sắc là tiêu chuẩn của chúng tôi."
+    },
+    "intro": "Được thúc đẩy bởi niềm đam mê với những đột phá kỹ thuật, chúng tôi kết hợp nhiều năm kinh nghiệm chuyên môn với quy trình tăng tốc bằng AI để mang lại các giải pháp tùy biến đột phá. Chúng tôi không chỉ viết phần mềm; chúng tôi xây dựng lợi thế cạnh tranh bền vững cho bạn.",
+    "pillars": {
+      "people": {
+        "title": "Con người: Tinh hoa công nghệ, tăng cường bằng AI.",
+        "description": "Bạn xứng đáng có được những nhân tài xuất sắc nhất. Đội ngũ kỹ sư của chúng tôi làm chủ các tech stack tiên tiến và công cụ AI mới nhất, kết hợp năng lượng sáng tạo trẻ trung với chuẩn mực doanh nghiệp quốc tế."
+      },
+      "purpose": {
+        "title": "Mục tiêu: Đổi mới sáng tạo có định hướng.",
+        "description": "Sự tăng trưởng của bạn là sứ mệnh của chúng tôi. Chúng tôi đơn giản hóa các kiến trúc phức tạp và tối ưu chi phí bằng việc luôn đi đầu trong làn sóng AI và công nghệ mới nổi để bảo đảm tương lai cho doanh nghiệp của bạn."
+      },
+      "process": {
+        "title": "Quy trình: Linh hoạt và tăng tốc với AI.",
+        "description": "Không chỉ là sản phẩm tạo ra, mà còn là tốc độ và độ chính xác. Quy trình Agile Factory tăng cường AI của chúng tôi rút ngắn 40% thời gian phát triển, bảo đảm chất lượng đồng nhất và tuân thủ nghiêm ngặt chuẩn quốc tế (ISO/GDPR)."
+      }
+    },
+    "howWeDoIt": {
+      "title": "Phương thức chúng tôi thực hiện",
+      "paragraph1": "Chúng tôi không chỉ là người thực thi; chúng tôi dẫn dắt. Với vai trò là Đối tác Công nghệ Chiến lược, chúng tôi liên kết các nền tảng công nghệ hiện đại với mục tiêu kinh doanh cụ thể của bạn.",
+      "paragraph2": "Chúng tôi kết hợp sự am hiểu kỹ thuật sâu sắc với tư duy thương mại để xây dựng các hệ sinh thái cloud-native quy mô lớn. Tầm nhìn dài hạn và sự vững vàng của chúng tôi giúp bạn khai phóng toàn bộ sức mạnh chuyển đổi số.",
+      "cta": "Khám phá dịch vụ của chúng tôi"
+    },
+    "impact": {
+      "badge": "Tác động thực tế",
+      "heading": "Thiết kế để tăng trưởng: Tăng doanh thu, loại bỏ tắc nghẽn vận hành qua tự động hóa AI và tối đa hóa ROI với kỹ thuật chính xác cao.",
+      "cta": "Đặt lịch tư vấn miễn phí"
+    },
+    "management": {
+      "title": "Ban điều hành",
+      "cta": "Khám phá đội ngũ của chúng tôi"
+    }
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "items": {
+    "aiAutomation": {
+      "title": "AI & Tự động hóa thông minh",
+      "description": "Vượt xa những khái niệm trừu tượng. Chúng tôi phát triển phân tích dự đoán, Agentic AI và các bot thông minh giải quyết triệt để các nút thắt vận hành thực tế."
+    },
+    "blockchain": {
+      "title": "Blockchain & Web3",
+      "description": "Dẫn đầu làn sóng phi tập trung. Hợp đồng thông minh an toàn, sàn giao dịch phi tập trung và chợ NFT được tối ưu cho kỷ nguyên tài chính số tiếp theo."
+    },
+    "webApp": {
+      "title": "Phát triển Ứng dụng Web",
+      "description": "Xây dựng các nền tảng web mạnh mẽ và mở rộng không giới hạn. Chúng tôi ứng dụng quy trình AI để hiện thực hóa các luồng nghiệp vụ phức tạp với độ chính xác cao và tốc độ vượt trội."
+    },
+    "hrm": {
+      "title": "Hệ Sinh Thái HRM & Tuyển Dụng Doanh Nghiệp",
+      "description": "Hệ điều hành nhân sự toàn diện: Tuyển dụng AI, backend NestJS, Slash Admin dashboard và ứng dụng di động React Native."
+    },
+    "gameDevelopment": {
+      "title": "Phát triển Game",
+      "description": "Trải nghiệm đa nền tảng hiệu năng cao. Tối ưu quy trình sản xuất đồ họa bằng AI và sử dụng các engine hiện đại (Unity/Unreal) để phát triển game từ đầu."
+    },
+    "mobileApp": {
+      "title": "Phát triển Ứng dụng Di động",
+      "description": "Trải nghiệm native và cross-platform (Flutter/React Native) mượt mà. Chúng tôi tạo ra các ứng dụng gắn kết người dùng cao, vận hành ổn định trên toàn cầu."
+    },
+    "startupHub": {
+      "title": "Bệ phóng Đổi mới Startup",
+      "description": "Khởi nghiệp cần nhiều hơn là chỉ những dòng mã—bạn cần động lực bứt phá. Chúng tôi không chỉ xây dựng MVP mà còn thiết lập nền móng vững chắc để nhân rộng quy mô."
+    },
+    "ecommerce": {
+      "title": "Thương mại điện tử",
+      "description": "Xây dựng các cửa hàng trực tuyến và sàn thương mại điện tử tỷ lệ chuyển đổi cao, thúc đẩy doanh số và mức độ gắn kết của khách hàng."
+    },
+    "iot": {
+      "title": "Internet Vạn Vật (IoT)",
+      "description": "Kết nối, giám sát và điều khiển các thiết bị thông minh với nền tảng IoT an toàn và mở rộng linh hoạt."
+    },
+    "readyLaunch": {
+      "title": "Giải pháp Sẵn sàng Triển khai",
+      "description": "Các giải pháp đóng gói sẵn sàng triển khai giúp rút ngắn thời gian ra mắt thị trường và tiết kiệm chi phí phát triển."
+    }
+  },
+  "overview": {
+    "hero": {
+      "title": "Dịch Vụ & Giải Pháp",
+      "subtitle": "GIẢI PHÁP",
+      "description": "Mở rộng tầm nhìn của bạn với kỹ thuật công nghệ tăng tốc bởi AI.",
+      "ctaText": "Nhận tư vấn miễn phí"
+    },
+    "intro": {
+      "text": "Vượt xa dịch vụ IT thông thường, chúng tôi là động cơ công nghệ chiến lược của bạn. Infinilab kết hợp sự linh hoạt trẻ trung với chuyên môn dày dặn để mang đến các giải pháp phần mềm, blockchain và AI sẵn sàng cho tương lai, biến các thách thức phức tạp thành lợi thế dẫn đầu thị trường —",
+      "highlight": "nhanh hơn 40%",
+      "tail": "so với các đơn vị truyền thống."
+    },
+    "why": {
+      "title": "Vì sao giải pháp của chúng tôi tạo nên khác biệt",
+      "description": "Trong khi nhiều đơn vị loay hoay với các dịch vụ manh mún, chúng tôi cung cấp một hệ sinh thái công nghệ thống nhất. Từ các nền tảng white-label sẵn sàng triển khai đến hệ thống doanh nghiệp tuỳ biến, chúng tôi giải quyết triệt để các nút thắt kiến trúc mà các agency thông thường bỏ lỡ. Chúng tôi không chỉ 'sửa' sự cố IT; chúng tôi kiến tạo lợi thế cạnh tranh cho bạn.",
+      "item1": {
+        "label": "Hiệu suất đột phá với AI bản địa:",
+        "description": "Chúng tôi áp dụng các quy trình phát triển dựa trên AI nội bộ để rút ngắn chu kỳ dự án và tối đa hóa ROI cho bạn."
+      },
+      "item2": {
+        "label": "Lợi thế sẵn sàng triển khai ngay:",
+        "description": "Đưa các nền tảng đã kiểm chứng cho Logistics, EdTech và Fintech vào hoạt động trong vài tuần, thay vì nhiều tháng."
+      },
+      "item3": {
+        "label": "Độ chính xác chuẩn doanh nghiệp:",
+        "description": "Chuẩn mực quốc tế ISO/GDPR được thực thi bởi đội ngũ với hơn 5 năm kinh nghiệm thực chiến tại các thị trường VN, Nhật Bản, Mỹ, Anh, Úc."
+      }
+    },
+    "edge": {
+      "title": "Lợi thế Infinilab: Tốc độ của AI. Chuẩn mực Doanh nghiệp.",
+      "description": "Đạt được vị thế dẫn đầu thị trường với kỹ thuật phần mềm tăng tốc bằng AI. Chúng tôi kết hợp sự đổi mới sáng tạo với kinh nghiệm vững vàng để bàn giao các giải pháp hiệu năng cao nhanh hơn 40%, đảm bảo chất lượng vượt trội và tuân thủ các tiêu chuẩn quốc tế nghiêm ngặt.",
+      "cta": "Liên hệ ngay"
+    }
+  },
+  "shell": {
+    "defaultSubtitle": "GIẢI PHÁP",
+    "defaultDescription": "Tại sao phải thuê một nhân sự IT nội bộ khi bạn có thể có cả một đội ngũ chuyên gia công nghệ với chi phí tối ưu hơn rất nhiều?",
+    "ctaConsultation": "Nhận tư vấn miễn phí",
+    "selectedProjects": "Dự án tiêu biểu",
+    "viewAllCaseStudies": "Xem tất cả Case Studies →"
+  },
+  "pages": {
+    "aiAutomation": {
+      "title": "AI & Tự động hóa thông minh",
+      "description": "Mở rộng quy mô doanh nghiệp với Agentic AI và Tự động hóa Thông minh từ Infinilab. Thay thế chi phí vận hành IT đắt đỏ bằng Lực lượng Lao động Kỹ thuật số 24/7, kiến trúc RAG tùy biến và hệ sinh thái AI bảo mật nội bộ.",
+      "benefitsTitle": "Lợi thế Chiến lược của Tự động hóa Thông minh cùng Infinilab",
+      "benefitsDescription": "Doanh nghiệp của bạn vẫn đang phụ thuộc vào các quy trình thủ công làm chậm tốc độ tăng trưởng? Nếu các quy trình cũ kỹ đang tiêu tốn nguồn lực, các giải pháp AI của Infinilab sẽ tái định hình năng lực vận hành. Một đối tác tự động hóa thông minh mang lại cho bạn:",
+      "benefits": {
+        "item1": {
+          "title": "Tự động hóa tác vụ phức tạp",
+          "description": "Giải phóng nhân sự khỏi các công việc lặp lại bằng việc triển khai các Tác nhân Tự trị (Autonomous Agents) và quy trình đa bước có khả năng suy luận, hành động và thích ứng với nghiệp vụ của bạn."
+        },
+        "item2": {
+          "title": "Ra quyết định dựa trên dữ liệu",
+          "description": "Biến dữ liệu thô thành hiểu biết sâu sắc có thể hành động. Các mô hình AI phân tích tín hiệu thị trường và cảm xúc mạng xã hội theo thời gian thực để dự báo nhu cầu và tối ưu chiến lược."
+        },
+        "item3": {
+          "title": "Mở rộng hiệu quả chi phí",
+          "description": "Tăng quy mô sản lượng mà không cần tăng tương ứng nhân sự. Hệ thống của chúng tôi mang lại ROI trung bình 6.8x trong vòng 14 tháng, giúp doanh thu tăng trưởng trong khi chi phí vận hành giữ nguyên."
+        },
+        "item4": {
+          "title": "Hạ tầng vững bền cho tương lai",
+          "description": "Bảo vệ dữ liệu độc quyền của bạn trong các hệ sinh thái AI cục bộ, bảo mật tuyệt đối. Chúng tôi ưu tiên quyền riêng tư và hiệu năng cao, đảm bảo tài sản số của bạn không bao giờ rơi ra ngoài."
+        }
+      },
+      "checklist": {
+        "item1": {
+          "title": "Giải pháp AI thiết kế cho tầm nhìn của bạn",
+          "description": "Chúng tôi tin rằng mỗi doanh nghiệp đều có bản sắc kỹ thuật số riêng. Chúng tôi thiết kế các gói tích hợp AI tùy chỉnh — từ quy trình Agentic no-code đến Hệ thống Đa tác nhân (Multi-Agent) phức tạp — phù hợp hoàn hảo với quy mô và ngân sách."
+        },
+        "item2": {
+          "title": "ROI có thể đo lường, hiệu suất 24/7",
+          "description": "Chúng tôi không chỉ 'cài đặt' mà còn liên tục tối ưu. Các chương trình tự động hóa an toàn đảm bảo các trợ lý AI và công cụ luôn vận hành ở hiệu suất cao nhất với kết quả đo lường rõ ràng."
+        },
+        "item3": {
+          "title": "Giữ cho quy trình luôn thông minh",
+          "description": "Dịch vụ Tự động hóa Quản trị của chúng tôi bao gồm giám sát thời gian thực các mô hình AI (AIOps). Chúng tôi đảm bảo hệ thống thích ứng với dữ liệu mới, ngăn ngừa trôi mô hình (model drift) và mang lại kết quả chuẩn xác."
+        },
+        "item4": {
+          "title": "Kỹ sư sẵn sàng đổi mới sáng tạo",
+          "description": "Thế mạnh của Infinilab là chuyên môn sâu về các công nghệ AI hàng đầu như Llama 3.2, DeepSeek và máy chủ MCP tùy chỉnh. Đội ngũ sẵn sàng 24/7 để tinh chỉnh thuật toán cho bạn dẫn đầu nền kinh tế số."
+        }
+      },
+      "midSectionTitle": "Doanh nghiệp Tự trị: Mở rộng sản lượng, không mở rộng số lượng nhân sự",
+      "midSectionDescription": "Dừng việc xử lý sự cố thủ công và bắt đầu kiến tạo tương lai. Infinilab chuyển đổi trọng tâm từ bảo trì thủ công sang tự động hóa toàn diện bằng việc triển khai Lực lượng Lao động Kỹ thuật số 24/7. Chúng tôi giúp giảm 20% đến 35% chi phí vận hành trong 6 tháng, giải phóng đội ngũ cho các chiến lược giá trị cao thực sự mang lại tăng trưởng.",
+      "featuresTitle": "Công cụ AI tiên tiến thúc đẩy hiệu suất vượt bậc",
+      "featuresDescription": "Chúng tôi khai thác các Mô hình Ngôn ngữ Lớn (LLM), Thị giác Máy tính (Computer Vision) và Phân tích Dự đoán tiên tiến nhất để đảm bảo doanh nghiệp luôn dẫn đầu xu hướng công nghệ.",
+      "features": {
+        "item1": {
+          "title": "Agentic RAG & Đàn Tác Nhân Đa Nhiệm",
+          "description": "Chúng tôi không chỉ 'gắn plugin' AI; chúng tôi xây dựng hệ sinh thái riêng. Từ RAG cho cơ sở tri thức nội bộ đến Đàn Tác Nhân thực thi quy trình phức tạp, chúng tôi tích hợp trí tuệ nhân tạo trực tiếp vào hệ thống của bạn."
+        },
+        "item2": {
+          "title": "Điều phối Nhận thức Ý định (Cognitive Intent)",
+          "description": "Vượt xa các chatbot cứng nhắc. Chúng tôi triển khai Bộ điều phối AI hiểu sâu ý định, cảm xúc và ngữ cảnh. Với tìm kiếm ngữ nghĩa Semantic Search, hệ thống hỗ trợ khách hàng trở thành động cơ tự học hỏi không ngừng."
+        },
+        "item3": {
+          "title": "Quản trị Quy trình Agentic (Auto-Ops)",
+          "description": "Thay vì bảo trì IT truyền thống, chúng tôi cung cấp Auto-Ops: liên tục giám sát và tối ưu hóa lực lượng lao động số. Hệ thống theo dõi hiệu suất mô hình và bảo đảm tính bảo mật, chính xác của tác nhân."
+        },
+        "item4": {
+          "title": "Tăng tốc Chiến lược AI & Đánh giá Mức độ Sẵn sàng",
+          "description": "Xây dựng lộ trình rõ ràng. Chúng tôi cung cấp dịch vụ Kiểm toán Mức độ Sẵn sàng AI (AI Readiness Audits), giúp xác định các bài toán có ROI cao và tuân thủ các quy định quốc tế như EU AI Act."
+        },
+        "item5": {
+          "title": "Hệ sinh thái AI Bảo mật & Chủ quyền Dữ liệu",
+          "description": "Bảo vệ tài sản dữ liệu của doanh nghiệp với hạ tầng AI Local-first. Chúng tôi chuyên triển khai các mô hình mã nguồn mở hiệu năng cao như Llama 3.2 và DeepSeek on-premise an toàn tuyệt đối."
+        }
+      },
+      "projectsSectionTitle": "Các nền tảng tiêu biểu chúng tôi đã xây dựng",
+      "projects": {
+        "infinillm": {
+          "label": "Dự án",
+          "name": "InfiniLLM",
+          "description": "Ứng dụng AI tất cả trong một — hệ sinh thái AI bảo mật hỗ trợ đa mô hình, tích hợp RAG và đảm bảo quyền tự chủ dữ liệu chuẩn doanh nghiệp."
+        },
+        "owlyCrm": {
+          "label": "Dự án",
+          "name": "OWLY CRM",
+          "description": "Trợ lý AI chăm sóc khách hàng tự động phản hồi, phân loại ticket hỗ trợ và phân luồng thông minh với sự kiểm soát của con người."
+        },
+        "aural": {
+          "label": "Dự án",
+          "name": "AURAL",
+          "description": "Nền tảng phỏng vấn ứng dụng AI qua giọng nói, chat và video — tận dụng NLP nâng cao để đánh giá ứng viên và đưa ra phản hồi theo thời gian thực."
+        }
+      }
+    },
+    "blockchain": {
+      "title": "Giải Pháp Blockchain & Web3 Doanh Nghiệp",
+      "description": "Xây dựng thế hệ hạ tầng số tiếp theo với các nền tảng Blockchain và Web3 an toàn, mở rộng. Từ hệ thống hợp đồng thông minh đến nền kinh tế số được mã hóa bằng token, Infinilab giúp doanh nghiệp mở khóa tính minh bạch, tự động hóa và các mô hình kinh doanh mới qua công nghệ phi tập trung.",
+      "benefitsTitle": "Lợi thế Chiến lược của Blockchain cùng Infinilab",
+      "benefitsDescription": "Công nghệ Blockchain cho phép các tổ chức xây dựng hệ thống minh bạch, không cần trung gian tin cậy và tự động hóa cao độ. Tại Infinilab, chúng tôi biến đổi mới sáng tạo blockchain thành giá trị kinh doanh thực tế.",
+      "benefits": {
+        "item1": {
+          "title": "Niềm tin qua tính Minh bạch",
+          "description": "Blockchain tạo ra sổ cái bất biến nơi mọi giao dịch đều có thể kiểm chứng và chống giả mạo, xây dựng niềm tin vững chắc giữa đối tác, khách hàng và các bên liên quan."
+        },
+        "item2": {
+          "title": "Quyền sở hữu Dữ liệu Phi tập trung",
+          "description": "Hạ tầng Web3 cho phép doanh nghiệp và người dùng toàn quyền kiểm soát tài sản số và dữ liệu của chính mình mà không cần phụ thuộc vào bên trung gian tập trung."
+        },
+        "item3": {
+          "title": "Tự động hóa Thỏa thuận Số",
+          "description": "Hợp đồng thông minh (Smart Contract) tự động thực thi khi các điều kiện được đáp ứng, loại bỏ quy trình thủ công và giảm thiểu ma sát vận hành."
+        },
+        "item4": {
+          "title": "Hệ thống Phân tán An toàn Tuyệt đối",
+          "description": "Mạng lưới Blockchain dựa trên mật mã học và sự đồng thuận phi tập trung để bảo vệ dữ liệu, loại bỏ hoàn toàn các điểm lỗi đơn lẻ (single points of failure)."
+        }
+      },
+      "midSectionTitle": "Xây dựng cho Tương lai Kinh doanh Số — Từ Hạ tầng Blockchain đến Nền tảng Web3",
+      "midSectionDescription": "Các kỹ sư blockchain của chúng tôi thiết kế và triển khai các hệ thống phi tập trung tích hợp liền mạch với hạ tầng doanh nghiệp hiện hữu. Dù bạn ra mắt sản phẩm Web3 mới hay hiện đại hóa hệ thống cũ, chúng tôi giúp bạn xây dựng DApps an toàn và mở rộng. Năng lực cốt lõi: Phát triển & kiểm toán Smart Contract, kiến trúc DApp, sàn NFT và hệ sinh thái Token, Token hóa tài sản, mạng Blockchain riêng biệt.",
+      "featuresTitle": "Công nghệ Blockchain Tiên tiến Thúc đẩy Đổi mới Sáng tạo",
+      "featuresDescription": "Giải pháp của chúng tôi kết hợp kỹ thuật blockchain với hạ tầng đám mây hiện đại, tạo nên các nền tảng phi tập trung tin cậy và có khả năng mở rộng vượt bậc.",
+      "features": {
+        "item1": {
+          "title": "Kỹ thuật Hợp đồng Thông minh (Smart Contract)",
+          "description": "Thiết kế và triển khai smart contract bảo mật cao trên các mạng hàng đầu như Ethereum và các chuỗi tương thích EVM, tự động hóa giao dịch, thanh toán và quản trị."
+        },
+        "item2": {
+          "title": "Phát triển Ứng dụng Phi tập trung (DApp)",
+          "description": "Chúng tôi xây dựng các ứng dụng Web3 full-stack tích hợp ví, smart contract và dữ liệu on-chain mang lại trải nghiệm người dùng mượt mà."
+        },
+        "item3": {
+          "title": "Nền tảng Token hóa Tài sản (Tokenization)",
+          "description": "Chuyển đổi tài sản thực hoặc tài sản số thành token trên blockchain, mở ra khả năng sở hữu phân đoạn, thanh khoản cao và trao đổi giá trị linh hoạt."
+        },
+        "item4": {
+          "title": "Phát triển Sàn giao dịch & Chợ NFT",
+          "description": "Ra mắt hệ sinh thái NFT cho bộ sưu tập số, vật phẩm game, thẻ thành viên số và các mô hình quyền sở hữu số độc quyền."
+        },
+        "item5": {
+          "title": "Mạng Blockchain Doanh nghiệp Riêng biệt",
+          "description": "Phát triển hệ thống blockchain nội bộ/liên minh cho sự hợp tác đa bên giữa các doanh nghiệp với độ bảo mật, riêng tư và quản trị cao cấp."
+        }
+      },
+      "projectsSectionTitle": "Các nền tảng Web3 thực tế chúng tôi đã xây dựng",
+      "projects": {
+        "karat": {
+          "label": "Dự án",
+          "name": "24karat",
+          "description": "24karat là nền tảng marketing Web3 giúp các thương hiệu gắn kết cộng đồng thông qua chương trình khách hàng thân thiết token hóa và các chiến dịch NFT."
+        },
+        "hectagon": {
+          "label": "Dự án",
+          "name": "Hectagon",
+          "description": "Giải pháp đầu tư cho nhà đầu tư cá nhân nắm bắt sự tăng trưởng của thị trường Crypto — kết hợp cơ chế DeFi với phương pháp quản lý danh mục tuyển chọn."
+        },
+        "tigertribe": {
+          "label": "Dự án",
+          "name": "Tiger Tribe Marketplace",
+          "description": "Hectagon Tiger Tribe — chợ NFT các bộ sưu tập số với tính năng staking, quản trị và phần thưởng cộng đồng tích hợp."
+        }
+      }
+    },
+    "webApp": {
+      "title": "Phát triển Ứng dụng Web Doanh nghiệp",
+      "description": "Xây dựng các ứng dụng web hiệu năng cao, chuẩn doanh nghiệp. Từ các nền tảng SaaS đến dashboard vận hành phức tạp, Infinilab mang đến kiến trúc mở rộng linh hoạt với tốc độ tăng tốc bằng AI.",
+      "benefitsTitle": "Vì sao chọn Infinilab cho Kỹ thuật Web Doanh nghiệp",
+      "benefitsDescription": "Trong nền kinh tế số biến đổi nhanh chóng, ứng dụng web chậm chạp sẽ đánh mất khách hàng và doanh thu. Chúng tôi xây dựng các nền tảng web phản hồi nhanh, bảo mật tối đa và mở rộng liền mạch cùng doanh nghiệp.",
+      "benefits": {
+        "item1": {
+          "title": "Hiệu năng thế hệ mới",
+          "description": "Thời gian tải trang siêu tốc và cấu trúc tối ưu SEO tuyệt đối sử dụng Next.js, React và công nghệ Edge-rendering hiện đại."
+        },
+        "item2": {
+          "title": "Kiến trúc đám mây mở rộng",
+          "description": "Hạ tầng Microservices và Serverless được thiết kế để xử lý hàng triệu lượt truy cập mà không suy giảm hiệu năng."
+        },
+        "item3": {
+          "title": "Bảo mật & Tuân thủ chuẩn Doanh nghiệp",
+          "description": "Tích hợp sẵn các lớp bảo vệ chống lỗ hổng OWASP, bảo mật dữ liệu nghiêm ngặt và tuân thủ đầy đủ chuẩn mực toàn cầu (ISO/GDPR)."
+        },
+        "item4": {
+          "title": "Tích hợp hệ thống liền mạch",
+          "description": "Hệ thống API RESTful và GraphQL mạnh mẽ kết nối ứng dụng web với CRM, ERP và các cổng thanh toán với độ ổn định 99.9%."
+        }
+      },
+      "midSectionTitle": "Thiết kế cho Tốc độ, Xây dựng để Mở rộng",
+      "midSectionDescription": "Chúng tôi kết hợp các frontend framework hiện đại với hệ thống backend vững chắc để mang đến những nền tảng web thúc đẩy kết quả kinh doanh rõ nét. Dù ra mắt sản phẩm số mới hay hiện đại hóa hạ tầng cũ, đội ngũ kỹ sư của chúng tôi luôn hoàn thành nhanh hơn 40%.",
+      "featuresTitle": "Công nghệ Web Hiện đại Vận hành Sản phẩm của Bạn",
+      "featuresDescription": "Chúng tôi áp dụng các công nghệ frontend và backend hàng đầu để bảo đảm tính ổn định lâu dài, hiệu năng đỉnh cao và tốc độ phát triển vượt trội.",
+      "features": {
+        "item1": {
+          "title": "Full-Stack TypeScript & React / Next.js",
+          "description": "Mã nguồn an toàn kiểu dữ liệu (type-safe) với Server-Side Rendering và Static Generation tối ưu hiệu năng."
+        },
+        "item2": {
+          "title": "Dịch vụ Backend thông lượng cao",
+          "description": "Các microservice bằng Node.js, Go và Python mở rộng, tối ưu cho việc xử lý dữ liệu độ trễ thấp và đồng thời cao."
+        },
+        "item3": {
+          "title": "Khả năng ứng dụng Web lũy tiến (PWA)",
+          "description": "Hoạt động ngoại tuyến (offline), gửi thông báo đẩy và trải nghiệm mượt mà như ứng dụng native trên mọi trình duyệt."
+        },
+        "item4": {
+          "title": "Kiểm thử tự động & Đường ống CI/CD",
+          "description": "Bộ kiểm thử unit, integration và e2e toàn diện bảo đảm quá trình phát hành không phát sinh lỗi hồi quy."
+        }
+      }
+    },
+    "mobileApp": {
+      "title": "Phát triển Ứng dụng Di động",
+      "description": "Thiết kế và phát triển các ứng dụng iOS và Android trực quan, gắn kết người dùng cao. Chúng tôi xây dựng trải nghiệm native và cross-platform mượt mà, ổn định và giữ chân người dùng vượt trội.",
+      "benefitsTitle": "Giải pháp Di động Thiết kế cho Quy mô Toàn cầu",
+      "benefitsDescription": "Chinh phục người dùng di động với thiết kế chuẩn xác từng pixel, hiệu ứng chuyển động 60fps mượt mà và khả năng vận hành tin cậy ngay cả khi không có mạng.",
+      "benefits": {
+        "item1": {
+          "title": "Linh hoạt Native & Cross-Platform",
+          "description": "Tối đa hóa độ phủ và tốc độ ra mắt thị trường bằng Flutter và React Native, hoặc xây dựng ứng dụng Native chuyên sâu cho iOS/Android."
+        },
+        "item2": {
+          "title": "Tối ưu hóa Pin & Hiệu năng",
+          "description": "Mã nguồn tinh gọn và xử lý tác vụ nền hiệu quả bảo đảm tốc độ phản hồi chớp nhoáng với mức tiêu thụ tài nguyên tối thiểu."
+        },
+        "item3": {
+          "title": "Bảo mật Sinh trắc học & Mã hóa Toàn diện",
+          "description": "Mã hóa cấp doanh nghiệp, xác thực sinh trắc học (FaceID/Vân tay) và lưu trữ bảo mật trong Keychain thiết bị."
+        },
+        "item4": {
+          "title": "Hỗ trợ Phát hành App Store Nhanh chóng",
+          "description": "Đồng hành toàn diện qua quy trình kiểm duyệt của Apple App Store & Google Play, tối ưu ASO và giám sát sau phát hành."
+        }
+      },
+      "midSectionTitle": "Biến Ý tưởng Thành Ứng dụng Di động Đứng đầu Bảng xếp hạng",
+      "midSectionDescription": "Từ ví điện tử fintech đến ứng dụng theo dõi logistics và mạng xã hội người dùng, chúng tôi thiết kế những trải nghiệm di động mà người dùng yêu thích và quay lại mỗi ngày.",
+      "featuresTitle": "Năng lực Cốt lõi trong Kỹ thuật Ứng dụng Di động",
+      "featuresDescription": "Chúng tôi xây dựng kiến trúc di động dễ dàng thích ứng với các nâng cấp hệ điều hành và phần cứng mới.",
+      "features": {
+        "item1": {
+          "title": "Chuyên môn sâu về Flutter & React Native",
+          "description": "Một mã nguồn duy nhất mang lại hiệu năng tiệm cận native, tiết kiệm tới 40% chi phí và thời gian phát triển."
+        },
+        "item2": {
+          "title": "Đồng bộ Dữ liệu Offline-First",
+          "description": "Bộ nhớ đệm cục bộ thông minh và cơ chế đồng bộ nền giúp người dùng tiếp tục công việc ngay cả khi mất kết nối internet."
+        },
+        "item3": {
+          "title": "Thông báo đẩy & Tin nhắn trong Ứng dụng",
+          "description": "Chiến dịch gắn kết người dùng mục tiêu và thông báo tức thì qua Firebase Cloud Messaging và WebSockets."
+        },
+        "item4": {
+          "title": "Phân tích Dữ liệu & Báo cáo Lỗi Thời gian thực",
+          "description": "Theo dõi hành vi người dùng và phân tích sự cố tự động để duy trì điểm đánh giá ứng dụng luôn ở mức cao nhất."
+        }
+      }
+    },
+    "gameDevelopment": {
+      "title": "Phát triển Game Thế hệ Mới",
+      "description": "Trải nghiệm game 2D và 3D cuốn hút trên nền tảng Unity và Unreal Engine. Từ game di động casual đến game nhiều người chơi đa nền tảng tích hợp nền kinh tế tài sản số blockchain.",
+      "benefitsTitle": "Tạo ra Những Tựa Game Lôi cuốn và Giữ chân Game thủ",
+      "benefitsDescription": "Chúng tôi kết hợp nghệ thuật đồ họa sáng tạo, quy trình sản xuất asset hỗ trợ bởi AI và cơ chế vật lý chuyên sâu để kiến tạo những thế giới game sống động.",
+      "benefits": {
+        "item1": {
+          "title": "Làm chủ Game Engine Đa nền tảng",
+          "description": "Phát hành trên iOS, Android, PC, WebGL và Console sử dụng hai engine hàng đầu là Unity và Unreal."
+        },
+        "item2": {
+          "title": "Quy trình Đồ họa Tăng tốc bởi AI",
+          "description": "Tăng tốc tạo hình 3D, texture và thiết kế màn chơi tự động với các công cụ sản xuất AI tích hợp."
+        },
+        "item3": {
+          "title": "Mạng nhiều người chơi Độ trễ thấp",
+          "description": "Kiến trúc máy chủ multiplayer chịu tải cao, hỗ trợ ghép trận (matchmaking) thời gian thực, bảng xếp hạng và voice chat."
+        },
+        "item4": {
+          "title": "Vận hành Live-Ops & Mô hình Doanh thu",
+          "description": "Tích hợp Battle Pass, In-App Purchase (IAP), sự kiện trong game và cơ chế vật phẩm số phi tập trung."
+        }
+      },
+      "midSectionTitle": "Từ Ý tưởng Concept đến Vận hành Game Thành công",
+      "midSectionDescription": "Dù xây dựng một tựa game giải đố casual, game nhập vai hành động (ARPG) hay hệ sinh thái Web3 Gaming, Infinilab đảm nhận toàn bộ quy trình thiết kế, lập trình, kiểm thử và ra mắt cộng đồng.",
+      "featuresTitle": "Công nghệ Kỹ thuật Game Chuyên sâu",
+      "featuresDescription": "Các công cụ tiên tiến và pipeline đồ họa kết xuất hình ảnh mang thế giới ảo tương tác vào cuộc sống.",
+      "features": {
+        "item1": {
+          "title": "Kiến trúc Unity & Unreal Engine",
+          "description": "Lập trình C# và C++ chuẩn mực với hệ thống shader, vật lý và hiệu ứng hạt (particles) tùy chỉnh."
+        },
+        "item2": {
+          "title": "Âm thanh Không gian & Hiệu ứng Hình ảnh",
+          "description": "Âm thanh không gian 3D và ánh sáng động chân thực tạo nên trải nghiệm cảm quan vô cùng sống động."
+        },
+        "item3": {
+          "title": "Hệ thống Chống gian lận (Anti-Cheat) & Máy chủ Độc lập",
+          "description": "Máy chủ game server-authoritative bảo vệ tính công bằng, xác thực giao dịch và ngăn chặn hack triệt để."
+        },
+        "item4": {
+          "title": "Lưu trữ Đám mây & Đồ thị Xã hội",
+          "description": "Đồng bộ tiến trình chơi game qua cloud giúp người chơi chuyển đổi liền mạch giữa thiết bị di động và máy tính."
+        }
+      }
+    },
+    "startupHub": {
+      "title": "Bệ phóng Đổi mới Sáng tạo Startup",
+      "description": "Tăng tốc hành trình từ ý tưởng ban đầu đến tăng trưởng được các quỹ đầu tư rót vốn. Chúng tôi đồng hành cùng các nhà sáng lập để thiết kế MVP vững chắc, kiểm chứng thị trường và mở rộng nền tảng công nghệ.",
+      "benefitsTitle": "Đối tác Công nghệ Chiến lược cho các Nhà sáng lập",
+      "benefitsDescription": "Đừng lãng phí vốn vào những thử nghiệm sai lầm. Infinilab cung cấp dịch vụ tư vấn CTO giàu kinh nghiệm, chu kỳ phát triển sprint nhanh chóng và đội ngũ kỹ sư linh hoạt giúp bạn xây dựng doanh nghiệp thần tốc.",
+      "benefits": {
+        "item1": {
+          "title": "Sprint Phát triển MVP Nhanh chóng",
+          "description": "Bàn giao prototype tương tác hoặc sản phẩm MVP chạy thực tế chỉ sau 4 đến 8 tuần, sẵn sàng ra mắt người dùng và gọi vốn."
+        },
+        "item2": {
+          "title": "Dịch vụ Giám đốc Công nghệ (Fractional CTO)",
+          "description": "Định hướng chiến lược kỹ thuật giúp bạn đưa ra các quyết định kiến trúc chuẩn xác và tránh phát sinh nợ kỹ thuật (tech debt)."
+        },
+        "item3": {
+          "title": "Phát triển Tinh gọn & Thích ứng Linh hoạt",
+          "description": "Vòng lặp phản hồi nhanh và điều chỉnh tính năng tức thì dựa trên dữ liệu người dùng thực tế."
+        },
+        "item4": {
+          "title": "Sẵn sàng cho Thẩm định Đầu tư (Due Diligence)",
+          "description": "Mã nguồn sạch, tài liệu đầy đủ và kiến trúc mở rộng vượt qua các vòng thẩm định kỹ thuật khắt khe của quỹ đầu tư mạo hiểm."
+        }
+      },
+      "midSectionTitle": "Tốc độ là Lợi thế Lớn nhất của Bạn",
+      "midSectionDescription": "Chúng tôi giúp các startup kiểm chứng giả thuyết nhanh chóng, tối ưu hóa dòng tiền và đưa các sản phẩm số đột phá ra thị trường trước khi đối thủ kịp nhận ra.",
+      "featuresTitle": "Tất cả những gì Startup của bạn cần để Ra mắt",
+      "featuresDescription": "Khung giải pháp bệ phóng toàn diện từ chiến lược sản phẩm, thiết kế UX/UI, lập trình thần tốc đến hạ tầng đám mây.",
+      "features": {
+        "item1": {
+          "title": "Khảo sát Sản phẩm & Thiết kế Wireframe",
+          "description": "Thiết kế UX/UI trực quan và sơ đồ hành trình người dùng làm rõ nét giá trị cốt lõi của sản phẩm."
+        },
+        "item2": {
+          "title": "Tech Stack Module Hóa Sẵn sàng cho Tương lai",
+          "description": "Công nghệ Serverless và API-first hiện đại mở rộng mượt mà theo cấp số nhân lượng người dùng."
+        },
+        "item3": {
+          "title": "Tích hợp Xác thực & Thanh toán Sẵn có",
+          "description": "Quản lý người dùng, tích hợp cổng thanh toán / Stripe và quy trình đăng ký thuê bao (subscription) dùng được ngay."
+        },
+        "item4": {
+          "title": "Công cụ Tăng trưởng & Chuyển đổi",
+          "description": "Tích hợp công cụ phân tích hành vi, hạ tầng A/B testing và phễu chuyển đổi người dùng tự động."
+        }
+      }
+    },
+    "ecommerce": {
+      "title": "Giải pháp Thương mại Điện tử Doanh nghiệp",
+      "description": "Xây dựng các sàn thương mại điện tử tỷ lệ chuyển đổi cao, mô hình chợ nhiều người bán (multi-vendor) và nền tảng Headless Commerce chịu tải lớn với kết nối thanh toán toàn cầu.",
+      "benefitsTitle": "Tối đa hóa Tỷ lệ Chuyển đổi & Hạ tầng Bán lẻ Mở rộng",
+      "benefitsDescription": "Chuyển đổi hoạt động bán lẻ với tốc độ duyệt danh mục sản phẩm siêu tốc, quy trình thanh toán không ma sát và quản lý tồn kho đa kênh thông minh.",
+      "benefits": {
+        "item1": {
+          "title": "Tải trang dưới 1 giây",
+          "description": "Giao diện Headless Commerce giúp tăng tỷ lệ chuyển đổi đơn hàng và tối ưu thứ hạng trên các công cụ tìm kiếm."
+        },
+        "item2": {
+          "title": "Mở rộng Chợ Nhiều Người Bán (Multi-Vendor)",
+          "description": "Hỗ trợ chia sẻ doanh thu cho người bán, quản lý nhiều kho hàng và cấu trúc hoa hồng linh hoạt."
+        },
+        "item3": {
+          "title": "Hỗ trợ Đa tiền tệ & Thanh toán Toàn cầu",
+          "description": "Tích hợp liền mạch cổng thanh toán quốc tế (Stripe, PayPal, Apple Pay), tiền mã hóa và các cổng thanh toán nội địa."
+        },
+        "item4": {
+          "title": "Gợi ý Sản phẩm Cá nhân hóa bằng AI",
+          "description": "Tìm kiếm ngữ nghĩa thông minh, bán kèm (upsell) tự động và cơ chế giá động giúp tăng giá trị trung bình trên mỗi đơn hàng."
+        }
+      },
+      "midSectionTitle": "Kiến trúc Chịu tải Cao cho các Đợt Siêu Sale và Flash Sale",
+      "midSectionDescription": "Các nền tảng thương mại điện tử của chúng tôi được kiểm thử chịu tải để xử lý mượt mà lưu lượng truy cập khổng lồ trong các dịp Black Friday và khuyến mãi lớn mà không nghẽn mạng.",
+      "featuresTitle": "Năng lực Thương mại Điện tử Cấp Doanh nghiệp",
+      "featuresDescription": "Công nghệ toàn diện được thiết kế cho các thương hiệu bán lẻ số và cổng giao dịch bán buôn B2B.",
+      "features": {
+        "item1": {
+          "title": "Headless Commerce (Shopify / Medusa / Tùy biến)",
+          "description": "Tách biệt giao diện frontend và backend với GraphQL API linh hoạt cho tự do thiết kế không giới hạn."
+        },
+        "item2": {
+          "title": "Đồng bộ Tồn kho Đa kênh",
+          "description": "Đồng bộ số lượng tồn kho thời gian thực giữa website, ứng dụng di động, máy POS tại cửa hàng và mạng xã hội."
+        },
+        "item3": {
+          "title": "Quy trình Xử lý Đơn hàng Tự động",
+          "description": "Kết nối trực tiếp với các đơn vị vận chuyển (3PL), giao hàng và hệ thống ERP quản lý doanh nghiệp."
+        },
+        "item4": {
+          "title": "Chương trình Khách hàng Thân thiết & Đăng ký Định kỳ",
+          "description": "Mô hình thanh toán định kỳ, tích điểm đổi quà và phân hạng thành viên VIP hấp dẫn."
+        }
+      }
+    },
+    "iot": {
+      "title": "Giải pháp IoT & Thiết bị Thông minh",
+      "description": "Kết nối, giám sát và điều khiển các thiết bị phần cứng thông minh với nền tảng IoT an toàn, thông lượng cao. Từ đo đạc công nghiệp đến thiết bị gia dụng thông minh.",
+      "benefitsTitle": "Khai phóng Giá trị từ Phần cứng Kết nối Thông minh",
+      "benefitsDescription": "Cầu nối giữa cảm biến vật lý và trí tuệ đám mây với luồng dữ liệu viễn trắc (telemetry) mạnh mẽ, điện toán biên và phân tích vận hành thời gian thực.",
+      "benefits": {
+        "item1": {
+          "title": "Truyền dữ liệu Viễn trắc Độ trễ Cực thấp",
+          "description": "Giao thức MQTT và WebSockets thông lượng cao xử lý hàng triệu gói tin cảm biến mỗi giây."
+        },
+        "item2": {
+          "title": "Quản lý Đội Thiết bị Quy mô Lớn",
+          "description": "Cập nhật phần mềm từ xa (OTA), chẩn đoán thiết bị từ xa và xác thực thiết bị an toàn trên diện rộng."
+        },
+        "item3": {
+          "title": "Bảo mật Phần cứng Toàn diện",
+          "description": "Bảo mật cấp phần cứng, xác thực chứng chỉ hai chiều (mTLS) và mã hóa dữ liệu trong quá trình truyền lẫn lưu trữ."
+        },
+        "item4": {
+          "title": "Bảo trì Dự đoán Ứng dụng AI",
+          "description": "Các mô hình Machine Learning phát hiện dấu hiệu bất thường trước khi sự cố phần cứng gây gián đoạn dây chuyền."
+        }
+      },
+      "midSectionTitle": "Từ Cảm biến đến Dashboard Điều khiển Thời gian thực",
+      "midSectionDescription": "Chúng tôi trao quyền cho các nhà sản xuất công nghiệp, công ty logistics và nhà đổi mới thiết bị thông minh xây dựng các hệ sinh thái kết nối tin cậy.",
+      "featuresTitle": "Tech Stack Kỹ thuật IoT",
+      "featuresDescription": "Hạ tầng đám mây và framework điện toán biên vững chắc bảo đảm độ bền bỉ và không bao giờ mất mát dữ liệu.",
+      "features": {
+        "item1": {
+          "title": "AWS IoT Core & Azure IoT Hub",
+          "description": "Hệ thống backend đám mây doanh nghiệp cho xử lý thông điệp thiết bị, engine quy tắc và lưu trữ dữ liệu chuỗi thời gian."
+        },
+        "item2": {
+          "title": "Điện toán Biên & Xử lý Cục bộ (Edge Computing)",
+          "description": "Chạy mô hình AI và lọc dữ liệu trực tiếp trên gateway (Raspberry Pi, NVIDIA Jetson) mà không cần kết nối mạng liên tục."
+        },
+        "item3": {
+          "title": "Dashboard Giám sát Trực quan Tương tác",
+          "description": "Dashboard Grafana và web tùy biến với bản đồ vị trí địa lý, cảnh báo tức thì và báo cáo dữ liệu lịch sử."
+        },
+        "item4": {
+          "title": "Tích hợp Giao thức Phần cứng Đa dạng",
+          "description": "Hỗ trợ phong phú các giao thức BLE, Zigbee, LoRaWAN, Modbus, CAN bus và các giao thức công nghiệp chuyên dụng."
+        }
+      }
+    },
+    "readyLaunch": {
+      "title": "Giải pháp Sẵn sàng Triển khai (White-Label)",
+      "description": "Rút ngắn thời gian ra mắt thị trường với các nền tảng phần mềm đã được kiểm chứng thực tế. Triển khai các hệ thống EdTech, Logistics, Fintech hay Y tế số chỉ trong vài tuần thay vì nhiều tháng.",
+      "benefitsTitle": "Triển khai trong Vài tuần, Không phải Vài tháng",
+      "benefitsDescription": "Tại sao phải xây dựng hạ tầng cơ bản từ đầu? Các nền tảng đóng gói sẵn của chúng tôi giúp bạn đi trước 60% tiến độ mà vẫn hoàn toàn tự do tùy biến giao diện và nghiệp vụ.",
+      "benefits": {
+        "item1": {
+          "title": "Tiết kiệm 60% Thời gian Ra mắt",
+          "description": "Bỏ qua các bước xây dựng hạ tầng thông thường để tập trung ngân sách cho các tính năng khác biệt cốt lõi."
+        },
+        "item2": {
+          "title": "Mã nguồn Kiểm chứng Thực tế",
+          "description": "Xây dựng trên các nền tảng thực chiến đã và đang phục vụ ổn định cho hàng chục ngàn người dùng hoạt động."
+        },
+        "item3": {
+          "title": "Tùy biến Thương hiệu & Nghiệp vụ Hoàn toàn",
+          "description": "Giao diện tùy chỉnh theo nhận diện thương hiệu, quy tắc nghiệp vụ riêng và tích hợp các API chuyên dụng."
+        },
+        "item4": {
+          "title": "Sở hữu 100% Mã nguồn",
+          "description": "Không phụ thuộc nhà cung cấp, không phí bản quyền ràng buộc. Bạn toàn quyền sở hữu và kiểm soát hạ tầng công nghệ."
+        }
+      },
+      "midSectionTitle": "Tốc độ Đỉnh cao Không Thỏa hiệp Chất lượng",
+      "midSectionDescription": "Các module sẵn sàng triển khai của chúng tôi bao gồm xác thực người dùng, cổng thanh toán, phân quyền theo vai trò và gửi thông báo tự động để bạn ra mắt ngay tức thì.",
+      "featuresTitle": "Các Nền tảng Chuyên ngành Đóng gói Sẵn",
+      "featuresDescription": "Kiến trúc hoàn thiện sẵn sàng cấu hình triển khai ngay và tùy biến theo nhận diện thương hiệu.",
+      "features": {
+        "item1": {
+          "title": "Nền tảng Giáo dục Trực tuyến (EdTech / LMS)",
+          "description": "Lớp học video tương tác, hệ thống thi trắc nghiệm, theo dõi tiến độ học tập và cấp chứng chỉ tự động."
+        },
+        "item2": {
+          "title": "Quản lý Vận tải & Điều phối Giao hàng (Logistics)",
+          "description": "Định vị GPS thời gian thực, ứng dụng di động cho tài xế, quét mã vạch và chữ ký điện tử xác nhận giao hàng."
+        },
+        "item3": {
+          "title": "Giải pháp Fintech & Vay Tiêu dùng",
+          "description": "Quy trình xác thực danh tính eKYC, giải ngân số, lịch trả nợ tự động và chấm điểm tín nhiệm."
+        },
+        "item4": {
+          "title": "Y tế Số & Quản lý Phòng khám (Telehealth)",
+          "description": "Khám bệnh từ xa qua video bảo mật chuẩn HIPAA, đặt lịch hẹn bác sĩ và quản lý đơn thuốc điện tử."
+        }
+      }
+    },
+    "generic": {
+      "benefitsTitle": "Lợi ích của {name} cùng Infinilab",
+      "benefitsDescription": "Chúng tôi mang đến các giải pháp vượt trội được thiết kế riêng cho nhu cầu kinh doanh và yêu cầu đặc thù trong ngành của bạn.",
+      "featuresTitle": "Công cụ tiên tiến thúc đẩy hiệu suất",
+      "featuresDescription": "Chúng tôi tận dụng các công nghệ và phương pháp luận mới nhất để đảm bảo kết quả tối ưu.",
+      "benefits": {
+        "rapid": { "title": "Phát triển Nhanh chóng", "description": "Tăng tốc thời gian ra mắt thị trường với quy trình agile linh hoạt và đội ngũ giàu kinh nghiệm." },
+        "scalable": { "title": "Kiến trúc Mở rộng", "description": "Xây dựng các giải pháp lớn mạnh cùng doanh nghiệp, xử lý tải cao liền mạch và ổn định." },
+        "security": { "title": "Bảo mật Vững chắc", "description": "Áp dụng các tiêu chuẩn an ninh cấp doanh nghiệp để bảo vệ an toàn cho dữ liệu và người dùng." },
+        "support": { "title": "Hỗ trợ Chuyên sâu", "description": "Đội ngũ hỗ trợ chuyên trách luôn đồng hành bảo đảm hệ thống vận hành liên tục và tối ưu." }
+      },
+      "features": {
+        "stack": { "title": "Công nghệ Hiện đại", "description": "Ứng dụng các framework và thư viện công nghệ hàng đầu tối ưu cho dự án của bạn." },
+        "cloud": { "title": "Hạ tầng Đám mây", "description": "Triển khai trên các nền tảng đám mây mở rộng như AWS, Azure hoặc Google Cloud." },
+        "cicd": { "title": "Quy trình CI/CD", "description": "Tự động hóa kiểm thử và triển khai để phát hành sản phẩm nhanh hơn và đáng tin cậy hơn." },
+        "monitoring": { "title": "Giám sát Hiệu năng", "description": "Theo dõi các chỉ số quan trọng theo thời gian thực để chủ động phát hiện và giải quyết nút thắt." }
+      }
+    }
+  }
+}

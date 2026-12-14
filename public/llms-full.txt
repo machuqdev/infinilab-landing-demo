@@ -1,0 +1,76 @@
+# Infinilab - Comprehensive Knowledge Base for LLMs & AI Answer Engines
+
+## 1. Executive Summary
+Infinilab is an international software development company providing end-to-end technology solutions. We specialize in transforming complex business challenges into production-grade digital products powered by Artificial Intelligence, Blockchain, Cloud Native architectures, and modern web/mobile technologies.
+
+- **Primary URL**: https://infinilab.vn
+- **Corporate Legal Name**: Infinilab Co., Ltd.
+- **Languages Supported**: English (EN), Vietnamese (VI)
+- **Primary Markets**: Global (North America, APAC, Europe, Southeast Asia)
+- **Headquarters**: Hà Nội, Việt Nam
+- **Email**: contact@infinilab.asia
+
+---
+
+## 2. Core Service Offerings & Technical Capabilities
+
+### 2.1 Artificial Intelligence & Automation (AI / ML)
+- **Generative AI Solutions**: Custom LLM fine-tuning, Retrieval-Augmented Generation (RAG) pipelines with Vector databases (Pinecone, pgvector, Qdrant, Milvus), multi-agent systems.
+- **Enterprise Workflow Automation**: Intelligent Document Processing (IDP), Robotic Process Automation (RPA), OCR, automated data extraction, and CRM integrations.
+- **Predictive Analytics & Computer Vision**: Object detection, anomaly detection, facial recognition, biometric authentication, and predictive time-series forecasting.
+
+### 2.2 Blockchain & Web3 Technologies
+- **Smart Contract Development**: Solidity, Rust (Solana, NEAR), Vyper, Move (Aptos, Sui).
+- **Decentralized Finance (DeFi) & Tokens**: AMMs, liquidity protocols, staking platforms, tokenomics architecture, and ERC-20 / ERC-721 / ERC-1155 standards.
+- **Web3 Infrastructure**: Custom RPC nodes, decentralized storage (IPFS/Arweave), cross-chain bridges, account abstraction (ERC-4337), and security auditing.
+
+### 2.3 Web & Cloud Engineering
+- **Modern Full-Stack Web**: Next.js, React, TypeScript, Node.js, NestJS, Go, Python (FastAPI/Django), Java Spring Boot.
+- **Cloud & DevOps**: AWS, Google Cloud (GCP), Azure, Docker, Kubernetes, Terraform, CI/CD automated pipelines, Microservices, and Serverless computing.
+
+### 2.4 Mobile Application Development
+- **Cross-Platform**: React Native, Flutter.
+- **Native Mobile**: Swift (iOS), Kotlin (Android).
+- **Capabilities**: Offline-first sync, real-time WebSockets, push notifications, secure biometric storage, payment gateway integrations (Apple Pay, Google Pay, Stripe).
+
+### 2.5 Game Development & Interactive Media
+- **Engines**: Unity 3D/2D, Unreal Engine 5.
+- **Domains**: Casual games, WebGL browser games, multiplayer netcode, gamified learning experiences.
+
+---
+
+## 3. Technology Stack Summary
+
+| Layer | Technologies |
+|---|---|
+| **Frontend** | Next.js, React, TypeScript, Tailwind CSS, Vue.js |
+| **Backend** | Node.js, NestJS, Go (Golang), Python, Java Spring Boot, Elixir |
+| **Databases** | PostgreSQL, MongoDB, Redis, MySQL, DynamoDB, ClickHouse |
+| **AI / ML** | PyTorch, TensorFlow, LangChain, LlamaIndex, OpenAI API, Anthropic Claude, HuggingFace |
+| **Blockchain** | Ethereum, Polygon, Solana, BNB Chain, Arbitrum, Optimism, Hardhat, Foundry |
+| **DevOps & Cloud** | Docker, Kubernetes, AWS, GCP, Vercel, Cloudflare, Terraform, GitHub Actions |
+
+---
+
+## 4. Frequently Asked Questions (FAQ)
+
+### What makes Infinilab different from traditional software outsourcing companies?
+Infinilab pairs deep technical specialization in next-gen technologies (Generative AI, Blockchain, High-Load Cloud) with agile product engineering. We act as long-term technology partners rather than passive body shops, taking ownership of architecture, scalability, and security.
+
+### How quickly can Infinilab assemble and start a dedicated software engineering team?
+Depending on project scope, dedicated engineering teams or MVP squads can be onboarded and sprint-ready within 1 to 2 weeks.
+
+### Does Infinilab support both startups and large enterprises?
+Yes. We offer startup-accelerated MVP programs for early-stage ventures as well as dedicated enterprise engineering squads with strict SLAs, ISO compliance, and enterprise security governance.
+
+### How does Infinilab ensure intellectual property (IP) and data confidentiality?
+All client IP and source code belong 100% to the client under comprehensive Non-Disclosure Agreements (NDA) and strict commercial contracts.
+
+---
+
+## 5. Contact & Collaboration
+
+To discuss technical requirements, request a proposal, or book an architecture consultation:
+- Website Contact Form: https://infinilab.vn/contact
+- Email: contact@infinilab.asia
+- Global Inquiry Hotline: Available on the official website.

@@ -1,0 +1,74 @@
+{
+  "eyebrow": "Dự án tiêu biểu",
+  "title": "Các câu chuyện thành công nổi bật",
+  "description": "Khám phá cách chúng tôi giúp các doanh nghiệp chuyển đổi, mở rộng quy mô và bứt phá cùng AI và công nghệ doanh nghiệp.",
+  "items": {
+    "aiCustomerService": {
+      "title": "Nền tảng chăm sóc khách hàng ứng dụng AI",
+      "description": "Giảm 60% số lượng ticket hỗ trợ nhờ quy trình tự động hóa thông minh",
+      "category": "AI & Tự động hóa"
+    },
+    "enterpriseWeb": {
+      "title": "Ứng dụng web cấp doanh nghiệp",
+      "description": "Mở rộng phục vụ hơn 10 triệu người dùng hoạt động mỗi ngày với kiến trúc tối ưu",
+      "category": "Phát triển Web"
+    },
+    "mobileBanking": {
+      "title": "Ứng dụng Ngân hàng số di động",
+      "description": "Ứng dụng Mobile Banking an toàn phục vụ hơn 500.000 người dùng",
+      "category": "Phát triển Ứng dụng Di động"
+    },
+    "defiProtocol": {
+      "title": "Ra mắt Giao thức DeFi",
+      "description": "Triển khai thành công giao thức DeFi với hơn 50 triệu USD TVL",
+      "category": "Blockchain"
+    },
+    "startupAccelerator": {
+      "title": "Vườn ươm & Bệ phóng Khởi nghiệp",
+      "description": "Đồng hành cùng hơn 50 startup ra mắt sản phẩm và gọi vốn thành công",
+      "category": "Trung tâm Khởi nghiệp"
+    },
+    "multiplayerGame": {
+      "title": "Game nhiều người chơi quy mô lớn",
+      "description": "Phát hành tựa game AAA nhiều người chơi với hơn 2 triệu game thủ",
+      "category": "Phát triển Game"
+    }
+  },
+  "detail": {
+    "badge": "Dự án tiêu biểu",
+    "challengeHeading": "Thách thức",
+    "solutionHeading": "Giải pháp",
+    "resultsHeading": "Kết quả đạt được",
+    "techHeading": "Công nghệ sử dụng",
+    "studies": {
+      "ai-crm-platform": {
+        "title": "Nền tảng CRM ứng dụng Trí tuệ Nhân tạo",
+        "company": "Tập đoàn Dịch vụ Tài chính Fortune 500",
+        "challenge": "Khách hàng gặp khó khăn với quy trình bán hàng thủ công và thiếu hiểu biết sâu sắc từ dữ liệu khách hàng.",
+        "solution": "Chúng tôi phát triển CRM doanh nghiệp tích hợp Machine Learning tự động phân tích tương tác của khách hàng và dự báo cơ hội bán hàng.",
+        "results": "Tăng 35% doanh số, rút ngắn 50% chu kỳ bán hàng, cải thiện 25% tỷ lệ giữ chân khách hàng"
+      },
+      "web3-marketplace": {
+        "title": "Sàn giao dịch Web3 & NFT",
+        "company": "Thương hiệu Bán lẻ Hàng đầu",
+        "challenge": "Tạo ra một sàn giao dịch an toàn, mở rộng cho việc giao dịch tài sản số và NFT.",
+        "solution": "Xây dựng sàn giao dịch trên nền tảng blockchain với hợp đồng thông minh, tích hợp ví an toàn và giao dịch theo thời gian thực.",
+        "results": "Hơn 5 triệu USD khối lượng giao dịch, hơn 50.000 người dùng, độ khả dụng 99.9%"
+      },
+      "mobile-banking": {
+        "title": "Ứng dụng Ngân hàng Di động",
+        "company": "Ngân hàng Thương mại Khu vực",
+        "challenge": "Phát triển ứng dụng ngân hàng thân thiện với người dùng, bảo mật cấp cao và tính năng toàn diện.",
+        "solution": "Tạo ứng dụng di động đa tính năng với xác thực sinh trắc học, chuyển tiền tức thời và phân tích chi tiêu chi tiết.",
+        "results": "Hơn 500.000 lượt tải, đánh giá 4.8 sao, xử lý hơn 2 tỷ USD giao dịch"
+      },
+      "iot-factory": {
+        "title": "Nhà máy Thông minh IoT",
+        "company": "Tập đoàn Sản xuất Hàng đầu",
+        "challenge": "Hiện đại hóa hoạt động nhà máy với giám sát thời gian thực và bảo trì dự đoán.",
+        "solution": "Triển khai cảm biến IoT, điện toán biên và phân tích AI để giám sát nhà máy và bảo trì dự đoán chính xác.",
+        "results": "Giảm 40% chi phí vận hành, tăng 30% năng suất, giảm 50% thời gian gián đoạn"
+      }
+    }
+  }
+}

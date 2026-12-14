@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "InfiniLab HRM — Hệ Sinh Thái Quản Trị Nhân Sự & Tuyển Dụng Doanh Nghiệp",
+    "description": "Nền tảng quản trị nhân sự thế hệ mới: microservices NestJS, Slash Admin executive console, sàng lọc ứng viên AI và ứng dụng di động cho nhân viên."
+  },
+  "hero": {
+    "badge": "Hệ Sinh Thái InfiniLab HRM Thế Hệ Mới • Chuẩn Doanh Nghiệp",
+    "titlePart1": "Hệ Điều Hành Hợp Nhất Cho",
+    "titleHighlight": "Đội Ngũ Doanh Nghiệp Hiện Đại",
+    "description": "Kết nối liền mạch giữa ban điều hành, quy trình tuyển dụng thông minh bằng AI và trải nghiệm di động của nhân viên. Nền tảng xây dựng trên kiến trúc NestJS microservices hiệu năng cao.",
+    "ctaDemo": "Đặt Lịch Demo Doanh Nghiệp",
+    "ctaArchitecture": "Khám Phá Kiến Trúc",
+    "viewSource": "Xem Tài Liệu Hệ Thống",
+    "activeEmployees": "1.420+ Nhân sự đang hoạt động",
+    "onTimeRate": "99,2% Chấm công chuẩn xác",
+    "screeningSpeed": "Lọc CV nhanh gấp 5 lần",
+    "tabAdmin": "Slash Admin Console",
+    "tabRecruitment": "Hệ Thống Tuyển Dụng AI",
+    "tabMobile": "App Di Động Nhân Viên"
+  },
+  "mockup": {
+    "liveStatus": "HỆ THỐNG TRỰC TUYẾN",
+    "executiveDashboard": "Trung Tâm Điều Hành Nhân Sự",
+    "adminSubtitle": "Chấm công thời gian thực, chỉ số phòng ban & sơ đồ tổ chức",
+    "totalStaff": "Tổng Nhân Sự",
+    "todayAttendance": "Có Mặt Hôm Nay",
+    "lateAlerts": "Đi Muộn / Cần Lưu Ý",
+    "pendingRequests": "Đơn Chờ Duyệt",
+    "recruitmentTitle": "Phễu Sàng Lọc Tuyển Dụng AI",
+    "recruitmentSubtitle": "Phân tích hàng loạt CV, bài thi đánh giá & hồ sơ 360 ứng viên",
+    "candidateCount": "Hồ Sơ Đã Sàng Lọc",
+    "quizAvg": "Điểm Thi Đánh Giá TB",
+    "matchScore": "Độ Phù Hợp Cao Nhất",
+    "instantDeploy": "1 Chạm Đưa Vào Nhân Sự",
+    "mobileTitle": "Ứng Dụng Di Động Expo React Native",
+    "mobileSubtitle": "Chấm công GPS hàng rào ảo, duyệt nghỉ phép & đặt cơm trưa",
+    "geofenceActive": "Đã Xác Thực GPS & Wifi",
+    "lunchBooked": "Đã Đặt Suất Ăn Trưa",
+    "leaveBalance": "Phép Còn Lại: 14,5 Ngày"
+  },
+  "ecosystem": {
+    "badge": "KIẾN TRÚC MÔ-ĐUN",
+    "title": "4 Trụ Cột Nền Tảng Trong Hệ Sinh Thái InfiniLab HRM",
+    "description": "Thiết kế tối ưu cho khả năng chịu tải cao, không có điểm nghẽn đơn lẻ, quản lý trọn vẹn vòng đời nhân viên từ khi ứng tuyển đến thăng tiến.",
+    "pillars": {
+      "backend": {
+        "tag": "HỆ THỐNG LÕI BACKEND",
+        "title": "NestJS Enterprise Microservices",
+        "description": "Backend vững chắc với cơ chế bộ nhớ đệm Redis tốc độ cao, JWT luân chuyển kép, xác thực 2 bước 2FA, phân quyền RBAC và ghi vết kiểm toán tự động.",
+        "specs": [
+          "NestJS v10+",
+          "Cụm Redis Caching",
+          "MongoDB / PostgreSQL",
+          "Swagger API v3"
+        ]
+      },
+      "admin": {
+        "tag": "DASHBOARD ĐIỀU HÀNH",
+        "title": "Slash Admin Command Center",
+        "description": "Cổng thông tin máy tính siêu mượt mà xây dựng trên React 19, Vite và shadcn/ui. Tích hợp sơ đồ tổ chức trực quan, giám sát chuyên cần và luồng duyệt linh hoạt.",
+        "specs": [
+          "React 19 & Vite",
+          "shadcn/ui & Tailwind",
+          "Cây Sơ Đồ Tổ Chức",
+          "Dữ Liệu Thời Gian Thực"
+        ]
+      },
+      "recruitment": {
+        "tag": "BỘ CÔNG CỤ TUYỂN DỤNG AI",
+        "title": "Phễu Tuyển Dụng & Đánh Giá Tài Năng",
+        "description": "Chuẩn hóa mô tả công việc bằng AI, bóc tách vector hàng loạt CV, ngân hàng câu hỏi thi trắc nghiệm chuyên môn, hồ sơ 360 và chuyển thẳng vào HRM chỉ với 1 click.",
+        "specs": [
+          "Tạo JD Chuẩn Bằng LLM",
+          "Đối Soát CV Vector",
+          "Ngân Hàng Bài Thi Đánh Giá",
+          "Kích Hoạt Tài Khoản Tức Thì"
+        ]
+      },
+      "mobile": {
+        "tag": "ỨNG DỤNG DI ĐỘNG",
+        "title": "Expo React Native Employee App",
+        "description": "Ứng dụng đa nền tảng iOS & Android với tính năng chống gian lận chấm công GPS/Wifi, thông báo đẩy, chọn thực đơn cơm trưa và đặt phòng họp thông minh.",
+        "specs": [
+          "Expo & React Native",
+          "Chống Gian Lận GPS/BSSID",
+          "Thẻ Cơm Trưa Số",
+          "Công Cụ Đặt Phòng Họp"
+        ]
+      }
+    }
+  },
+  "recruitment": {
+    "badge": "QUY TRÌNH TUYỂN DỤNG THÔNG MINH",
+    "title": "Từ Tạo JD Bằng AI Đến Tuyển Dụng Thành Công Chỉ Với 1 Click",
+    "description": "Tiết kiệm 80% thời gian tuyển dụng nhờ tự động bóc tách CV, bài kiểm tra năng lực chuẩn hóa và đồng bộ tức thì vào hồ sơ nhân viên chính thức.",
+    "stages": {
+      "step1": {
+        "number": "01",
+        "title": "Chuẩn Hóa JD Bằng AI",
+        "description": "Tạo bản mô tả công việc chuẩn chỉnh, không thiên vị với ma trận kỹ năng và trọng số đánh giá năng lực rõ ràng."
+      },
+      "step2": {
+        "number": "02",
+        "title": "Bóc Tách & Lọc Hàng Loạt CV",
+        "description": "Xử lý hàng trăm file CV PDF/Word chỉ trong vài giây. Trích xuất kinh nghiệm làm việc, kỹ năng công nghệ và tính toán điểm phù hợp."
+      },
+      "step3": {
+        "number": "03",
+        "title": "Kiểm Tra Năng Lực Trực Tuyến",
+        "description": "Gửi bài kiểm tra năng lực tự động tính giờ từ ngân hàng câu hỏi, chấm điểm tức thì và báo cáo phân tích chi tiết."
+      },
+      "step4": {
+        "number": "04",
+        "title": "Hồ Sơ 360 Ứng Viên",
+        "description": "Góc nhìn toàn diện về lịch sử ứng viên, ghi chú phỏng vấn, biểu đồ điểm đánh giá và mức lương kỳ vọng cho ban điều hành xét duyệt."
+      },
+      "step5": {
+        "number": "05",
+        "title": "Đưa Vào Nhân Sự Với 1 Chạm",
+        "description": "Chuyển ứng viên trúng tuyển thành nhân viên chính thức trong nháy mắt: tự tạo tài khoản, gán phòng ban và lộ trình hội nhập."
+      }
+    },
+    "candidateCard": {
+      "name": "Nguyễn Hoàng Minh",
+      "role": "Kỹ Sư Phần Mềm Cao Cấp (Fullstack)",
+      "score": "96% Độ Phù Hợp AI",
+      "examResult": "Đạt (94/100)",
+      "experience": "6,5 năm kinh nghiệm",
+      "status": "Sẵn Sàng Tiếp Nhận"
+    }
+  },
+  "operations": {
+    "badge": "VẬN HÀNH HÀNG NGÀY",
+    "title": "Thiết Kế Cho Mọi Hoạt Động Nhân Sự Thường Nhật",
+    "description": "Tự động hóa chấm công, luồng xét duyệt và tiện ích nơi làm việc để bộ phận Nhân sự tập trung vào con người và chiến lược phát triển.",
+    "features": {
+      "attendance": {
+        "title": "Chấm Công Chống Gian Lận GPS & Wifi",
+        "description": "Chấm công trên điện thoại hoặc máy sinh trắc học dựa trên tọa độ hàng rào ảo và địa chỉ BSSID Wifi văn phòng, triệt tiêu việc chấm công hộ."
+      },
+      "leave": {
+        "title": "Luồng Duyệt Đơn Nghỉ Phép Đa Cấp",
+        "description": "Quy trình phê duyệt linh hoạt theo từng cấp bậc (Trưởng nhóm -> Trưởng phòng -> Giám đốc HR) kèm trừ phép tự động và đồng bộ lịch."
+      },
+      "canteen": {
+        "title": "Căng-Tin Số & Đặt Suất Ăn Trưa",
+        "description": "Đặt cơm trưa hàng ngày cho nhân viên với các lưu ý dinh dưỡng/dị ứng, dự báo công suất bếp và tự động trừ vào bảng phụ cấp."
+      },
+      "rooms": {
+        "title": "Đặt Phòng Họp & Tài Nguyên Thông Minh",
+        "description": "Xem trạng thái phòng họp trống theo thời gian thực, lọc theo thiết bị tiện ích, đặt phòng định kỳ và tránh trùng lịch họp."
+      }
+    }
+  },
+  "techArchitecture": {
+    "badge": "BẢO MẬT & HẠ TẦNG DOANH NGHIỆP",
+    "title": "Kiến Trúc Đáng Tin Cậy Cho Quy Mô Hàng Ngàn Nhân Sự",
+    "description": "Triển khai trên nguyên tắc bảo mật Zero-Trust, phân lập dữ liệu nghiêm ngặt, bộ nhớ đệm phản hồi siêu nhanh và tài liệu API chuẩn hóa.",
+    "highlights": {
+      "security": {
+        "title": "Bảo Mật Zero-Trust & 2FA",
+        "description": "Cặp khóa JWT access/refresh token luân phiên, xác thực hai lớp TOTP và ma trận phân quyền chi tiết theo vai trò RBAC."
+      },
+      "performance": {
+        "title": "Độ Trễ Phản Hồi Dưới 50ms",
+        "description": "Bộ nhớ đệm phân tán Redis và chỉ mục cơ sở dữ liệu tối ưu cho đỉnh điểm hơn 10.000 lượt chấm công đồng thời mỗi sáng."
+      },
+      "audit": {
+        "title": "Nhật Ký Kiểm Toán Bất Biến",
+        "description": "Mọi thay đổi cấu hình, điều chỉnh lương và thao tác phê duyệt đều được ghi vết bảo mật phục vụ tiêu chuẩn ISO và SOC2."
+      },
+      "api": {
+        "title": "OpenAPI 3.0 & Webhooks",
+        "description": "Đặc tả Swagger tiêu chuẩn hỗ trợ sinh mã nguồn TypeScript SDK tự động và dễ dàng tích hợp với hệ thống ERP doanh nghiệp."
+      }
+    }
+  },
+  "showcase": {
+    "badge": "MÔ PHỎNG THỰC TẾ",
+    "title": "Trải Nghiệm Trực Quan Giao Diện Slash Admin",
+    "description": "Khám phá giao diện quản lý sắc sảo, trực quan với đầy đủ biểu đồ dữ liệu được các trưởng bộ phận và giám đốc nhân sự tin dùng.",
+    "metrics": {
+      "totalEmployees": "Nhân Sự Đang Làm Việc",
+      "attendanceRate": "Tỷ Lệ Chuyên Cần",
+      "avgWorkHours": "Giờ Làm TB/Ngày",
+      "recruitingOpenings": "Vị Trí Đang Tuyển"
+    },
+    "recentEmployees": "Nhật Ký Chấm Công Gần Nhất",
+    "statusOnTime": "Đúng Giờ",
+    "statusLate": "Muộn (12p)",
+    "statusRemote": "Làm Từ Xa (Đã Duyệt)"
+  },
+  "cta": {
+    "badge": "BẮT ĐẦU CHUYỂN ĐỔI NGAY HÔM NAY",
+    "title": "Hiện Đại Hóa Toàn Diện Bộ Máy Quản Trị Với InfiniLab HRM",
+    "description": "Đăng ký buổi tư vấn trực tiếp cùng chuyên gia giải pháp của chúng tôi để tìm hiểu cách hệ sinh thái HRM tích hợp vào hệ thống doanh nghiệp bạn.",
+    "btnContact": "Yêu Cầu Tư Vấn Giải Pháp",
+    "btnPricing": "Tìm Hiểu Các Gói Triển Khai",
+    "guarantee": "Tuân thủ SOC2 • Sẵn sàng chuẩn ISO/IEC 27001 • Triển khai Cloud hoặc On-Premises"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "badge": "Contact us",
+  "titleLine1": "Build the Future with AI-",
+  "titleLine2": "Accelerated Engineering.",
+  "description": "Have a technical challenge? Our experts provide a detailed roadmap and project estimate within <hours>24 hours</hours>.",
+  "callUs": "Call us at: (+84)39-340-8989",
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "We're here to help",
+    "description": "Have a technical challenge? Our experts provide a detailed roadmap and project estimate within 24 hours."
+  },
+  "benefitsHeading": "Your benefits:",
+  "benefits": {
+    "productivity": { "label": "AI-Driven Productivity:", "description": "40x faster development cycles using internal AI tools." },
+    "precision": { "label": "Enterprise Precision:", "description": "Global ISO/GDPR standards from a team with 5+ years of US/AU delivery." },
+    "scaling": { "label": "Transparent Scaling:", "description": "Ownership of 100% source code with agile, outcome-based pricing." }
+  },
+  "nextStepsHeading": "What happens next?",
+  "nextSteps": {
+    "discovery": { "title": "Discovery Call:", "description": "A 30-minute deep dive into goals." },
+    "roadmap": { "title": "Strategic Roadmap:", "description": "Technical design & fixed quote." },
+    "kickoff": { "title": "Rapid Kick-off:", "description": "Seamless team integration." }
+  },
+  "form": {
+    "heading": "Schedule a Free Consultation",
+    "firstName": "First name",
+    "firstNamePlaceholder": "John",
+    "lastName": "Last name",
+    "lastNamePlaceholder": "Doe",
+    "company": "Company / Organization",
+    "companyPlaceholder": "Your Company",
+    "email": "Company email",
+    "emailPlaceholder": "you@company.com",
+    "phone": "Phone",
+    "phonePlaceholder": "",
+    "servicesLabel": "How Can We Help You?",
+    "servicesPlaceholder": "Select Option",
+    "servicesOptions": {
+      "web": "Web Development",
+      "mobile": "Mobile Development",
+      "aiAutomation": "AI & Automation",
+      "blockchain": "Blockchain",
+      "other": "Other"
+    },
+    "message": "Message",
+    "messagePlaceholder": "To better assist you, please describe how we can help...",
+    "submit": "Submit Request",
+    "submitting": "Sending...",
+    "successMessage": "Thanks! We received your message and will reply soon.",
+    "genericError": "Something went wrong."
+  }
+}

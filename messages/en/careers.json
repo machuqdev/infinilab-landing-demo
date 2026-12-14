@@ -1,0 +1,266 @@
+{
+  "hero": {
+    "badge": "Careers & Join Our Team",
+    "title": "Shaping the Future of Technology with Infinilab",
+    "subtitle": "We bring together the brightest engineers, AI researchers, and system architects to build breakthrough solutions at global scale. Discover your next career opportunity today.",
+    "exploreButton": "Explore Open Roles",
+    "cultureButton": "Culture & Benefits"
+  },
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Global Projects",
+      "sub": "Delivered across US, Japan, Singapore"
+    },
+    {
+      "value": "98%",
+      "label": "Team Satisfaction",
+      "sub": "High retention & long-term growth rate"
+    },
+    {
+      "value": "100%",
+      "label": "Elite Engineers",
+      "sub": "Top-tier tech leaders & architects"
+    },
+    {
+      "value": "Top 1%",
+      "label": "Compensation & Perks",
+      "sub": "Competitive compensation + Token/ESOP"
+    }
+  ],
+  "filters": {
+    "searchPlaceholder": "Search by title, skills (Next.js, Python, Solidity...)...",
+    "searchButton": "Search",
+    "department": "Department",
+    "allDepartments": "All Departments",
+    "workplace": "Workplace",
+    "allWorkplaces": "All Workplaces",
+    "workplaceOnsite": "Onsite",
+    "workplaceHybrid": "Hybrid",
+    "workplaceRemote": "Remote",
+    "level": "Experience Level",
+    "allLevels": "All Levels",
+    "levelIntern": "Intern / Student",
+    "levelJunior": "Junior (0 - 2 years)",
+    "levelMiddle": "Middle (2 - 4 years)",
+    "levelSenior": "Senior (4+ years)",
+    "levelLead": "Lead / Tech Manager",
+    "popularKeywords": "Popular keywords:",
+    "showing": "Showing",
+    "positionsMatching": "matching positions",
+    "reset": "Reset filters"
+  },
+  "openPositions": {
+    "eyebrow": "Career Opportunities",
+    "title": "Open Positions",
+    "allTab": "All",
+    "loading": "Loading career opportunities...",
+    "emptyTitle": "No matching positions found",
+    "emptyDesc": "Sorry, no open roles match your current search criteria. Try modifying your keywords or resetting filters.",
+    "resetButton": "Reset filters"
+  },
+  "card": {
+    "hot": "Hot Position",
+    "hiring": "Hiring",
+    "negotiable": "Negotiable",
+    "deadline": "Deadline",
+    "viewDetails": "View Details",
+    "applyNow": "Apply Now"
+  },
+  "perks": {
+    "eyebrow": "Perks & Benefits",
+    "title": "Why You'll Love Working at Infinilab",
+    "subtitle": "We know that extraordinary people need an exceptional launchpad. At Infinilab, your well-being and holistic professional growth are our top priority.",
+    "items": [
+      {
+        "title": "Superior Compensation & Bonuses",
+        "desc": "Globally competitive salary, biannual performance reviews, milestone project bonuses, and attractive token/ESOP programs."
+      },
+      {
+        "title": "Top-Tier Equipment",
+        "desc": "Brand-new high-spec MacBook Pro M3 Max / M4 laptops paired with dual 4K displays and ergonomic accessories."
+      },
+      {
+        "title": "Comprehensive VIP Healthcare",
+        "desc": "Premium private health and dental insurance covering leading international hospitals for you and your dependents."
+      },
+      {
+        "title": "Flexible Work (Hybrid / Remote)",
+        "desc": "An output-driven, autonomy-first culture with generous remote work allowances and modern collaborative spaces."
+      },
+      {
+        "title": "Learning & Certification Budget",
+        "desc": "100% sponsorship for world-class certifications (AWS, Google Cloud AI, CFA) and international tech conference tickets."
+      },
+      {
+        "title": "Annual Retreats & Team Building",
+        "desc": "5-star luxury company retreats, quarterly team bonding activities, and an office pantry stocked with specialty coffee and snacks."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Clear Process",
+    "title": "4 Steps to Join Infinilab",
+    "subtitle": "A transparent, streamlined recruitment process that respects your time and craft.",
+    "items": [
+      {
+        "step": "01",
+        "title": "Apply Online",
+        "desc": "Select the right opportunity and submit your CV along with your Portfolio/GitHub in under 1 minute."
+      },
+      {
+        "step": "02",
+        "title": "Screening & Tech Interview",
+        "desc": "Our talent team responds within 48 hours to schedule an in-depth technical discussion with our Engineering Leads."
+      },
+      {
+        "step": "03",
+        "title": "Cultural Fit & Offer",
+        "desc": "Meet company leadership to align on long-term career aspirations and receive your formal offer letter."
+      },
+      {
+        "step": "04",
+        "title": "Onboarding & Journey",
+        "desc": "Get fully equipped with gear, assigned a dedicated onboarding buddy, and officially kick off your journey at Infinilab."
+      }
+    ]
+  },
+  "modal": {
+    "title": "Apply for",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "address": "Location / City",
+    "portfolio": "Portfolio / GitHub / LinkedIn URL",
+    "coverNote": "Cover Letter / Note",
+    "uploadCv": "Upload your CV (PDF, DOCX)",
+    "chooseFile": "Select File",
+    "submitting": "Submitting application...",
+    "submit": "Submit Application",
+    "successTitle": "Application Submitted!",
+    "successDesc": "Thank you for your interest. Our recruitment team will review your application and respond within 48 business hours.",
+    "close": "Close",
+    "selectCv": "Select CV for Application",
+    "usePrimaryCv": "Use Primary CV",
+    "useSecondaryCv": "Use Secondary CV",
+    "uploadNewCv": "Upload a new CV from computer"
+  },
+  "preview": {
+    "hoverTip": "Tip: Hover over any job card to view quick details",
+    "jobDescription": "Job Description",
+    "jobRequirements": "Job Requirements",
+    "jobBenefits": "Welfare & Benefits",
+    "quickApply": "Apply Now",
+    "quickView": "View Details",
+    "continuous": "Actively Hiring",
+    "companyName": "Infinilab Vietnam Co., Ltd.",
+    "selectPrompt": "Hover over any job position on the left to preview details.",
+    "skillsRequired": "Required Skills",
+    "vacanciesCount": "positions",
+    "closed": "Closed",
+    "draft": "Draft"
+  },
+  "profile": {
+    "title": "Profile & Career Applications",
+    "subtitle": "Manage your candidate profile, stored CV documents, and track application status",
+    "tabs": {
+      "profile": "Candidate Profile",
+      "cv": "CV Management",
+      "applied": "Applied Jobs",
+      "saved": "Saved Jobs"
+    },
+    "candidate": {
+      "title": "Candidate Details",
+      "fullName": "Full Name",
+      "email": "Contact Email",
+      "phone": "Phone Number",
+      "headline": "Professional Headline",
+      "desiredRole": "Desired Position",
+      "expectedSalary": "Expected Salary",
+      "experienceYears": "Years of Experience",
+      "location": "Location",
+      "skills": "Core Skills",
+      "bio": "Bio & Career Objectives",
+      "save": "Save Profile",
+      "savedSuccess": "Profile updated successfully!",
+      "saveButton": "Save Profile"
+    },
+    "cvManager": {
+      "title": "CV & Resume Management",
+      "subtitle": "You can store up to 2 resumes (1 Primary CV and 1 Secondary CV) for fast 1-click applications.",
+      "primaryTitle": "Primary CV",
+      "primaryBadge": "Default for applying",
+      "secondaryTitle": "Secondary CV",
+      "secondaryBadge": "Alternative",
+      "empty": "No CV uploaded yet",
+      "uploadPrimary": "Upload Primary CV (PDF)",
+      "uploadSecondary": "Upload Secondary CV (PDF)",
+      "viewOnline": "View Online",
+      "download": "Download",
+      "delete": "Delete",
+      "setPrimary": "Set as Primary",
+      "replace": "Replace File",
+      "uploadedAt": "Uploaded at",
+      "uploadSuccess": "CV uploaded successfully!",
+      "deleteSuccess": "CV removed.",
+      "setPrimarySuccess": "Updated primary CV."
+    },
+    "applied": {
+      "title": "Applied Positions",
+      "empty": "You have not applied for any positions yet.",
+      "explore": "Explore Open Jobs",
+      "colJob": "Position",
+      "colDate": "Date Applied",
+      "colStatus": "Application Status",
+      "colCV": "Submitted CV",
+      "colNotes": "HR Notes"
+    },
+    "saved": {
+      "title": "Saved Jobs",
+      "empty": "No saved jobs yet.",
+      "explore": "Explore Jobs",
+      "applyNow": "Apply Now",
+      "viewDetail": "View Details",
+      "remove": "Unsave"
+    }
+  },
+  "detail": {
+    "loading": "Loading job position details...",
+    "notFoundTitle": "Position not found or closed",
+    "notFoundDesc": "We're sorry, this job opening may have expired or the link is incorrect.",
+    "careers": "Careers",
+    "companyLabel": "Company:",
+    "backToList": "Back to Job Openings",
+    "vacancies": "Number of vacancies",
+    "deadline": "Deadline",
+    "created": "Created",
+    "salaryRange": "Salary range",
+    "workplace": "Workplace",
+    "description": "Description",
+    "requirement": "Requirement",
+    "welfare": "Welfare",
+    "skills": "Required Skills",
+    "companyInfo": "Company Information",
+    "verifiedEmployer": "Verified Employer",
+    "companySize": "Company size",
+    "companySizeVal": "50 - 100 members",
+    "location": "Location",
+    "industry": "Industry",
+    "industryVal": "AI Solutions, Blockchain & Enterprise Tech",
+    "viewCompany": "VIEW COMPANY",
+    "readyToApply": "Ready to seize new opportunities?",
+    "applyDesc": "Apply today to become part of our elite engineering and technology team at Infinilab.",
+    "applyNow": "Apply Now",
+    "saveJob": "Save Job",
+    "savedJob": "Job Saved",
+    "shareJob": "Share Job",
+    "copied": "Copied!",
+    "hotBadge": "Hot Role",
+    "hiringBadge": "Hiring",
+    "draftBadge": "Draft",
+    "closedBadge": "Closed",
+    "continuous": "Continuous",
+    "justPosted": "Just posted",
+    "negotiable": "Negotiable"
+  }
+}

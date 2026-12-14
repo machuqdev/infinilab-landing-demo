@@ -1,0 +1,266 @@
+{
+  "hero": {
+    "badge": "Tuyển Dụng & Gia Nhập Đội Ngũ",
+    "title": "Kiến tạo tương lai công nghệ cùng Infinilab",
+    "subtitle": "Chúng tôi quy tụ những kỹ sư, nhà nghiên cứu AI và kiến trúc sư hệ thống xuất sắc nhất để tạo ra các giải pháp đột phá trên quy mô toàn cầu. Khám phá cơ hội nghề nghiệp ngay hôm nay.",
+    "exploreButton": "Khám phá vị trí mở",
+    "cultureButton": "Văn hóa & Đãi ngộ"
+  },
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Dự án Quốc tế",
+      "sub": "Triển khai tại Mỹ, Nhật, Singapore"
+    },
+    {
+      "value": "98%",
+      "label": "Độ hài lòng nhân sự",
+      "sub": "Tỷ lệ gắn bó & phát triển dài hạn"
+    },
+    {
+      "value": "100%",
+      "label": "Kỹ sư chuyên môn cao",
+      "sub": "Top-tier tech leaders & architects"
+    },
+    {
+      "value": "Top 1%",
+      "label": "Thu nhập & Đãi ngộ",
+      "sub": "Lương thưởng cạnh tranh + Token/ESOP"
+    }
+  ],
+  "filters": {
+    "searchPlaceholder": "Tìm theo vị trí, kỹ năng (Next.js, Python, Solidity...)...",
+    "searchButton": "Tìm kiếm",
+    "department": "Phòng ban",
+    "allDepartments": "Tất cả phòng ban",
+    "workplace": "Hình thức làm việc",
+    "allWorkplaces": "Tất cả hình thức",
+    "workplaceOnsite": "Làm tại văn phòng (Onsite)",
+    "workplaceHybrid": "Linh hoạt kết hợp (Hybrid)",
+    "workplaceRemote": "Làm việc từ xa (Remote)",
+    "level": "Cấp bậc / Kinh nghiệm",
+    "allLevels": "Tất cả cấp bậc",
+    "levelIntern": "Intern / Thực tập sinh",
+    "levelJunior": "Junior (0 - 2 năm)",
+    "levelMiddle": "Middle (2 - 4 năm)",
+    "levelSenior": "Senior (4+ năm)",
+    "levelLead": "Lead / Quản lý kỹ thuật",
+    "popularKeywords": "Từ khóa phổ biến:",
+    "showing": "Hiển thị",
+    "positionsMatching": "vị trí phù hợp",
+    "reset": "Đặt lại bộ lọc"
+  },
+  "openPositions": {
+    "eyebrow": "Cơ Hội Nghề Nghiệp",
+    "title": "Các Vị Trí Đang Mở Tuyển",
+    "allTab": "Tất cả",
+    "loading": "Đang tải danh sách cơ hội nghề nghiệp...",
+    "emptyTitle": "Không tìm thấy vị trí phù hợp",
+    "emptyDesc": "Rất tiếc không có vị trí nào khớp với tiêu chí tìm kiếm hiện tại của bạn. Hãy thử thay đổi từ khóa hoặc đặt lại bộ lọc.",
+    "resetButton": "Đặt lại bộ lọc"
+  },
+  "card": {
+    "hot": "Vị trí Hot",
+    "hiring": "Đang tuyển",
+    "negotiable": "Thương lượng",
+    "deadline": "Hạn",
+    "viewDetails": "Xem chi tiết",
+    "applyNow": "Ứng tuyển ngay"
+  },
+  "perks": {
+    "eyebrow": "Đãi Ngộ & Phúc Lợi",
+    "title": "Tại Sao Bạn Sẽ Yêu Thích Làm Việc Tại Infinilab?",
+    "subtitle": "Chúng tôi hiểu rằng những con người xuất chúng cần một bệ phóng xứng tầm. Tại Infinilab, sự hài lòng và phát triển toàn diện của bạn luôn là ưu tiên hàng đầu.",
+    "items": [
+      {
+        "title": "Thu nhập & Thưởng vượt trội",
+        "desc": "Mức lương cạnh tranh theo chuẩn quốc tế, xét tăng lương 2 lần/năm kèm cơ chế thưởng dự án và Token/Cổ phần ESOP hấp dẫn."
+      },
+      {
+        "title": "Trang thiết bị tối tân",
+        "desc": "Cấp mới MacBook Pro M3 Max / M4 cấu hình cao cùng màn hình 4K và phụ kiện công nghệ theo nhu cầu công việc."
+      },
+      {
+        "title": "Bảo hiểm sức khỏe VIP",
+        "desc": "Gói chăm sóc y tế toàn diện tại các bệnh viện quốc tế hàng đầu (Vinmec, Việt Pháp) cho bản thân và người thân."
+      },
+      {
+        "title": "Làm việc linh hoạt (Hybrid/Remote)",
+        "desc": "Văn hóa trao quyền và đánh giá dựa trên kết quả (Output-driven), hỗ trợ làm việc linh hoạt từ xa hoặc tại văn phòng."
+      },
+      {
+        "title": "Ngân sách học tập & Chứng chỉ",
+        "desc": "Tài trợ 100% chi phí thi chứng chỉ quốc tế (AWS, Google Cloud AI, CFA) và vé tham dự các hội thảo công nghệ toàn cầu."
+      },
+      {
+        "title": "Du lịch nghỉ dưỡng & Team Building",
+        "desc": "Nghỉ dưỡng resort 5 sao thường niên, team building hàng quý, pantry ngập tràn cà phê hảo hạng, trà bánh mỗi ngày."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Quy Trình Rõ Ràng",
+    "title": "4 Bước Gia Nhập Infinilab",
+    "subtitle": "Quy trình tuyển dụng minh bạch, tinh gọn và tôn trọng thời gian của ứng viên.",
+    "items": [
+      {
+        "step": "01",
+        "title": "Nộp hồ sơ trực tuyến",
+        "desc": "Lựa chọn vị trí phù hợp và gửi CV kèm Portfolio/GitHub qua cổng tuyển dụng chỉ trong 1 phút."
+      },
+      {
+        "step": "02",
+        "title": "Sàng lọc & Tech Interview",
+        "desc": "Đội ngũ HR phản hồi trong vòng 48h và kết nối buổi phỏng vấn kỹ thuật trực tiếp cùng Technical Lead."
+      },
+      {
+        "step": "03",
+        "title": "Trao đổi văn hóa & Offer",
+        "desc": "Gặp gỡ ban lãnh đạo, lắng nghe định hướng phát triển sự nghiệp và nhận thư mời làm việc (Offer letter)."
+      },
+      {
+        "step": "04",
+        "title": "Onboarding & Đồng hành",
+        "desc": "Được trang bị đầy đủ máy móc, buddy hướng dẫn tận tâm và chính thức bắt đầu hành trình tại Infinilab."
+      }
+    ]
+  },
+  "modal": {
+    "title": "Ứng tuyển vị trí",
+    "fullName": "Họ và tên",
+    "email": "Địa chỉ Email",
+    "phone": "Số điện thoại",
+    "address": "Địa chỉ / Thành phố",
+    "portfolio": "Link Portfolio / GitHub / LinkedIn",
+    "coverNote": "Đôi lời giới thiệu / Thư ngỏ",
+    "uploadCv": "Tải lên CV ứng tuyển (PDF, DOCX)",
+    "chooseFile": "Chọn tập tin",
+    "submitting": "Đang gửi hồ sơ...",
+    "submit": "Gửi hồ sơ ứng tuyển",
+    "successTitle": "Nộp hồ sơ thành công!",
+    "successDesc": "Cảm ơn bạn đã quan tâm. Đội ngũ tuyển dụng sẽ phản hồi trong vòng 48h làm việc.",
+    "close": "Đóng",
+    "selectCv": "Chọn CV ứng tuyển",
+    "usePrimaryCv": "Sử dụng CV chính",
+    "useSecondaryCv": "Sử dụng CV phụ",
+    "uploadNewCv": "Tải lên CV mới từ máy tính"
+  },
+  "preview": {
+    "hoverTip": "Gợi ý: Di chuột vào thẻ việc làm để xem chi tiết nhanh",
+    "jobDescription": "Mô tả công việc",
+    "jobRequirements": "Yêu cầu ứng viên",
+    "jobBenefits": "Quyền lợi được hưởng",
+    "quickApply": "Ứng tuyển",
+    "quickView": "Xem chi tiết",
+    "continuous": "Tuyển liên tục",
+    "companyName": "Công ty TNHH Infinilab Việt Nam",
+    "selectPrompt": "Di chuột vào bất kỳ vị trí nào bên trái để xem trước thông tin chi tiết.",
+    "skillsRequired": "Kỹ năng yêu cầu",
+    "vacanciesCount": "vị trí",
+    "closed": "Đã đóng",
+    "draft": "Bản nháp"
+  },
+  "profile": {
+    "title": "Hồ sơ & Ứng tuyển nghề nghiệp",
+    "subtitle": "Quản lý thông tin cá nhân, hồ sơ CV ứng tuyển và theo dõi tiến độ tuyển dụng",
+    "tabs": {
+      "profile": "Hồ sơ cá nhân",
+      "cv": "Quản lý CV",
+      "applied": "Việc đã ứng tuyển",
+      "saved": "Việc đã lưu"
+    },
+    "candidate": {
+      "title": "Hồ sơ ứng viên",
+      "fullName": "Họ và tên",
+      "email": "Email liên hệ",
+      "phone": "Số điện thoại",
+      "headline": "Chức danh nghề nghiệp",
+      "desiredRole": "Vị trí mong muốn",
+      "expectedSalary": "Mức lương mong muốn",
+      "experienceYears": "Kinh nghiệm làm việc",
+      "location": "Địa điểm",
+      "skills": "Kỹ năng chuyên môn cốt lõi",
+      "bio": "Giới thiệu bản thân & Mục tiêu",
+      "save": "Lưu thông tin hồ sơ",
+      "savedSuccess": "Đã lưu thông tin hồ sơ thành công!",
+      "saveButton": "Lưu thông tin hồ sơ"
+    },
+    "cvManager": {
+      "title": "Quản lý hồ sơ CV",
+      "subtitle": "Hệ thống hỗ trợ lưu trữ tối đa 2 bản CV (1 CV chính và 1 CV phụ) để nộp ứng tuyển chỉ với 1 cú click.",
+      "primaryTitle": "CV Chính",
+      "primaryBadge": "Mặc định ứng tuyển",
+      "secondaryTitle": "CV Phụ",
+      "secondaryBadge": "Dự phòng",
+      "empty": "Chưa có CV nào được lưu",
+      "uploadPrimary": "Tải lên CV chính (PDF)",
+      "uploadSecondary": "Tải lên CV phụ (PDF)",
+      "viewOnline": "Xem online",
+      "download": "Tải về",
+      "delete": "Xóa",
+      "setPrimary": "Đặt làm CV chính",
+      "replace": "Thay thế tệp",
+      "uploadedAt": "Tải lên lúc",
+      "uploadSuccess": "Tải lên CV thành công!",
+      "deleteSuccess": "Đã xóa CV.",
+      "setPrimarySuccess": "Đã đặt làm CV chính thành công."
+    },
+    "applied": {
+      "title": "Danh sách vị trí đã nộp hồ sơ",
+      "empty": "Bạn chưa ứng tuyển vị trí nào.",
+      "explore": "Khám phá việc làm ngay",
+      "colJob": "Vị trí ứng tuyển",
+      "colDate": "Ngày nộp",
+      "colStatus": "Trạng thái hồ sơ",
+      "colCV": "CV đã nộp",
+      "colNotes": "Ghi chú từ HR"
+    },
+    "saved": {
+      "title": "Danh sách công việc đã lưu",
+      "empty": "Bạn chưa lưu công việc nào.",
+      "explore": "Tìm việc làm ngay",
+      "applyNow": "Ứng tuyển ngay",
+      "viewDetail": "Xem chi tiết",
+      "remove": "Bỏ lưu"
+    }
+  },
+  "detail": {
+    "loading": "Đang tải thông tin vị trí tuyển dụng...",
+    "notFoundTitle": "Vị trí không tồn tại hoặc đã đóng",
+    "notFoundDesc": "Rất tiếc, cơ hội nghề nghiệp này có thể đã hết hạn nhận hồ sơ hoặc đường dẫn không chính xác.",
+    "careers": "Tuyển dụng",
+    "companyLabel": "Công ty:",
+    "backToList": "Quay lại danh sách việc làm",
+    "vacancies": "Số lượng tuyển",
+    "deadline": "Hạn nộp hồ sơ",
+    "created": "Ngày đăng",
+    "salaryRange": "Mức lương",
+    "workplace": "Địa điểm làm việc",
+    "description": "Mô tả công việc",
+    "requirement": "Yêu cầu ứng viên",
+    "welfare": "Quyền lợi được hưởng",
+    "skills": "Kỹ năng chuyên môn",
+    "companyInfo": "Thông tin công ty",
+    "verifiedEmployer": "Nhà tuyển dụng xác thực",
+    "companySize": "Quy mô công ty",
+    "companySizeVal": "50 - 100 nhân sự",
+    "location": "Địa chỉ văn phòng",
+    "industry": "Lĩnh vực hoạt động",
+    "industryVal": "AI Solutions, Blockchain & Enterprise Tech",
+    "viewCompany": "XEM CÔNG TY",
+    "readyToApply": "Sẵn sàng đón nhận cơ hội mới?",
+    "applyDesc": "Nộp hồ sơ ngay hôm nay để trở thành một phần trong đội ngũ kỹ sư và chuyên gia công nghệ tại Infinilab.",
+    "applyNow": "Nộp CV ứng tuyển ngay",
+    "saveJob": "Lưu việc làm",
+    "savedJob": "Đã lưu việc làm",
+    "shareJob": "Chia sẻ tin",
+    "copied": "Đã sao chép!",
+    "hotBadge": "Vị trí Hot",
+    "hiringBadge": "Đang tuyển",
+    "draftBadge": "Bản nháp",
+    "closedBadge": "Đã đóng",
+    "continuous": "Tuyển liên tục",
+    "justPosted": "Mới đăng",
+    "negotiable": "Thỏa thuận theo năng lực"
+  }
+}

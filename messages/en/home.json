@@ -1,0 +1,82 @@
+{
+  "whatWeDo": {
+    "eyebrow": "What we do",
+    "titleLine1": "You scale the vision.",
+    "titleLine2": "We build what powers it.",
+    "description": "From strategy to product delivery, we build AI-first platforms, digital experiences, and cloud ecosystems that empower teams to move faster and scale with confidence."
+  },
+  "hero": {
+    "badge": "AI-Accelerated Engineering",
+    "title": "AI-Accelerated Engineering. Youthful Agility. Global Excellence.",
+    "description": "A dynamic team of tech innovators mastering complex challenges. We integrate AI into every stage of development to deliver high-performance software with 40% greater efficiency and uncompromised quality.",
+    "ctaPrimary": "Get a Project Estimate",
+    "ctaSecondary": "Explore Our Proven Solutions",
+    "floatingBadgeTitle": "50+ Engineers",
+    "floatingBadgeSubtitle": "Building with you",
+    "stats": {
+      "years": { "label": "5 Years", "description": "Half a decade of digital innovation." },
+      "retention": { "label": "98%", "description": "Client retention & strategic partnership." },
+      "projects": { "label": "50+ Projects", "description": "Successful global deployments across JP, UK, VN." },
+      "rating": { "label": "5.0 Rating", "description": "Top-rated software development partner." }
+    }
+  },
+  "benefits": {
+    "items": {
+      "costEfficiency": {
+        "title": "AI-Driven Cost Efficiency",
+        "description": "We maximize ROI by using Generative AI to eliminate operational overhead, offering enterprise-grade solutions at competitive offshore rates."
+      },
+      "speedToMarket": {
+        "title": "Accelerated Speed-to-Market",
+        "description": "Our AI-enhanced Agile Factory compresses development cycles by 40%, deploying production-ready solutions in weeks, not months."
+      },
+      "quality": {
+        "title": "Enterprise-Grade Quality",
+        "description": "Global ISO/GDPR standards reinforced by AI-automated QA. 98% satisfaction score across 50+ successful global projects."
+      },
+      "scalability": {
+        "title": "Infinite Scalability",
+        "description": "Future-proof, cloud-native architectures (AWS/Azure) engineered to scale effortlessly from MVP to millions of users."
+      }
+    }
+  },
+  "solutions": {
+    "eyebrow": "How we do",
+    "title": "Solutions",
+    "description": "We help brands scale with modern software, AI, and digital transformation programs that deliver measurable results."
+  },
+  "partnerMarquee": {
+    "eyebrow": "Partners & Trusted Clients",
+    "title": "Trusted by Companies Worldwide"
+  },
+  "trustedPartners": {
+    "badge": "Partners",
+    "title": "Trusted by Industry Leaders & Enterprise Giants.",
+    "description": "We are the strategic engineering partner for Vietnam's leading ICT and Telecommunication corporations. From national-scale infrastructure to complex digital transformations, we deliver excellence that meets the highest enterprise standards."
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "Real reviews from Clutch and enterprise partners.",
+    "reviewsLabel": "10+ Reviews",
+    "previousLabel": "Previous testimonial",
+    "nextLabel": "Next testimonial",
+    "goToLabel": "Go to testimonial {number}",
+    "items": {
+      "leoPham": {
+        "quote": "Building a Gen-AI integrated platform like GenieTeach brings unique technical pressures. We didn't just need a vendor; we needed a true product partner, and that's exactly what we found in Infinilab. What sets them apart is their hands-on execution. From the initial consulting to architecting our AI infrastructure and managing ongoing maintenance, Infinilab stayed in the trenches with GenieTeach every step of the way. It's rare to find a team that treats your product as their own - they have been the backbone of our success.",
+        "name": "Leo Pham",
+        "role": "CEO of Unikom & GenieTeach"
+      },
+      "thuyNguyen": {
+        "quote": "Their AI architecture and delivery cadence helped us launch a global app with confidence and measurable growth. Infinilab's engineering team was deeply embedded in our workflow, handling everything from sprint planning to production deployment. The quality and speed of delivery exceeded our expectations.",
+        "name": "Thuy Nguyen",
+        "role": "VP of Product, EduShine"
+      },
+      "sonTran": {
+        "quote": "A rare combination of engineering excellence and consultative enterprise strategy. Infinilab didn't just build what we asked for — they challenged our assumptions and helped us arrive at a far better architecture. Their technical depth in cloud infrastructure and AI integration is truly world-class.",
+        "name": "Son Tran",
+        "role": "CTO, Hecta Labs"
+      }
+    }
+  }
+}

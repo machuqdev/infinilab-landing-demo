@@ -1,0 +1,26 @@
+{
+  "badge": "Tin Tức & Báo Cáo Công Nghệ",
+  "title": "Tin Tức & Báo Cáo Công Nghệ",
+  "subtitle": "Cập nhật các phân tích chuyên sâu về AI, Blockchain, Điện toán đám mây và Xu hướng công nghệ mới từ Infinilab.",
+  "featuredBadge": "Bài viết nổi bật",
+  "readArticle": "Đọc bài viết",
+  "allCategories": "Tất cả chủ đề",
+  "allNews": "Tất Cả Tin Tức",
+  "searchPlaceholder": "Tìm kiếm theo tiêu đề, danh mục, từ khóa, tác giả...",
+  "noResults": "Không tìm thấy bài viết nào phù hợp với từ khóa",
+  "clearFilter": "Xóa bộ lọc tìm kiếm",
+  "publishedAt": "Xuất bản",
+  "readingTime": "Thời gian đọc",
+  "views": "lượt xem",
+  "backToNews": "Quay lại danh sách bài viết",
+  "author": "Tác giả",
+  "share": "Chia sẻ bài viết",
+  "tableOfContents": "Mục Lục Bài Viết",
+  "relatedPosts": "Bài viết liên quan",
+  "newsletter": {
+    "title": "Đăng ký nhận tin tức công nghệ mới nhất",
+    "desc": "Nhận các bài phân tích chuyên sâu về AI & Blockchain hàng tuần trực tiếp vào hòm thư.",
+    "placeholder": "Nhập email của bạn...",
+    "btn": "Đăng ký ngay"
+  }
+}

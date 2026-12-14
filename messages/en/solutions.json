@@ -1,0 +1,581 @@
+{
+  "items": {
+    "aiAutomation": {
+      "title": "AI & Intelligent Automation",
+      "description": "Beyond the buzzwords. We develop Predictive Analytics, Agentic AI, and intelligent bots that solve real-world operational bottlenecks."
+    },
+    "blockchain": {
+      "title": "Blockchain & Web3",
+      "description": "Leading the decentralized revolution. Secure Smart Contracts, NFT Marketplaces, and DEX platforms engineered for the next era of finance."
+    },
+    "webApp": {
+      "title": "Web App Development",
+      "description": "Engineering robust, scalable web applications. We use AI-enhanced workflows to deliver complex business logic with enterprise precision and rapid speed."
+    },
+    "hrm": {
+      "title": "Enterprise HRM & Talent Ecosystem",
+      "description": "Unified workforce operating system: AI recruitment, NestJS core backend, Slash Admin executive dashboard, and React Native mobile app."
+    },
+    "gameDevelopment": {
+      "title": "Game Development",
+      "description": "High-performance, cross-platform experiences. We use AI-driven asset pipelines and modern engines (Unity/Unreal) to build new titles from scratch."
+    },
+    "mobileApp": {
+      "title": "Mobile App Development",
+      "description": "Native and cross-platform (Flutter/React Native) experiences. We build high-engagement apps designed for performance and seamless global deployment."
+    },
+    "startupHub": {
+      "title": "Startup Innovation Hub",
+      "description": "Your startup needs more than just code—it needs momentum. We don't just build MVPs; we engineer high-impact foundations."
+    },
+    "ecommerce": {
+      "title": "eCommerce",
+      "description": "Build high-converting online stores and marketplaces that drive sales and customer engagement."
+    },
+    "iot": {
+      "title": "IoT",
+      "description": "Connect, monitor, and control intelligent devices with secure and scalable IoT platforms."
+    },
+    "readyLaunch": {
+      "title": "Ready-to-Launch",
+      "description": "Pre-built solutions designed to accelerate your time to market and reduce development costs."
+    }
+  },
+  "overview": {
+    "hero": {
+      "title": "Services & Solutions",
+      "subtitle": "SOLUTIONS",
+      "description": "Scale Your Vision with AI-Accelerated Engineering.",
+      "ctaText": "Get a Free Consultation"
+    },
+    "intro": {
+      "text": "Beyond standard IT support, we are your strategic technology engine. Infinilab blends youthful agility with seasoned expertise to deliver future-ready software, blockchain, and AI solutions that transform complex hurdles into measurable market leads —",
+      "highlight": "40% faster",
+      "tail": "than traditional firms."
+    },
+    "why": {
+      "title": "Why Our Solutions Matter",
+      "description": "While others struggle with fragmented services, we provide a unified technology ecosystem. From rapid-launch white-label platforms to custom enterprise logic, we solve the architectural bottlenecks that standard agencies miss. We don't just 'fix' IT; we engineer your competitive edge.",
+      "item1": {
+        "label": "AI-Native Productivity:",
+        "description": "We use internal AI-driven workflows to compress development cycles and maximize your ROI."
+      },
+      "item2": {
+        "label": "Ready-to-Launch Advantage:",
+        "description": "Deploy proven platforms for Logistics, EdTech, and Fintech in weeks, not months."
+      },
+      "item3": {
+        "label": "Enterprise Precision:",
+        "description": "Global ISO/GDPR standards delivered by a team with a 5+ year track record in VN, JP, US, UK, AU markets."
+      }
+    },
+    "edge": {
+      "title": "The Infinilab Edge: AI Speed. Enterprise Precision.",
+      "description": "Gain a decisive market lead with our AI-accelerated engineering. We blend youthful innovation with seasoned expertise to deliver high-performance solutions 40% faster, ensuring uncompromised quality and global compliance (ISO/GDPR) for your most complex challenges.",
+      "cta": "Get in touch"
+    }
+  },
+  "shell": {
+    "defaultSubtitle": "SOLUTIONS",
+    "defaultDescription": "Why hire an internal IT person, when you can have an entire team of IT experts for a fraction of the cost?",
+    "ctaConsultation": "Get a Free Consultation",
+    "selectedProjects": "Selected projects",
+    "viewAllCaseStudies": "View all Case Studies →"
+  },
+  "pages": {
+    "aiAutomation": {
+      "title": "AI & Intelligent Automation",
+      "description": "Scale your business with Infinilab's Agentic AI and Intelligent Automation. Replace high-cost IT overhead with 24/7 Digital Workers, custom RAG architectures, and local-first AI ecosystems.",
+      "benefitsTitle": "Strategic Advantages of Intelligent Automation by Infinilab",
+      "benefitsDescription": "Are you still relying on manual workflows that slow down your growth? If legacy processes are draining your resources, Infinilab's AI-driven solutions will redefine your operational edge. A partner in intelligent automation gives you the decisive edge to:",
+      "benefits": {
+        "item1": {
+          "title": "Automate Complexity",
+          "description": "Free your talent from repetitive tasks by deploying Autonomous Agents and multi-step workflows that reason, act, and adapt to your business logic."
+        },
+        "item2": {
+          "title": "Data-Driven Decision Making",
+          "description": "Transform raw data into Actionable Insights. Our custom AI models analyze market signals and social sentiment in real-time to forecast demand and optimize your strategy."
+        },
+        "item3": {
+          "title": "Cost-Efficient Scalability",
+          "description": "Scale your output without scaling your headcount. Our systems offer an average 6.8x ROI within 14 months, allowing you to grow revenue while keeping costs flat."
+        },
+        "item4": {
+          "title": "Future-Proof Infrastructure",
+          "description": "Secure your proprietary data within Private, Local-first AI ecosystems. We prioritize privacy and high performance, ensuring your Digital DNA never leaves your control."
+        }
+      },
+      "checklist": {
+        "item1": {
+          "title": "AI Solutions Built for Your Vision",
+          "description": "We believe every business has a unique digital DNA. We design custom AI integration packages — from no-code Agentic Workflows to complex Multi-Agent Systems — that align perfectly with your operational scale and innovation budget."
+        },
+        "item2": {
+          "title": "Predictable ROI, 24/7 Efficiency",
+          "description": "We don't just 'set' things; we optimize them. Our fail-safe automation programs ensure your AI agents and tools are always running at peak performance, with clear, measurable returns."
+        },
+        "item3": {
+          "title": "Keeping Your Workflow Intelligent",
+          "description": "Our Managed Automation includes real-time monitoring of your AI models (AIOps). We ensure your systems adapt to new data, prevent model drift, and continue delivering accurate, human-like results as your business evolves."
+        },
+        "item4": {
+          "title": "Our Engineers are Ready to Innovate",
+          "description": "What sets Infinilab apart is our deep expertise in cutting-edge stacks like Llama 3.2, DeepSeek, and custom MCP servers. Our team is available 24/7 to fine-tune your algorithms and keep you ahead of the global digital economy."
+        }
+      },
+      "midSectionTitle": "The Autonomous Enterprise: Scale Your Output, Not Your Headcount",
+      "midSectionDescription": "Stop fighting IT fires and start building the future. Infinilab shifts your focus from manual maintenance to automated momentum by deploying a 24/7 Digital Workforce. We help you reduce operational overhead by 20% to 35% within six months, freeing your human team for the high-value strategy that truly grows your business.",
+      "featuresTitle": "Cutting-edge AI Tools that Drive Performance",
+      "featuresDescription": "We leverage the latest in Large Language Models (LLMs), Computer Vision, and Predictive Analytics to ensure your business stays at the forefront of the 2026 technology landscape.",
+      "features": {
+        "item1": {
+          "title": "Agentic RAG & Multi-Agent Swarms",
+          "description": "We don't just 'plug in' AI; we build bespoke ecosystems. From implementing Retrieval-Augmented Generation (RAG) for your internal knowledge base to deploying Multi-Agent Swarms that execute complex multi-step workflows, we integrate intelligence directly into your existing CI/CD pipelines."
+        },
+        "item2": {
+          "title": "Cognitive Intent Orchestration",
+          "description": "Move beyond rigid chatbots. We deploy AI-driven Orchestrators that understand intent, sentiment, and context. By leveraging Semantic Search and automated ticket clustering, your support system evolves from a cost center into a self-learning engine."
+        },
+        "item3": {
+          "title": "Agentic Workflow Governance (Auto-Ops)",
+          "description": "Instead of traditional IT maintenance, we provide Auto-Ops: the continuous monitoring and optimization of your digital workforce. Our systems track AI model performance and prevent model drift, ensuring your agents remain accurate and secure."
+        },
+        "item4": {
+          "title": "AI Strategic Acceleration & Readiness",
+          "description": "Stop guessing and start scaling. We provide comprehensive AI Readiness Audits and strategic roadmaps. Our consultants help you identify high-ROI use cases and navigate 2026 AI regulations such as the EU AI Act."
+        },
+        "item5": {
+          "title": "Private AI Ecosystems & Data Sovereignty",
+          "description": "Protect your Digital DNA with Local-first AI infrastructure. We specialize in deploying high-performance models like Llama 3.2 and DeepSeek on-premise using tools like Ollama and LM Studio."
+        }
+      },
+      "projectsSectionTitle": "Platforms we built have been trending",
+      "projects": {
+        "infinillm": {
+          "label": "Showcase",
+          "name": "InfiniLLM",
+          "description": "The all-in-one AI application — a private AI ecosystem with multi-model support, RAG capabilities, and enterprise-grade data sovereignty."
+        },
+        "owlyCrm": {
+          "label": "Showcase",
+          "name": "OWLY CRM",
+          "description": "AI customer support agent that automates responses, clusters support tickets, and provides intelligent escalation with human-in-the-loop controls."
+        },
+        "aural": {
+          "label": "Showcase",
+          "name": "AURAL",
+          "description": "AI interview platform for voice, chat, and video — leveraging advanced NLP for candidate assessment and real-time feedback generation."
+        }
+      }
+    },
+    "blockchain": {
+      "title": "Blockchain & Web3 Solutions for Enterprises",
+      "description": "Build the next generation of digital infrastructure with secure, scalable blockchain and Web3 platforms. From smart contract systems to tokenized digital economies, Infinilab helps organizations unlock transparency, automation, and new business models through decentralized technologies.",
+      "benefitsTitle": "Strategic Advantages of Blockchain with Infinilab",
+      "benefitsDescription": "Blockchain technology enables organizations to build systems that are trustless, transparent, and highly automated. At Infinilab, we help enterprises turn blockchain innovation into practical business value.",
+      "benefits": {
+        "item1": {
+          "title": "Trust Through Transparency",
+          "description": "Blockchain creates immutable ledgers where every transaction is verifiable and tamper-resistant, ensuring trust among partners, customers, and stakeholders."
+        },
+        "item2": {
+          "title": "Decentralized Data Ownership",
+          "description": "Web3 infrastructure allows businesses and users to control their own digital assets and data without reliance on centralized intermediaries."
+        },
+        "item3": {
+          "title": "Automated Digital Agreements",
+          "description": "Smart contracts allow agreements to execute automatically when conditions are met, eliminating manual processes and reducing operational friction."
+        },
+        "item4": {
+          "title": "Secure Distributed Systems",
+          "description": "Blockchain networks rely on cryptography and decentralized consensus to secure data and prevent single points of failure."
+        }
+      },
+      "midSectionTitle": "Built for the Future of Digital Business — From Blockchain Infrastructure to Web3 Platforms",
+      "midSectionDescription": "Our blockchain engineers design and implement decentralized systems that integrate seamlessly with existing enterprise technology stacks. Whether you're launching a new Web3 product or modernizing legacy systems, we help you build secure and scalable decentralized applications. Key capabilities include: Smart contract development and auditing, Web3 application (DApp) architecture, NFT platforms and token ecosystems, Asset tokenization solutions, Private and consortium blockchain networks.",
+      "featuresTitle": "Cutting-Edge Blockchain Technologies that Drive Innovation",
+      "featuresDescription": "Our solutions combine blockchain engineering with modern cloud infrastructure, enabling reliable and scalable decentralized platforms.",
+      "features": {
+        "item1": {
+          "title": "Smart Contract Engineering",
+          "description": "Design and deploy secure smart contracts on leading blockchain networks such as Ethereum and other EVM-compatible platforms. Contracts automate transactions, payments, governance, and digital asset management."
+        },
+        "item2": {
+          "title": "Decentralized Application Development",
+          "description": "We build full-stack Web3 applications that integrate wallets, smart contracts, and on-chain data to create seamless user experiences."
+        },
+        "item3": {
+          "title": "Tokenization Platforms",
+          "description": "Transform physical or digital assets into blockchain-based tokens. This enables fractional ownership, liquidity, and programmable value exchange."
+        },
+        "item4": {
+          "title": "NFT Marketplace Development",
+          "description": "Launch NFT ecosystems for digital collectibles, gaming assets, membership passes, or digital ownership models."
+        },
+        "item5": {
+          "title": "Private Blockchain Networks",
+          "description": "Develop permissioned blockchain systems for enterprise collaboration, enabling secure multi-party workflows with enhanced privacy and governance."
+        }
+      },
+      "projectsSectionTitle": "Real-World Web3 Platforms We Have Built",
+      "projects": {
+        "karat": {
+          "label": "Showcase",
+          "name": "24karat",
+          "description": "24karat is a web3 marketing platform that enables brands to engage communities through tokenized loyalty programs and NFT-powered campaigns."
+        },
+        "hectagon": {
+          "label": "Showcase",
+          "name": "Hectagon",
+          "description": "An investment solution for retail investors to capture the growth of the Crypto market — combining DeFi mechanics with a curated portfolio approach."
+        },
+        "tigertribe": {
+          "label": "Showcase",
+          "name": "Tiger Tribe Marketplace",
+          "description": "Hectagon Tiger Tribe — an NFT marketplace featuring digital collectibles with integrated staking, governance, and community rewards."
+        }
+      }
+    },
+    "webApp": {
+      "title": "Web Application Development",
+      "description": "Engineer high-performance, enterprise-grade web applications. From SaaS platforms to complex operational dashboards, Infinilab delivers scalable architectures with AI-accelerated velocity.",
+      "benefitsTitle": "Why Choose Infinilab for Enterprise Web Engineering",
+      "benefitsDescription": "In today's fast-paced digital ecosystem, slow web apps cost revenue and users. We build responsive, accessible, and ultra-secure web platforms that scale effortlessly with your business.",
+      "benefits": {
+        "item1": {
+          "title": "Next-Gen Performance",
+          "description": "Blazing-fast load times and SEO-optimized architecture using Next.js, React, and modern edge-rendering technologies."
+        },
+        "item2": {
+          "title": "Scalable Cloud Architecture",
+          "description": "Microservices and serverless infrastructure designed to handle millions of requests without degrading performance."
+        },
+        "item3": {
+          "title": "Enterprise Security & Compliance",
+          "description": "Built-in protection against OWASP vulnerabilities, strict data privacy, and full compliance with global standards (ISO/GDPR)."
+        },
+        "item4": {
+          "title": "Seamless System Integration",
+          "description": "Robust RESTful and GraphQL APIs connecting your web application to CRM, ERP, and payment gateways with zero downtime."
+        }
+      },
+      "midSectionTitle": "Engineered for Velocity, Built for Scale",
+      "midSectionDescription": "We combine modern frontend frameworks with robust backend systems to deliver web platforms that drive business outcomes. Whether launching a new digital product or modernizing legacy infrastructure, our engineering squads deliver 40% faster.",
+      "featuresTitle": "Modern Web Technologies Powering Your Product",
+      "featuresDescription": "We leverage industry-leading frontend and backend technologies to guarantee long-term stability, performance, and developer velocity.",
+      "features": {
+        "item1": {
+          "title": "Full-Stack TypeScript & React / Next.js",
+          "description": "Type-safe codebases with server-side rendering and static generation for peak performance and maintainability."
+        },
+        "item2": {
+          "title": "High-Throughput Backend Services",
+          "description": "Scalable Node.js, Go, and Python microservices optimized for low-latency data processing and high concurrency."
+        },
+        "item3": {
+          "title": "Progressive Web App (PWA) Capabilities",
+          "description": "Offline functionality, push notifications, and native-like experiences accessible across all modern web browsers."
+        },
+        "item4": {
+          "title": "Automated Testing & CI/CD Pipelines",
+          "description": "Comprehensive unit, integration, and end-to-end test suites ensuring zero-regression deployments."
+        }
+      }
+    },
+    "mobileApp": {
+      "title": "Mobile App Development",
+      "description": "Craft intuitive, high-engagement iOS and Android mobile applications. We build native and cross-platform experiences engineered for smooth performance and high user retention.",
+      "benefitsTitle": "Mobile Solutions Built for Global Scale",
+      "benefitsDescription": "Delight your mobile users with pixel-perfect design, buttery-smooth 60fps animations, and dependable offline reliability.",
+      "benefits": {
+        "item1": {
+          "title": "Native & Cross-Platform Agility",
+          "description": "Maximize reach and speed-to-market using Flutter and React Native, or build dedicated native iOS/Android apps."
+        },
+        "item2": {
+          "title": "Optimized Battery & Performance",
+          "description": "Lightweight code and efficient background processing ensure lightning speed with minimal resource consumption."
+        },
+        "item3": {
+          "title": "Biometric & End-to-End Security",
+          "description": "Enterprise-grade encryption, biometric authentication (FaceID/Fingerprint), and secure keychain storage."
+        },
+        "item4": {
+          "title": "Instant App Store Deployment",
+          "description": "Full lifecycle support through Apple App Store and Google Play reviews, store optimization, and live release monitoring."
+        }
+      },
+      "midSectionTitle": "Transforming Ideas into Top-Rated Mobile Products",
+      "midSectionDescription": "From fintech wallets to logistics tracking and consumer social apps, our team designs mobile journeys that users love and return to every day.",
+      "featuresTitle": "Core Capabilities in Mobile Engineering",
+      "featuresDescription": "We engineer mobile architectures that adapt to evolving operating systems and hardware advancements.",
+      "features": {
+        "item1": {
+          "title": "Flutter & React Native Mastery",
+          "description": "Single codebase delivery with near-native performance, reducing development overhead by up to 40%."
+        },
+        "item2": {
+          "title": "Offline-First Synchronization",
+          "description": "Seamless local caching and background synchronization so users can continue work without an internet connection."
+        },
+        "item3": {
+          "title": "Real-time Push & In-App Messaging",
+          "description": "Targeted engagement campaigns and instant notifications powered by Firebase Cloud Messaging and WebSockets."
+        },
+        "item4": {
+          "title": "Analytics & Crash Telemetry",
+          "description": "Real-time user behavior tracking and instant crash analytics to keep your app ratings consistently high."
+        }
+      }
+    },
+    "gameDevelopment": {
+      "title": "Next-Gen Game Development",
+      "description": "Immersive 2D and 3D gaming experiences powered by Unity and Unreal Engine. From mobile casual titles to cross-platform multiplayer games with blockchain asset economies.",
+      "benefitsTitle": "Creating Games that Captivate and Retain",
+      "benefitsDescription": "We combine creative artistry, AI-assisted asset pipelines, and deep technical physics to build thrilling gaming worlds.",
+      "benefits": {
+        "item1": {
+          "title": "Cross-Platform Engine Mastery",
+          "description": "Deploy across iOS, Android, PC, WebGL, and consoles using industry-standard Unity and Unreal engines."
+        },
+        "item2": {
+          "title": "AI-Driven Asset Pipelines",
+          "description": "Accelerate 3D modeling, texturing, and procedural level design with integrated AI production tools."
+        },
+        "item3": {
+          "title": "Scalable Multiplayer Networking",
+          "description": "Low-latency multiplayer architectures supporting real-time matchmaking, leaderboards, and live chat."
+        },
+        "item4": {
+          "title": "Live-Ops & Monetization",
+          "description": "Battle passes, in-app purchases, dynamic live events, and decentralized digital collectible integrations."
+        }
+      },
+      "midSectionTitle": "From Concept Art to Live-Ops Excellence",
+      "midSectionDescription": "Whether building an engaging mobile puzzle title, an action RPG, or a Web3 gaming ecosystem, Infinilab handles complete game design, engineering, QA, and community rollout.",
+      "featuresTitle": "Game Engineering Tech Stack",
+      "featuresDescription": "State-of-the-art tools and graphics rendering pipelines that bring interactive virtual worlds to life.",
+      "features": {
+        "item1": {
+          "title": "Unity & Unreal Engine Architecture",
+          "description": "Expert C# and C++ game architecture with custom shaders, physics, and particle systems."
+        },
+        "item2": {
+          "title": "Spatial Audio & Visual Effects",
+          "description": "3D spatial audio and dynamic lighting pipelines creating deeply immersive sensory experiences."
+        },
+        "item3": {
+          "title": "Anti-Cheat & Server-Authoritative Logic",
+          "description": "Robust game servers that prevent exploitation, verify transactions, and protect gameplay integrity."
+        },
+        "item4": {
+          "title": "Cross-Platform Saves & Social Graphs",
+          "description": "Cloud-synced progression allowing players to transition seamlessly between mobile and desktop devices."
+        }
+      }
+    },
+    "startupHub": {
+      "title": "Startup Innovation Hub",
+      "description": "Accelerate your journey from initial idea to venture-backed growth. We partner with founders to architect bulletproof MVPs, validate product-market fit, and scale technology foundations.",
+      "benefitsTitle": "The Strategic Tech Partner for Ambitious Founders",
+      "benefitsDescription": "Don't burn capital on trial and error. Infinilab provides experienced CTO advisory, sprint-based delivery, and fractional engineering teams to build your venture faster.",
+      "benefits": {
+        "item1": {
+          "title": "Rapid MVP Sprints",
+          "description": "Ship your clickable prototype or working MVP in 4 to 8 weeks, ready for early adopters and investor demos."
+        },
+        "item2": {
+          "title": "Fractional CTO & Advisory",
+          "description": "Strategic technical leadership to help you make the right architectural decisions and avoid technical debt."
+        },
+        "item3": {
+          "title": "Lean, Iterative Development",
+          "description": "Agile feedback loops and rapid feature pivots based on real-world user metrics and analytics."
+        },
+        "item4": {
+          "title": "Investor-Ready Tech Diligence",
+          "description": "Clean, documented codebases and scalable architectures that pass venture capital technical due diligence with flying colors."
+        }
+      },
+      "midSectionTitle": "Speed is Your Greatest Advantage",
+      "midSectionDescription": "We help startups validate hypotheses quickly, minimize cash burn, and launch high-impact digital products before the competition catches up.",
+      "featuresTitle": "Everything Your Startup Needs to Launch",
+      "featuresDescription": "A complete accelerator framework covering product strategy, design systems, rapid engineering, and cloud setup.",
+      "features": {
+        "item1": {
+          "title": "Product Discovery & Wireframing",
+          "description": "Interactive UX/UI designs and user story mapping that crystalize your value proposition."
+        },
+        "item2": {
+          "title": "Modular, Future-Proof Stacks",
+          "description": "Modern serverless and API-first technologies that scale smoothly as your user base expands."
+        },
+        "item3": {
+          "title": "Pre-Built Authentication & Billing",
+          "description": "Ready-to-use user management, Stripe/payment integration, and subscription workflows."
+        },
+        "item4": {
+          "title": "Growth & Conversion Tooling",
+          "description": "Integrated product analytics, A/B testing infrastructure, and automated customer onboarding funnels."
+        }
+      }
+    },
+    "ecommerce": {
+      "title": "Enterprise eCommerce Solutions",
+      "description": "Build high-converting online stores, multi-vendor marketplaces, and headless commerce platforms engineered for peak traffic and global payment processing.",
+      "benefitsTitle": "Maximized Conversion and Scalable Retail Infrastructure",
+      "benefitsDescription": "Transform your retail operations with lightning-fast catalog browsing, frictionless checkout flows, and omnichannel inventory management.",
+      "benefits": {
+        "item1": {
+          "title": "Sub-Second Page Loads",
+          "description": "Headless storefronts that increase conversion rates and boost search engine rankings."
+        },
+        "item2": {
+          "title": "Multi-Vendor & Marketplace Scalability",
+          "description": "Support complex seller payouts, multi-warehouse inventory, and dynamic commission structures."
+        },
+        "item3": {
+          "title": "Global Payment & Currency Support",
+          "description": "Seamless integration with Stripe, PayPal, Apple Pay, crypto payments, and local payment gateways."
+        },
+        "item4": {
+          "title": "AI Product Recommendations",
+          "description": "Personalized search, intelligent upsells, and dynamic pricing engines that boost average order value."
+        }
+      },
+      "midSectionTitle": "Architected for Peak Traffic and Flash Sales",
+      "midSectionDescription": "Our eCommerce platforms are stress-tested to handle Black Friday surges and viral flash sales without latency spikes or cart abandonment.",
+      "featuresTitle": "Enterprise Commerce Capabilities",
+      "featuresDescription": "Comprehensive technologies designed for modern digital commerce brands and B2B wholesale portals.",
+      "features": {
+        "item1": {
+          "title": "Headless Commerce (Shopify / Medusa / Custom)",
+          "description": "Decoupled frontends with flexible GraphQL APIs for unlimited design freedom."
+        },
+        "item2": {
+          "title": "Omnichannel Inventory Sync",
+          "description": "Real-time stock synchronization across web, mobile apps, physical POS, and social selling channels."
+        },
+        "item3": {
+          "title": "Automated Order Fulfillment Workflows",
+          "description": "Direct integrations with third-party logistics (3PL), shipping couriers, and ERP systems."
+        },
+        "item4": {
+          "title": "Customer Loyalty & Subscription Engines",
+          "description": "Recurring billing models, tokenized reward points, and VIP membership tiers."
+        }
+      }
+    },
+    "iot": {
+      "title": "IoT & Connected Hardware Solutions",
+      "description": "Connect, monitor, and control intelligent hardware with secure, high-throughput IoT platforms. From industrial telemetry to consumer smart devices.",
+      "benefitsTitle": "Unlocking Value from Connected Hardware",
+      "benefitsDescription": "Bridge physical sensors and cloud intelligence with robust telemetry pipelines, edge computing, and real-time operational analytics.",
+      "benefits": {
+        "item1": {
+          "title": "Ultra-Low Latency Telemetry",
+          "description": "High-throughput MQTT and WebSockets processing millions of sensor events every second."
+        },
+        "item2": {
+          "title": "Device Fleet Management",
+          "description": "Over-The-Air (OTA) firmware updates, remote device diagnostics, and secure provisioning at scale."
+        },
+        "item3": {
+          "title": "End-to-End Hardware Encryption",
+          "description": "Hardware-level security, mutual TLS authentication, and encrypted data in transit and at rest."
+        },
+        "item4": {
+          "title": "Predictive AI Maintenance",
+          "description": "Machine learning models detecting anomaly patterns before hardware failures cause downtime."
+        }
+      },
+      "midSectionTitle": "From Sensor to Dashboard in Real Time",
+      "midSectionDescription": "We empower industrial manufacturers, logistics companies, and smart home innovators to build dependable, connected ecosystems.",
+      "featuresTitle": "IoT Engineering Stack",
+      "featuresDescription": "Robust cloud infrastructure and edge frameworks built for resilience and zero data loss.",
+      "features": {
+        "item1": {
+          "title": "AWS IoT Core & Azure IoT Hub",
+          "description": "Enterprise cloud backends for device messaging, rules engines, and time-series storage."
+        },
+        "item2": {
+          "title": "Edge Computing & Local Processing",
+          "description": "Run AI inference and filtering directly on gateways (Raspberry Pi, NVIDIA Jetson) without continuous internet access."
+        },
+        "item3": {
+          "title": "Interactive Monitoring Dashboards",
+          "description": "Real-time Grafana and custom web dashboards with geographic mapping, alerts, and historical reporting."
+        },
+        "item4": {
+          "title": "Hardware Protocol Integration",
+          "description": "Extensive support for BLE, Zigbee, LoRaWAN, Modbus, CAN bus, and proprietary industrial protocols."
+        }
+      }
+    },
+    "readyLaunch": {
+      "title": "Ready-to-Launch White-Label Solutions",
+      "description": "Accelerate time-to-market with battle-tested, customizable software platforms. Launch EdTech, Logistics, Fintech, or Telehealth systems in weeks instead of months.",
+      "benefitsTitle": "Deploy in Weeks, Not Months",
+      "benefitsDescription": "Why build common infrastructure from scratch? Our pre-built, modular platforms give you a 60% head start while retaining complete customization freedom.",
+      "benefits": {
+        "item1": {
+          "title": "60% Faster Time-to-Market",
+          "description": "Skip standard infrastructure buildouts and focus your budget on core domain differentiators."
+        },
+        "item2": {
+          "title": "Proven, Battle-Tested Code",
+          "description": "Built on production-hardened platforms that have successfully served tens of thousands of active users."
+        },
+        "item3": {
+          "title": "Full Brand & Logic Customization",
+          "description": "White-label UI styling, custom business rules, and specialized third-party API integrations."
+        },
+        "item4": {
+          "title": "100% Source Code Ownership",
+          "description": "No restrictive licensing fees or vendor lock-in. You own and control your entire technology stack."
+        }
+      },
+      "midSectionTitle": "Speed Without Compromise",
+      "midSectionDescription": "Our ready-to-launch modules cover user auth, payment processing, role-based access control, and notification pipelines so you can launch instantly.",
+      "featuresTitle": "Pre-Engineered Domain Platforms",
+      "featuresDescription": "Turnkey architectures ready for immediate deployment and bespoke brand tailoring.",
+      "features": {
+        "item1": {
+          "title": "EdTech & Learning Management",
+          "description": "Interactive video classes, quiz engines, student progress tracking, and automated certifications."
+        },
+        "item2": {
+          "title": "Logistics & Fleet Dispatch",
+          "description": "Real-time GPS routing, driver mobile apps, barcode scanning, and proof-of-delivery signatures."
+        },
+        "item3": {
+          "title": "Fintech & Micro-Lending",
+          "description": "KYC verification workflows, digital loan disbursement, repayment schedules, and credit scoring."
+        },
+        "item4": {
+          "title": "Telehealth & Clinic Management",
+          "description": "HIPAA-compliant video consultations, doctor appointment scheduling, and electronic prescription handling."
+        }
+      }
+    },
+    "generic": {
+      "benefitsTitle": "Benefits of {name} by Infinilab",
+      "benefitsDescription": "We deliver exceptional solutions tailored to your specific business needs and industry requirements.",
+      "featuresTitle": "Cutting-edge tools that drive performance",
+      "featuresDescription": "We leverage the latest technologies and methodologies to ensure optimal results.",
+      "benefits": {
+        "rapid": { "title": "Rapid Development", "description": "Accelerate your time to market with our agile development processes and experienced team." },
+        "scalable": { "title": "Scalable Architecture", "description": "Build solutions that grow with your business, handling increased loads seamlessly." },
+        "security": { "title": "Robust Security", "description": "Implement enterprise-grade security measures to protect your data and users." },
+        "support": { "title": "Expert Support", "description": "Rely on our dedicated support team to ensure continuous operation and performance." }
+      },
+      "features": {
+        "stack": { "title": "Modern Tech Stack", "description": "Utilize the best-in-class frameworks and libraries for your specific project." },
+        "cloud": { "title": "Cloud Infrastructure", "description": "Deploy on scalable cloud platforms like AWS, Azure, or Google Cloud." },
+        "cicd": { "title": "CI/CD Pipelines", "description": "Automate testing and deployment for faster, more reliable releases." },
+        "monitoring": { "title": "Performance Monitoring", "description": "Track key metrics in real-time to proactively address any bottlenecks." }
+      }
+    }
+  }
+}

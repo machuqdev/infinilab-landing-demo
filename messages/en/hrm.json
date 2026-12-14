@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "InfiniLab HRM — Unified Enterprise Workforce & Talent Ecosystem",
+    "description": "Next-gen enterprise human resource platform featuring NestJS microservices, Slash Admin executive console, AI-powered talent screening, and mobile workforce app."
+  },
+  "hero": {
+    "badge": "InfiniLab Next-Gen HRM Ecosystem • Enterprise Ready",
+    "titlePart1": "The Unified Operating System for",
+    "titleHighlight": "Modern Enterprise Workforces",
+    "description": "Seamlessly uniting executive decision-making, AI talent acquisition, and mobile employee experiences. Built on high-performance NestJS microservices and modern frontend architectures.",
+    "ctaDemo": "Book Enterprise Demo",
+    "ctaArchitecture": "Explore Architecture",
+    "viewSource": "View Documentation",
+    "activeEmployees": "1,420+ Active Users",
+    "onTimeRate": "99.2% Attendance Precision",
+    "screeningSpeed": "5x Faster CV Screening",
+    "tabAdmin": "Slash Admin Console",
+    "tabRecruitment": "AI Recruitment Suite",
+    "tabMobile": "Employee Mobile App"
+  },
+  "mockup": {
+    "liveStatus": "SYSTEM ONLINE",
+    "executiveDashboard": "Executive Workforce Command Center",
+    "adminSubtitle": "Real-time attendance, department metrics & org hierarchy",
+    "totalStaff": "Total Workforce",
+    "todayAttendance": "Present Today",
+    "lateAlerts": "Flagged Late",
+    "pendingRequests": "Pending Approvals",
+    "recruitmentTitle": "AI Talent Screening Pipeline",
+    "recruitmentSubtitle": "Bulk CV parsing, automated quizzes & candidate 360",
+    "candidateCount": "Candidates Screened",
+    "quizAvg": "Quiz Assessment Avg",
+    "matchScore": "Top Candidate Match",
+    "instantDeploy": "1-Click HRM Deployment",
+    "mobileTitle": "Expo React Native Employee App",
+    "mobileSubtitle": "GPS geofenced check-in, leave workflows & canteen lunch",
+    "geofenceActive": "Geofence & Wifi Validated",
+    "lunchBooked": "Lunch Order Placed",
+    "leaveBalance": "Leave Balance: 14.5 Days"
+  },
+  "ecosystem": {
+    "badge": "MODULAR ARCHITECTURE",
+    "title": "Four Pillars of the InfiniLab HRM Ecosystem",
+    "description": "Engineered for high concurrency, zero single point of failure, and seamless end-to-end employee lifecycle management.",
+    "pillars": {
+      "backend": {
+        "tag": "CORE BACKEND",
+        "title": "NestJS Enterprise Microservices",
+        "description": "Resilient backend with high-speed Redis caching, JWT dual-token rotation, 2FA security, RBAC authorization, and automated audit trails.",
+        "specs": [
+          "NestJS v10+",
+          "Redis Cluster",
+          "MongoDB / PostgreSQL",
+          "Swagger API v3"
+        ]
+      },
+      "admin": {
+        "tag": "EXECUTIVE DASHBOARD",
+        "title": "Slash Admin Command Center",
+        "description": "Ultra-responsive desktop portal built on React 19, Vite, and shadcn/ui. Features interactive org charts, attendance monitoring, and custom leave approval rules.",
+        "specs": [
+          "React 19 & Vite",
+          "shadcn/ui & Tailwind",
+          "Org Chart Engine",
+          "Real-Time Telemetry"
+        ]
+      },
+      "recruitment": {
+        "tag": "AI TALENT ENGINE",
+        "title": "End-to-End Talent Pipeline",
+        "description": "AI-assisted JD drafting, vector-based bulk CV parsing, automated skill assessment exams, candidate 360 dossiers, and instant 1-click employee onboarding.",
+        "specs": [
+          "LLM JD Standardization",
+          "Semantic CV Match",
+          "Interactive Exam Bank",
+          "Instant Provisioning"
+        ]
+      },
+      "mobile": {
+        "tag": "MOBILE WORKFORCE",
+        "title": "Expo React Native Employee App",
+        "description": "Cross-platform iOS & Android mobile application with anti-fraud GPS/Wifi check-in, real-time push alerts, canteen lunch selection, and meeting room reservation.",
+        "specs": [
+          "Expo & React Native",
+          "Anti-Fraud GPS/BSSID",
+          "Digital Lunch Voucher",
+          "Room Booking Engine"
+        ]
+      }
+    }
+  },
+  "recruitment": {
+    "badge": "RECRUITMENT & TALENT SUITE",
+    "title": "From AI JD Generation to 1-Click Employee Onboarding",
+    "description": "Eliminate 80% of hiring overhead with automated parsing, standardized evaluation quizzes, and seamless data transfer into active employee records.",
+    "stages": {
+      "step1": {
+        "number": "01",
+        "title": "AI JD Standardization",
+        "description": "Generate structured, bias-free job descriptions with automated competency matrices and skill weighting benchmarks."
+      },
+      "step2": {
+        "number": "02",
+        "title": "Bulk CV Vector Screening",
+        "description": "Parse hundreds of PDF/Word CVs in seconds. Extract experience, technology stacks, and calculate semantic similarity scores."
+      },
+      "step3": {
+        "number": "03",
+        "title": "Automated Skill Assessments",
+        "description": "Deliver timed online quizzes from a configurable question bank with auto-grading, proctoring signals, and instant scorecards."
+      },
+      "step4": {
+        "number": "04",
+        "title": "Candidate 360 Drawer",
+        "description": "Consolidated view of candidate history, interview notes, scorecard breakdown, and salary expectations for executive review."
+      },
+      "step5": {
+        "number": "05",
+        "title": "Instant 1-Click Deployment",
+        "description": "Convert hired candidates into HRM employees instantly with auto-provisioned login, assigned department node, and onboarding roadmap."
+      }
+    },
+    "candidateCard": {
+      "name": "Sarah Nguyen",
+      "role": "Senior Fullstack Engineer",
+      "score": "96% AI Match",
+      "examResult": "Passed (94/100)",
+      "experience": "6.5 yrs exp",
+      "status": "Ready for Deployment"
+    }
+  },
+  "operations": {
+    "badge": "DAILY OPERATIONS",
+    "title": "Built for Frictionless Daily HR Operations",
+    "description": "Automate time attendance, approvals, and workplace amenities so HR teams can focus on culture and strategic growth.",
+    "features": {
+      "attendance": {
+        "title": "Anti-Fraud GPS & Wifi Attendance",
+        "description": "Biometric device & mobile check-in backed by geofencing coordinates and office BSSID verification, eliminating ghost punch-ins."
+      },
+      "leave": {
+        "title": "Multi-Tier Dynamic Leave Approval",
+        "description": "Configurable approval workflows (Direct Lead -> Department Head -> HR Director) with automatic quota deduction and calendar sync."
+      },
+      "canteen": {
+        "title": "Digital Canteen & Lunch Ordering",
+        "description": "Daily meal reservation for on-site staff with dietary preference tags, kitchen capacity forecasting, and payroll integration."
+      },
+      "rooms": {
+        "title": "Smart Meeting Room Booking",
+        "description": "Real-time room occupancy status, amenities filtering, recurring reservations, and calendar synchronization across teams."
+      }
+    }
+  },
+  "techArchitecture": {
+    "badge": "ENTERPRISE SECURITY & INFRASTRUCTURE",
+    "title": "High-Reliability Architecture Designed for Enterprise Scale",
+    "description": "Zero-trust security principles, strict data isolation, high-throughput caching, and audited API contracts.",
+    "highlights": {
+      "security": {
+        "title": "Zero-Trust Security & 2FA",
+        "description": "Dual JWT access/refresh token rotation, TOTP two-factor authentication, and fine-grained RBAC permission matrix."
+      },
+      "performance": {
+        "title": "Sub-50ms Response Latency",
+        "description": "Redis distributed cache and database indexing optimized for concurrent 10,000+ daily employee check-in peaks."
+      },
+      "audit": {
+        "title": "Immutable Audit Logs",
+        "description": "Every configuration change, salary modification, and approval action is cryptographically tracked for SOC2 and ISO compliance."
+      },
+      "api": {
+        "title": "OpenAPI 3.0 & Webhooks",
+        "description": "Standardized Swagger schema enabling automated TypeScript SDK generation and seamless third-party ERP integrations."
+      }
+    }
+  },
+  "showcase": {
+    "badge": "LIVE SIMULATION",
+    "title": "Experience the Slash Admin Interface",
+    "description": "Explore the sleek, data-rich management interface trusted by department heads and People Operations executives.",
+    "metrics": {
+      "totalEmployees": "Active Personnel",
+      "attendanceRate": "Attendance Rate",
+      "avgWorkHours": "Avg Work Hours",
+      "recruitingOpenings": "Open Positions"
+    },
+    "recentEmployees": "Recent Check-in Logs",
+    "statusOnTime": "On Time",
+    "statusLate": "Late (12m)",
+    "statusRemote": "Remote Approved"
+  },
+  "cta": {
+    "badge": "START MODERNIZING TODAY",
+    "title": "Transform Your Workforce Management with InfiniLab HRM",
+    "description": "Schedule a personalized demonstration with our enterprise systems architects and see how our ecosystem integrates with your existing tech stack.",
+    "btnContact": "Request Enterprise Consultation",
+    "btnPricing": "Explore Deployment Options",
+    "guarantee": "SOC2 Compliant • ISO/IEC 27001 Ready • On-Premises or Cloud Deployment"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "products": "Sản phẩm",
+    "solutions": "Giải pháp",
+    "industries": "Lĩnh vực",
+    "company": "Công ty",
+    "caseStudies": "Dự án tiêu biểu",
+    "news": "Tin tức",
+    "contact": "Liên hệ",
+    "contactUs": "Liên hệ với chúng tôi",
+    "viewAll": "Xem tất cả",
+    "careers": "Tuyển dụng",
+    "login": "Đăng nhập",
+    "register": "Đăng ký"
+  },
+  "cta": {
+    "learnMore": "Tìm hiểu thêm",
+    "contactUs": "Liên hệ chúng tôi",
+    "getInTouch": "Liên hệ ngay",
+    "getConsultation": "Nhận tư vấn miễn phí",
+    "scheduleConsultation": "Đặt lịch tư vấn",
+    "scheduleFreeConsultation": "Đăng ký tư vấn miễn phí"
+  },
+  "social": {
+    "reviewedOn": "Đánh giá trên",
+    "clutch": "Clutch",
+    "reviewsCount": "10+ đánh giá"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "en": "English",
+    "vi": "Tiếng Việt"
+  }
+}

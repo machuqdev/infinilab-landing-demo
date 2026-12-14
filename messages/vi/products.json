@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Hệ Sinh Thái Sản Phẩm & AI Agent | Infinilab",
+    "description": "Khám phá toàn bộ 14 sản phẩm giải pháp chuyển đổi số toàn diện và hệ sinh thái AI Agent tự hành từ Infinilab."
+  },
+  "hero": {
+    "badge": "HỆ SINH THÁI SẢN PHẨM INFINILAB",
+    "title": "14 Nền Tảng Sản Phẩm & Hệ Sinh Thái AI Agent Toàn Diện",
+    "subtitle": "Từ quản trị doanh nghiệp hợp nhất (ERP, HRM, CRM), giáo dục & y tế thông minh đến bản sao số Digital Twin, bản đồ GIS và các AI Agent tự hành chuyên sâu.",
+    "ctaPrimary": "Khám phá 14 sản phẩm",
+    "ctaAgents": "Hệ sinh thái AI Agent",
+    "ctaConsult": "Đăng ký Demo giải pháp"
+  },
+  "overview": {
+    "totalLabel": "Tổng sản phẩm giải pháp",
+    "totalValue": "14",
+    "totalSub": "Hạng mục chuyển đổi số cốt lõi",
+    "aiLabel": "Nền tảng AI Agent",
+    "aiValue": "GBN & AI",
+    "aiSub": "Tự động hóa thông minh đa tác vụ",
+    "sectorsLabel": "Lĩnh vực triển khai",
+    "sectorsValue": "5+",
+    "sectorsSub": "Doanh nghiệp, Giáo dục, Y tế, Chính quyền số, Logistics",
+    "deployLabel": "Kiến trúc triển khai",
+    "deployValue": "Cloud / On-Prem",
+    "deploySub": "Linh hoạt theo chuẩn bảo mật doanh nghiệp"
+  },
+  "filters": {
+    "searchPlaceholder": "Tìm kiếm sản phẩm (ERP, HRM, Digital Twin, LMS, AI Agent...)",
+    "all": "Tất cả (14)",
+    "enterprise": "Doanh nghiệp & Quản trị",
+    "smartCity": "Đô thị, GIS & Hạ tầng",
+    "eduHealth": "Giáo dục & Y tế",
+    "profile": "Hồ sơ năng lực"
+  },
+  "catalog": {
+    "eyebrow": "DANH MỤC SẢN PHẨM CHI TIẾT",
+    "title": "Tổng Quan 14 Hạng Mục Sản Phẩm",
+    "subtitle": "Chọn từng sản phẩm để xem kiến trúc phân hệ, tính năng cốt lõi, lợi ích vận hành và tài liệu thuyết trình chi tiết.",
+    "viewDetail": "Xem chi tiết",
+    "openPlatform": "Mở nền tảng",
+    "slideVi": "Slide VIE",
+    "slideEn": "Slide ENG",
+    "modulesCount": "phân hệ cốt lõi",
+    "emptyTitle": "Không tìm thấy sản phẩm phù hợp",
+    "emptyDesc": "Thử thay đổi từ khóa tìm kiếm hoặc chọn lại danh mục bộ lọc."
+  },
+  "aiAgents": {
+    "badge": "KHU VỰC CHUYÊN BIỆT • AI AGENT & GBN SERIES",
+    "title": "Hệ Sinh Thái AI Agent Tự Hành",
+    "subtitle": "Các tác tử AI chuyên biệt vận hành 24/7 trên dữ liệu doanh nghiệp — tiêu biểu với bộ đôi sản phẩm AI Agent của GBN kết hợp kiến trúc Multi-Agent từ Infinilab.",
+    "gbnTag": "SẢN PHẨM NỔI BẬT GBN",
+    "architectureTitle": "Kiến Trúc Vận Hành AI Agent",
+    "ctaConsult": "Tư vấn tích hợp AI Agent"
+  },
+  "detail": {
+    "breadcrumbHome": "Trang chủ",
+    "breadcrumbProducts": "Sản phẩm",
+    "backToCatalog": "Quay lại danh sách 14 sản phẩm",
+    "overviewTitle": "Tổng Quan Giải Pháp",
+    "challengesTitle": "Bài Toán Thực Tế",
+    "solutionsTitle": "Giải Pháp Cốt Lõi",
+    "modulesTitle": "Các Phân Hệ & Tính Năng Chi Tiết",
+    "benefitsTitle": "Giá Trị Mang Lại",
+    "deckTitle": "Tài Liệu & Slide Giới Thiệu",
+    "deckDesc": "Xem trực tiếp bản trình bày chi tiết của sản phẩm hoặc mở toàn màn hình.",
+    "openSlideVi": "Mở Slide Tiếng Việt",
+    "openSlideEn": "Mở Slide Tiếng Anh",
+    "openLiveApp": "Truy cập hệ thống trực tiếp",
+    "openHrmExperience": "Xem trang giới thiệu chuyên sâu HRM",
+    "requestDemo": "Đặt lịch Demo sản phẩm này",
+    "prevProduct": "Sản phẩm trước",
+    "nextProduct": "Sản phẩm tiếp theo",
+    "relatedTitle": "Khám Phá Các Sản Phẩm Khác"
+  },
+  "cta": {
+    "title": "Sẵn Sàng Chuyển Đổi Số Cùng Hệ Sinh Thái Infinilab?",
+    "description": "Đội ngũ kiến trúc sư giải pháp của chúng tôi sẵn sàng tư vấn, tùy chỉnh theo quy trình đặc thù và triển khai Demo thực tế cho tổ chức của bạn.",
+    "button": "Liên hệ tư vấn & Demo"
+  }
+}

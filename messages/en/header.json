@@ -1,0 +1,33 @@
+{
+  "solutionsMenu": {
+    "servicesLabel": "Services",
+    "challengesLabel": "Business Challenges",
+    "industryLabel": "Industry Focus",
+    "challenges": {
+      "digitalTransformation": "Digital Transformation",
+      "security": "Security",
+      "automation": "Automation",
+      "efficiency": "Gaining Efficiency"
+    },
+    "industries": {
+      "bankingFinance": "Banking & Finance",
+      "beautyWellness": "Beauty & Wellness",
+      "education": "Education & K-12",
+      "retail": "Retail & eCommerce",
+      "transportation": "Transportation & Logistics"
+    }
+  },
+  "companyMenu": {
+    "exploreLabel": "Explore",
+    "partnershipsLabel": "Platform partnerships",
+    "links": {
+      "about": "About us",
+      "whyUs": "Why us",
+      "team": "Infinilab Team",
+      "careers": "Careers"
+    }
+  },
+  "clientSupport": "Client Support",
+  "clientSupportMobile": "Client support",
+  "phone": "(+84)39-340-8989"
+}

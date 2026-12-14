@@ -1,0 +1,74 @@
+{
+  "eyebrow": "Case Studies",
+  "title": "Featured case studies",
+  "description": "Discover how we help businesses transform, scale, and innovate with AI and enterprise technology.",
+  "items": {
+    "aiCustomerService": {
+      "title": "AI-Powered Customer Service Platform",
+      "description": "Reduced support tickets by 60% with intelligent automation",
+      "category": "AI & Automation"
+    },
+    "enterpriseWeb": {
+      "title": "Enterprise Web Application",
+      "description": "Scaled to 10M+ daily users with optimized architecture",
+      "category": "Web Development"
+    },
+    "mobileBanking": {
+      "title": "Mobile Banking App",
+      "description": "Secure mobile banking app serving 500K+ users",
+      "category": "Mobile Development"
+    },
+    "defiProtocol": {
+      "title": "DeFi Protocol Launch",
+      "description": "Launched a successful DeFi protocol with $50M TVL",
+      "category": "Blockchain"
+    },
+    "startupAccelerator": {
+      "title": "Startup Accelerator",
+      "description": "Helped 50+ startups launch and raise funding",
+      "category": "Startup Hub"
+    },
+    "multiplayerGame": {
+      "title": "Multiplayer Game",
+      "description": "Shipped AAA multiplayer game with 2M+ players",
+      "category": "Game Development"
+    }
+  },
+  "detail": {
+    "badge": "Case Study",
+    "challengeHeading": "Challenge",
+    "solutionHeading": "Solution",
+    "resultsHeading": "Results",
+    "techHeading": "Technologies Used",
+    "studies": {
+      "ai-crm-platform": {
+        "title": "AI-Powered CRM Platform",
+        "company": "Fortune 500 Financial Services",
+        "challenge": "The client struggled with manual sales processes and lacked actionable insights from customer data.",
+        "solution": "We developed an enterprise CRM powered by machine learning that automatically analyzes customer interactions and predicts sales opportunities.",
+        "results": "35% increase in sales, 50% reduction in sales cycle, 25% improvement in customer retention"
+      },
+      "web3-marketplace": {
+        "title": "Web3 Marketplace",
+        "company": "Leading Retail Brand",
+        "challenge": "Create a secure, scalable marketplace for trading digital assets and NFTs.",
+        "solution": "Built a blockchain-based marketplace with smart contracts, secure wallet integration, and real-time trading capabilities.",
+        "results": "$5M+ in trading volume, 50K+ users, 99.9% uptime"
+      },
+      "mobile-banking": {
+        "title": "Mobile Banking App",
+        "company": "Regional Bank",
+        "challenge": "Develop a user-friendly banking app with advanced security and comprehensive features.",
+        "solution": "Created a feature-rich mobile app with biometric authentication, instant transfers, and detailed transaction analytics.",
+        "results": "500K+ downloads, 4.8 star rating, $2B+ transactions processed"
+      },
+      "iot-factory": {
+        "title": "IoT Smart Factory",
+        "company": "Manufacturing Leader",
+        "challenge": "Modernize factory operations with real-time monitoring and predictive maintenance.",
+        "solution": "Implemented IoT sensors, edge computing, and AI analytics for real-time factory monitoring and predictive maintenance.",
+        "results": "40% operational cost reduction, 30% increase in productivity, 50% reduction in downtime"
+      }
+    }
+  }
+}

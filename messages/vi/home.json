@@ -1,0 +1,82 @@
+{
+  "whatWeDo": {
+    "eyebrow": "Chúng tôi làm gì",
+    "titleLine1": "Bạn mở rộng tầm nhìn.",
+    "titleLine2": "Chúng tôi xây dựng nền tảng cho tầm nhìn đó.",
+    "description": "Từ chiến lược đến triển khai sản phẩm, chúng tôi xây dựng các nền tảng ưu tiên AI, trải nghiệm số và hệ sinh thái đám mây giúp đội ngũ của bạn vận hành nhanh hơn và mở rộng quy mô một cách tự tin."
+  },
+  "hero": {
+    "badge": "Kỹ thuật tăng tốc bằng AI",
+    "title": "Kỹ thuật tăng tốc bằng AI. Sự linh hoạt trẻ trung. Đẳng cấp toàn cầu.",
+    "description": "Một đội ngũ đổi mới công nghệ năng động, chinh phục những thử thách phức tạp. Chúng tôi tích hợp AI vào mọi giai đoạn phát triển để mang lại phần mềm hiệu năng cao với hiệu suất tăng 40% và chất lượng không thỏa hiệp.",
+    "ctaPrimary": "Nhận báo giá dự án",
+    "ctaSecondary": "Khám phá giải pháp của chúng tôi",
+    "floatingBadgeTitle": "50+ Kỹ sư",
+    "floatingBadgeSubtitle": "Đồng hành cùng bạn",
+    "stats": {
+      "years": { "label": "5 Năm", "description": "Nửa thập kỷ đổi mới số." },
+      "retention": { "label": "98%", "description": "Tỷ lệ giữ chân khách hàng & hợp tác chiến lược." },
+      "projects": { "label": "50+ Dự án", "description": "Triển khai thành công trên toàn cầu tại Nhật, Anh, Việt Nam." },
+      "rating": { "label": "5.0 Điểm đánh giá", "description": "Đối tác phát triển phần mềm được đánh giá cao nhất." }
+    }
+  },
+  "benefits": {
+    "items": {
+      "costEfficiency": {
+        "title": "Tối ưu chi phí nhờ AI",
+        "description": "Chúng tôi tối đa hóa ROI bằng cách sử dụng AI tạo sinh để loại bỏ chi phí vận hành thừa, mang đến giải pháp cấp doanh nghiệp với mức giá cạnh tranh."
+      },
+      "speedToMarket": {
+        "title": "Tăng tốc đưa sản phẩm ra thị trường",
+        "description": "Quy trình Agile Factory ứng dụng AI của chúng tôi rút ngắn chu kỳ phát triển 40%, triển khai giải pháp sẵn sàng sản xuất chỉ trong vài tuần thay vì vài tháng."
+      },
+      "quality": {
+        "title": "Chất lượng cấp doanh nghiệp",
+        "description": "Tiêu chuẩn ISO/GDPR toàn cầu được củng cố bởi kiểm thử tự động hóa bằng AI. Điểm hài lòng 98% trên hơn 50 dự án toàn cầu thành công."
+      },
+      "scalability": {
+        "title": "Khả năng mở rộng vô hạn",
+        "description": "Kiến trúc điện toán đám mây (AWS/Azure) bền vững với tương lai, được thiết kế để mở rộng dễ dàng từ MVP đến hàng triệu người dùng."
+      }
+    }
+  },
+  "solutions": {
+    "eyebrow": "Cách chúng tôi thực hiện",
+    "title": "Giải pháp",
+    "description": "Chúng tôi giúp thương hiệu mở rộng quy mô với phần mềm hiện đại, AI và các chương trình chuyển đổi số mang lại kết quả đo lường được."
+  },
+  "partnerMarquee": {
+    "eyebrow": "Đối tác & Khách hàng tin cậy",
+    "title": "Được các doanh nghiệp trên toàn thế giới tin tưởng"
+  },
+  "trustedPartners": {
+    "badge": "Đối tác",
+    "title": "Được các doanh nghiệp lớn và tập đoàn hàng đầu tin tưởng.",
+    "description": "Chúng tôi là đối tác kỹ thuật chiến lược của các tập đoàn ICT và Viễn thông hàng đầu Việt Nam. Từ hạ tầng quy mô quốc gia đến các dự án chuyển đổi số phức tạp, chúng tôi mang lại chất lượng đạt chuẩn doanh nghiệp cao nhất."
+  },
+  "testimonials": {
+    "eyebrow": "Đánh giá khách hàng",
+    "title": "Đánh giá thực tế từ Clutch và các đối tác doanh nghiệp.",
+    "reviewsLabel": "Hơn 10 đánh giá",
+    "previousLabel": "Đánh giá trước",
+    "nextLabel": "Đánh giá tiếp theo",
+    "goToLabel": "Đến đánh giá {number}",
+    "items": {
+      "leoPham": {
+        "quote": "Xây dựng một nền tảng tích hợp Gen-AI như GenieTeach đòi hỏi những áp lực kỹ thuật rất đặc thù. Chúng tôi không chỉ cần một nhà cung cấp; chúng tôi cần một đối tác sản phẩm thực sự, và đó chính xác là những gì chúng tôi tìm thấy ở Infinilab. Điều làm họ khác biệt là khả năng thực thi sát sao. Từ tư vấn ban đầu đến thiết kế hạ tầng AI và duy trì vận hành, Infinilab luôn đồng hành cùng GenieTeach ở mọi giai đoạn. Hiếm có đội ngũ nào xem sản phẩm của bạn như của chính họ - họ chính là nền tảng cho thành công của chúng tôi.",
+        "name": "Leo Phạm",
+        "role": "CEO của Unikom & GenieTeach"
+      },
+      "thuyNguyen": {
+        "quote": "Kiến trúc AI và nhịp độ triển khai của họ đã giúp chúng tôi ra mắt một ứng dụng toàn cầu với sự tự tin và tăng trưởng đo lường được. Đội ngũ kỹ thuật của Infinilab gắn bó sâu sát với quy trình làm việc của chúng tôi, xử lý mọi thứ từ lập kế hoạch sprint đến triển khai sản phẩm. Chất lượng và tốc độ bàn giao vượt xa mong đợi của chúng tôi.",
+        "name": "Thùy Nguyễn",
+        "role": "Phó Giám đốc Sản phẩm, EduShine"
+      },
+      "sonTran": {
+        "quote": "Một sự kết hợp hiếm có giữa năng lực kỹ thuật xuất sắc và tư vấn chiến lược doanh nghiệp. Infinilab không chỉ xây dựng đúng những gì chúng tôi yêu cầu — họ còn thách thức các giả định của chúng tôi và giúp chúng tôi đạt được một kiến trúc tốt hơn nhiều. Chiều sâu kỹ thuật của họ về hạ tầng đám mây và tích hợp AI thực sự đẳng cấp thế giới.",
+        "name": "Sơn Trần",
+        "role": "CTO, Hecta Labs"
+      }
+    }
+  }
+}

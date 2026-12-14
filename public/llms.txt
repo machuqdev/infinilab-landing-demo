@@ -1,0 +1,36 @@
+# Infinilab
+
+> Global AI-Powered Software Engineering & Enterprise Blockchain Solutions.
+
+Infinilab is a premier technology consulting and software engineering firm specializing in cutting-edge Artificial Intelligence (Generative AI, Agentic Workflows, Machine Learning), Enterprise Blockchain & Smart Contracts, High-Scale Web & Mobile Applications, IoT Ecosystems, and Interactive Game Development.
+
+- Website: https://infinilab.vn
+- Contact Email: contact@infinilab.asia
+- Headquarters: Hà Nội, Việt Nam (Serving Global Clients across North America, APAC, and Europe)
+
+## Core Capabilities & Services
+
+- [AI & Machine Learning Solutions](https://infinilab.vn/solutions/ai): Custom LLM integrations, retrieval-augmented generation (RAG), autonomous AI agents, computer vision, and predictive analytics.
+- [AI Automation](https://infinilab.vn/solutions/ai-automation): Enterprise workflow automation, intelligent document processing, and AI customer service bots.
+- [Blockchain & Web3 Engineering](https://infinilab.vn/solutions/blockchain): Layer-1/Layer-2 smart contract development, DeFi protocols, NFT marketplaces, decentralized identity (DID), and security audits.
+- [Web Application Development](https://infinilab.vn/solutions/web): High-performance SaaS platforms, Next.js / React microfrontends, cloud-native architectures, and robust APIs.
+- [Mobile App Development](https://infinilab.vn/solutions/mobile): Native (iOS/Android) and cross-platform (Flutter, React Native) enterprise and consumer mobile applications.
+- [Game Development](https://infinilab.vn/solutions/game-development): Unity and Unreal Engine 2D/3D games, casual gaming, WebGL experiences, and gamified applications.
+- [IoT & Embedded Systems](https://infinilab.vn/solutions/iot): Smart device telemetry, IoT cloud platforms, edge computing, and hardware-software integration.
+- [Startup Hub & MVP Acceleration](https://infinilab.vn/solutions/startup): Fast-track MVP builds, product architecture, and venture incubation.
+
+## Industries Served
+
+- [Banking & Financial Services](https://infinilab.vn/industries/banking-finance): Fintech, algorithmic compliance, payment gateways, and fraud detection.
+- [Retail & E-Commerce](https://infinilab.vn/industries/retail): Omnichannel platforms, personalized AI recommendation engines, and inventory management.
+- [Education & EdTech](https://infinilab.vn/industries/education): Interactive learning management systems (LMS), AI tutoring assistants, and gamified assessments.
+- [Transportation & Logistics](https://infinilab.vn/industries/transportation): Fleet management systems, route optimization, and supply chain tracking.
+- [Beauty & Wellness](https://infinilab.vn/industries/beauty-wellness): Booking platforms, virtual try-on solutions, and customer loyalty applications.
+
+## Full Documentation & Context
+
+For full documentation and comprehensive case studies, visit:
+- [Full LLM Context (llms-full.txt)](https://infinilab.vn/llms-full.txt)
+- [Case Studies](https://infinilab.vn/case-studies)
+- [Company Profile](https://infinilab.vn/company/about)
+- [Contact Engineering Team](https://infinilab.vn/contact)

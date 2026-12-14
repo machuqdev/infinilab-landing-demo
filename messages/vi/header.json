@@ -1,0 +1,33 @@
+{
+  "solutionsMenu": {
+    "servicesLabel": "Dịch vụ",
+    "challengesLabel": "Bài toán doanh nghiệp",
+    "industryLabel": "Lĩnh vực trọng tâm",
+    "challenges": {
+      "digitalTransformation": "Chuyển đổi số",
+      "security": "Bảo mật",
+      "automation": "Tự động hóa",
+      "efficiency": "Tối ưu hiệu suất"
+    },
+    "industries": {
+      "bankingFinance": "Ngân hàng & Tài chính",
+      "beautyWellness": "Làm đẹp & Chăm sóc sức khỏe",
+      "education": "Giáo dục & Phổ thông",
+      "retail": "Bán lẻ & Thương mại điện tử",
+      "transportation": "Vận tải & Logistics"
+    }
+  },
+  "companyMenu": {
+    "exploreLabel": "Khám phá",
+    "partnershipsLabel": "Đối tác nền tảng",
+    "links": {
+      "about": "Về chúng tôi",
+      "whyUs": "Vì sao chọn chúng tôi",
+      "team": "Đội ngũ Infinilab",
+      "careers": "Tuyển dụng"
+    }
+  },
+  "clientSupport": "Hỗ trợ khách hàng",
+  "clientSupportMobile": "Hỗ trợ khách hàng",
+  "phone": "(+84) 39-340-8989"
+}

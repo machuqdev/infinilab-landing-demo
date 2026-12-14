@@ -1,0 +1,229 @@
+{
+  "overview": {
+    "hero": {
+      "eyebrow": "INDUSTRIES",
+      "title": "Sector-Specific Engineering. Global Impact.",
+      "description": "Engineering Digital Excellence Across Your Domain at AI Speed. We don't just write code; we master your business logic.",
+      "ctaText": "Get a Free Consultation"
+    },
+    "intro": {
+      "title": "Digital Transformation Tailored to Your Industry.",
+      "paragraph1": "Since 2018, Infinilab has bridged the gap between bold ideas and market-leading reality. We combine youthful innovation with enterprise-grade precision to solve the unique challenges of your sector. By integrating AI-accelerated workflows, we deliver high-performance solutions 40% faster than traditional firms, ensuring your business stays ahead of the technology curve.",
+      "paragraph2": "We don't just 'outsource' — we act as your Strategic Technology Partner. Our team has successfully delivered 50+ global projects, giving us the deep domain expertise needed to build scalable, secure, and future-proof ecosystems for your specific marketplace."
+    },
+    "items": {
+      "manufacturing": {
+        "title": "Industry Manufacturing",
+        "description": "Whether it's maintaining your IoT or ensuring your ERP system is properly updated, let Infinilab keep your shop humming and IT you can grow with."
+      },
+      "transportation": {
+        "title": "Transportation & Logistics",
+        "description": "As a distributor, you make things that serve a distinct purpose, things that have to be available, shipped and delivered on time."
+      },
+      "healthcare": {
+        "title": "Healthcare",
+        "description": "Give your healthcare agency an edge in today's competitive market by working with the region's best IT solutions provider — Infinilab."
+      },
+      "banking": {
+        "title": "Banks & Insurance",
+        "description": "With a separate division dedicated to the financial industry, Infinilab provides deep expertise for community banks and credit unions."
+      },
+      "consulting": {
+        "title": "Consulting Providers",
+        "description": "If your computer network is less than stable, frequent downtime means slow transactions, missed deadlines, and lost sales."
+      },
+      "nonProfit": {
+        "title": "Non Profit",
+        "description": "With scalable, cost-effective plans, we handle the tech — from strategy to maintenance to support — so you can focus on your mission."
+      },
+      "telemedicine": {
+        "title": "Telemedicine",
+        "description": "Healthcare is broken. Fix it by building a better virtual solution with a telehealth app or a web platform."
+      },
+      "dating": {
+        "title": "Dating Apps",
+        "description": "It's hard to find your second half, but building a dating app shouldn't be."
+      },
+      "fintech": {
+        "title": "Fintech",
+        "description": "Fintech projects are strict. We bring our innovative approach to it."
+      }
+    },
+    "learnMore": "Learn more",
+    "ctaCard": {
+      "title": "Don't see your industry?",
+      "text": "This list is not comprehensive.",
+      "link": "Let us learn more",
+      "tail": "and share our experience with your industry."
+    },
+    "whyDomain": {
+      "title": "Why Domain-Specific Engineering Is Critical",
+      "description": "Generic software rarely survives contact with the specific compliance rules, workflows, and edge cases of a real industry. We pair engineers with domain context — not just a tech stack — so what we ship actually fits how your business runs.",
+      "item1": {
+        "title": "Compliance-Aware by Default",
+        "description": "From HIPAA-adjacent healthcare workflows to financial data handling, we design with your industry's regulatory reality in mind from day one."
+      },
+      "item2": {
+        "title": "Faster, Because We've Seen It Before",
+        "description": "Deep domain experience means fewer discovery surprises — we know the questions to ask before they become expensive mistakes."
+      },
+      "item3": {
+        "title": "Built to Fit How You Actually Work",
+        "description": "Software modeled on your real operational workflows, not a generic template retrofitted to your business."
+      }
+    }
+  },
+  "shell": {
+    "eyebrow": "INDUSTRIES",
+    "ctaText": "Get a Free Consultation",
+    "focusEyebrow": "FOCUS",
+    "heroDescription": "Insightful and reliable managed IT services for a productive and effective business.",
+    "focusParagraph": "You've got orders to fill, deadlines to meet, and clients to keep happy. Why spend your time and resources worrying over your IT infrastructure? With the right managed service provider, you can rest easy that all your daily IT tasks are covered — so you can focus on getting the job done. At Infinilab, we understand the unique demands of your industry, whether it's maintaining your IoT or ensuring your core systems are properly patched and updated. Let us help you keep things running and create an IT infrastructure plan you can grow on.",
+    "partnerSectionTitle": "Your local IT partner, on-site and on-call",
+    "partnerParagraph1": "Infinilab offers our clients the best of both worlds: locally based engineers, service staff, and vCIOs (virtual Chief Information Officers) who manage your account and service calls, backed up by a national network of highly trained techs. Your business will be covered by US-based, certified service techs at any hour.",
+    "partnerParagraph2": "Your local, dedicated vCIO will conduct strategic assessments, gap analysis, and project management for your IT. They ensure our clients have the right network capacity, hardware/software, and cybersecurity solutions they need to fulfill your company's needs, wherever your team works.",
+    "midSectionTitle": "IT services, delivered at scale",
+    "midSectionParagraphLeft": "How much time do you spend fixing systems when they break? How much productivity do you lose due to slow, or bad connections? Infinilab can help you resolve the issues that are interfering with your productivity.",
+    "midSectionParagraphRight": "Our local service techs can be on-site when needed, handling installations and maintenance. We do the job right the first time, setting your company up with the hardware, software, and networking solutions that seamlessly integrate all your tech.",
+    "checklistTitle": "Our IT services for your industry",
+    "checklist": {
+      "item1": "US-based, 24/7 help desk",
+      "item2": "System design and networking",
+      "item3": "Software license management",
+      "item4": "Hardware procurement and inventory",
+      "item5": "Cabling and phone systems",
+      "item6": "On-site systems maintenance",
+      "item7": "Cloud backup and disaster recovery",
+      "item8": "NIST and CMMC compliant cybersecurity stack"
+    },
+    "ctaTitle": "Cut costs while you improve your productivity",
+    "ctaDescription": "With our managed service packages, we'll handle all the headaches for you. No more spending hours on the phone, playing vendor roulette while your systems are down. We've got you."
+  },
+  "pages": {
+    "bankingFinance": {
+      "name": "Banking & Finance",
+      "heroDescription": "Enterprise-grade digital banking, secure fintech infrastructure, and compliant payment rails built for financial institutions.",
+      "focusEyebrow": "FINANCIAL PRECISION",
+      "focusParagraph": "In banking and finance, security and uptime are non-negotiable. Infinilab engineers high-throughput transaction processing systems, automated AML/KYC pipelines, and modern mobile banking apps that comply with international financial standards.",
+      "partnerSectionTitle": "Your Strategic Technology Partner in FinTech",
+      "partnerParagraph1": "We provide end-to-end engineering for community banks, credit unions, and high-growth fintechs. From core banking integration to biometric mobile security, we protect client assets with military-grade encryption.",
+      "partnerParagraph2": "Our dedicated compliance engineers ensure your architecture satisfies strict financial regulatory guidelines including PCI-DSS, SOC 2, and GDPR.",
+      "midSectionTitle": "Digital Banking Infrastructure at Scale",
+      "midSectionParagraphLeft": "Are legacy mainframes slowing down your digital transformation? We modernize core financial systems into agile, cloud-native microservices.",
+      "midSectionParagraphRight": "Real-time fraud detection, automated reconciliation, and instant settlement integrations empower your institution to lead in the digital era.",
+      "checklistTitle": "Our FinTech & Banking Capabilities",
+      "checklist": {
+        "item1": "Core Banking API Integrations",
+        "item2": "Biometric Authentication (FaceID/Fingerprint)",
+        "item3": "Automated eKYC & Anti-Money Laundering (AML)",
+        "item4": "High-Throughput Payment Gateways",
+        "item5": "PCI-DSS & SOC 2 Compliant Architectures",
+        "item6": "Smart Contract Financial Instruments",
+        "item7": "Real-Time Transaction Ledgering",
+        "item8": "24/7 Threat Monitoring & SOC Operations"
+      },
+      "ctaTitle": "Modernize Your Financial Infrastructure Today",
+      "ctaDescription": "Partner with engineers who understand the mission-critical demands of banking and finance."
+    },
+    "beautyWellness": {
+      "name": "Beauty & Wellness",
+      "heroDescription": "Digital booking platforms, personalized eCommerce, and client loyalty ecosystems tailored for beauty, spa, and wellness brands.",
+      "focusEyebrow": "EXPERIENCE & RETENTION",
+      "focusParagraph": "The beauty and wellness industry thrives on personalized client experiences. We build seamless appointment booking systems, AI skin diagnostics, and omnichannel loyalty programs that keep clients returning.",
+      "partnerSectionTitle": "Empowering Salons, Spas, and Wellness Chains",
+      "partnerParagraph1": "From boutique spas to international salon chains, Infinilab builds custom software that streamlines staff scheduling, inventory replenishment, and customer relationship management.",
+      "partnerParagraph2": "Engage clients with automated SMS/email reminders, personalized treatment recommendations, and frictionless mobile checkouts.",
+      "midSectionTitle": "Streamline Booking, Maximize Chair Utilization",
+      "midSectionParagraphLeft": "Eliminate no-shows with intelligent deposit workflows, automatic calendar sync, and real-time appointment availability across all digital channels.",
+      "midSectionParagraphRight": "Integrated POS systems track retail product sales, stylist commissions, and customer loyalty rewards in a unified dashboard.",
+      "checklistTitle": "Tailored Solutions for Beauty & Wellness",
+      "checklist": {
+        "item1": "Real-Time Multi-Location Appointment Scheduling",
+        "item2": "Automated SMS/WhatsApp Booking Reminders",
+        "item3": "Staff Commission & Shift Management",
+        "item4": "Omnichannel Retail POS & Inventory Sync",
+        "item5": "AI-Powered Skin & Treatment Recommendations",
+        "item6": "VIP Membership & Subscription Packages",
+        "item7": "Integrated Digital Gift Cards & Vouchers",
+        "item8": "Customer Feedback & Review Management"
+      },
+      "ctaTitle": "Elevate Your Beauty & Wellness Brand",
+      "ctaDescription": "Deliver unforgettable digital experiences for your clients while automating day-to-day salon operations."
+    },
+    "education": {
+      "name": "Education & K-12",
+      "heroDescription": "Interactive learning management systems (LMS), virtual classrooms, and student data platforms empowering modern educators.",
+      "focusEyebrow": "EDTECH INNOVATION",
+      "focusParagraph": "Education is evolving beyond the physical classroom. We engineer engaging EdTech platforms, automated grading assistants, and school administrative portals that make learning accessible and inspiring for students of all ages.",
+      "partnerSectionTitle": "Your Technology Partner for Modern Learning",
+      "partnerParagraph1": "Infinilab works with schools, universities, and EdTech startups to build scalable e-learning platforms featuring interactive video lessons, real-time quizzes, and adaptive learning paths.",
+      "partnerParagraph2": "Protect student privacy with FERPA/COPPA-compliant data architectures, role-based access for parents and teachers, and secure cloud storage.",
+      "midSectionTitle": "Empowering Teachers, Engaging Students",
+      "midSectionParagraphLeft": "Reduce administrative burdens with automated attendance, gradebook management, and parental communication tools.",
+      "midSectionParagraphRight": "AI-assisted feedback and gamified learning modules keep students motivated and help educators identify learning gaps early.",
+      "checklistTitle": "Our EdTech & School Capabilities",
+      "checklist": {
+        "item1": "Custom Learning Management Systems (LMS)",
+        "item2": "Interactive Live & On-Demand Virtual Classrooms",
+        "item3": "Automated Quizzes & AI Grading Assistants",
+        "item4": "Student Information Systems (SIS)",
+        "item5": "Parent-Teacher Communication Portals",
+        "item6": "Adaptive Learning Algorithms",
+        "item7": "COPPA & FERPA Compliant Security",
+        "item8": "Digital Certification & Credentialing"
+      },
+      "ctaTitle": "Shape the Future of Education",
+      "ctaDescription": "Build next-generation learning platforms that inspire students and empower educators globally."
+    },
+    "retail": {
+      "name": "Retail & eCommerce",
+      "heroDescription": "High-conversion headless commerce, omnichannel POS sync, and intelligent inventory management for modern retail enterprises.",
+      "focusEyebrow": "COMMERCE AT SCALE",
+      "focusParagraph": "Modern retail demands flawless synchronization between online storefronts and physical stores. Infinilab builds lightning-fast commerce engines, real-time inventory trackers, and AI recommendation systems that turn visitors into loyal customers.",
+      "partnerSectionTitle": "Unified Commerce for Ambitious Retailers",
+      "partnerParagraph1": "We engineer headless commerce platforms that load in milliseconds, handle massive flash sales, and integrate seamlessly with your ERP, warehouse, and shipping carriers.",
+      "partnerParagraph2": "Bridge offline and online shopping with unified loyalty accounts, in-store pickup (BOPIS) workflows, and contactless mobile checkouts.",
+      "midSectionTitle": "Built for Peak Traffic and Omnichannel Growth",
+      "midSectionParagraphLeft": "Say goodbye to website crashes during seasonal promotions. Our cloud-native platforms scale automatically to support millions of concurrent shoppers.",
+      "midSectionParagraphRight": "AI-powered product recommendations and dynamic pricing engines help maximize average order value and inventory turnover.",
+      "checklistTitle": "Our Retail & eCommerce Capabilities",
+      "checklist": {
+        "item1": "Headless Storefronts (Sub-Second Load Times)",
+        "item2": "Real-Time Omnichannel Inventory Sync",
+        "item3": "Multi-Carrier Shipping & Fulfillment Integration",
+        "item4": "AI Product Recommendations & Search",
+        "item5": "Point-of-Sale (POS) System Integration",
+        "item6": "Multi-Currency & Global Payment Gateways",
+        "item7": "Customer Loyalty & Subscription Management",
+        "item8": "Automated Returns & Exchanges Portal"
+      },
+      "ctaTitle": "Scale Your Retail Enterprise Today",
+      "ctaDescription": "Deliver seamless shopping experiences that drive revenue growth across every channel."
+    },
+    "transportation": {
+      "name": "Transportation & Logistics",
+      "heroDescription": "Real-time fleet tracking, intelligent route optimization, and automated dispatch platforms for logistics and supply chain operators.",
+      "focusEyebrow": "FLEET & SUPPLY CHAIN",
+      "focusParagraph": "Timely delivery and route efficiency define supply chain success. Infinilab develops real-time GPS tracking systems, automated driver dispatch apps, and warehouse management portals that minimize fuel costs and eliminate delivery delays.",
+      "partnerSectionTitle": "Intelligent Logistics Engineering",
+      "partnerParagraph1": "We build custom dispatch and telematics software that gives fleet managers complete visibility over vehicle locations, driver performance, and shipment status.",
+      "partnerParagraph2": "Integrate seamlessly with electronic logging devices (ELD), barcode scanning hardware, and global customs systems for frictionless cross-border transit.",
+      "midSectionTitle": "Optimize Routes, Reduce Empty Miles",
+      "midSectionParagraphLeft": "Our AI-powered route optimization algorithms factor in traffic, weather, and vehicle capacity to calculate the most cost-effective routes.",
+      "midSectionParagraphRight": "Automated proof-of-delivery (e-POD) with digital signatures and photo capture ensures transparency and faster invoice settlements.",
+      "checklistTitle": "Logistics & Fleet Capabilities",
+      "checklist": {
+        "item1": "Real-Time GPS Fleet Tracking & Telematics",
+        "item2": "AI-Powered Dynamic Route Optimization",
+        "item3": "Driver Mobile Applications (iOS & Android)",
+        "item4": "Automated Dispatch & Load Assignment",
+        "item5": "Electronic Proof of Delivery (e-POD)",
+        "item6": "Warehouse Management & Barcode Scanning",
+        "item7": "Freight Rate Calculation & Invoicing",
+        "item8": "Predictive Vehicle Maintenance Alerts"
+      },
+      "ctaTitle": "Accelerate Your Logistics Operations",
+      "ctaDescription": "Equip your fleet with smart digital tools that cut operational costs and deliver on time, every time."
+    }
+  }
+}

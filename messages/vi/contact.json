@@ -1,0 +1,52 @@
+{
+  "badge": "Liên hệ chúng tôi",
+  "titleLine1": "Kiến Tạo Tương Lai Cùng Kỹ Thuật",
+  "titleLine2": "Tăng Tốc Bằng AI.",
+  "description": "Bạn có bài toán kỹ thuật cần giải quyết? Đội ngũ chuyên gia của chúng tôi sẽ gửi lộ trình chi tiết và ước tính dự án trong vòng <hours>24 giờ</hours>.",
+  "callUs": "Hotline: (+84) 39-340-8989",
+  "hero": {
+    "eyebrow": "Liên hệ",
+    "title": "Chúng tôi sẵn sàng đồng hành cùng bạn",
+    "description": "Bạn có bài toán kỹ thuật cần giải quyết? Đội ngũ chuyên gia của chúng tôi sẽ gửi lộ trình chi tiết và ước tính dự án trong vòng 24 giờ."
+  },
+  "benefitsHeading": "Lợi ích khi hợp tác:",
+  "benefits": {
+    "productivity": { "label": "Hiệu Suất Vượt Trội Với AI:", "description": "Tăng tốc chu kỳ phát triển nhanh hơn tới 40 lần nhờ bộ công cụ AI độc quyền." },
+    "precision": { "label": "Chuẩn Mực Doanh Nghiệp:", "description": "Tuân thủ tiêu chuẩn ISO/GDPR quốc tế từ đội ngũ hơn 5 năm kinh nghiệm phục vụ thị trường Mỹ, Úc." },
+    "scaling": { "label": "Mở Rộng Minh Bạch:", "description": "Bàn giao 100% quyền sở hữu mã nguồn với mô hình chi phí linh hoạt theo hiệu quả đầu ra." }
+  },
+  "nextStepsHeading": "Quy trình làm việc tiếp theo?",
+  "nextSteps": {
+    "discovery": { "title": "Khảo Sát Nhu Cầu:", "description": "Buổi trao đổi chuyên sâu 30 phút để xác định chính xác mục tiêu." },
+    "roadmap": { "title": "Lộ Trình Chiến Lược:", "description": "Thiết kế kiến trúc giải pháp và báo giá trọn gói minh bạch." },
+    "kickoff": { "title": "Triển Khai Nhanh Chóng:", "description": "Tích hợp đội ngũ liền mạch và bắt đầu dự án ngay lập tức." }
+  },
+  "form": {
+    "heading": "Đăng Ký Tư Vấn Miễn Phí",
+    "firstName": "Tên",
+    "firstNamePlaceholder": "Văn A",
+    "lastName": "Họ",
+    "lastNamePlaceholder": "Nguyễn",
+    "company": "Tên công ty / Tổ chức",
+    "companyPlaceholder": "Doanh nghiệp của bạn",
+    "email": "Email công việc",
+    "emailPlaceholder": "you@company.com",
+    "phone": "Số điện thoại",
+    "phonePlaceholder": "",
+    "servicesLabel": "Bạn Quan Tâm Đến Giải Pháp Nào?",
+    "servicesPlaceholder": "Chọn giải pháp phù hợp",
+    "servicesOptions": {
+      "web": "Phát triển Ứng dụng Web",
+      "mobile": "Phát triển Ứng dụng Di động",
+      "aiAutomation": "AI & Tự động hóa thông minh",
+      "blockchain": "Blockchain & Web3",
+      "other": "Giải pháp khác"
+    },
+    "message": "Nội dung cần tư vấn",
+    "messagePlaceholder": "Để chúng tôi hỗ trợ tốt nhất, vui lòng mô tả sơ bộ về dự án hoặc bài toán của bạn...",
+    "submit": "Gửi Yêu Cầu Tư Vấn",
+    "submitting": "Đang gửi...",
+    "successMessage": "Cảm ơn bạn! Chúng tôi đã nhận được thông tin và sẽ phản hồi sớm nhất.",
+    "genericError": "Đã có lỗi xảy ra. Vui lòng thử lại sau."
+  }
+}

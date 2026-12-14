@@ -1,0 +1,26 @@
+{
+  "badge": "Tech News & Research Insights",
+  "title": "Tech News & Industry Insights",
+  "subtitle": "Discover cutting-edge analyses on AI, Blockchain, Cloud Computing, and emerging technology trends from Infinilab.",
+  "featuredBadge": "Featured Article",
+  "readArticle": "Read Article",
+  "allCategories": "All Topics",
+  "allNews": "All Articles",
+  "searchPlaceholder": "Search by title, topic, keyword, author...",
+  "noResults": "No articles found matching your query",
+  "clearFilter": "Clear search filters",
+  "publishedAt": "Published",
+  "readingTime": "Reading time",
+  "views": "views",
+  "backToNews": "Back to all articles",
+  "author": "Author",
+  "share": "Share article",
+  "tableOfContents": "Table of Contents",
+  "relatedPosts": "Related Articles",
+  "newsletter": {
+    "title": "Subscribe to our Tech Newsletter",
+    "desc": "Get weekly deep-dive reports on AI & Web3 directly in your inbox.",
+    "placeholder": "Enter your business email...",
+    "btn": "Subscribe Now"
+  }
+}

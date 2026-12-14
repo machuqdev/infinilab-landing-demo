@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "industries": "Industries",
+    "company": "Company",
+    "caseStudies": "Case studies",
+    "news": "News",
+    "contact": "Contact",
+    "contactUs": "Contact Us",
+    "viewAll": "View all",
+    "careers": "Careers",
+    "login": "Sign in",
+    "register": "Register"
+  },
+  "cta": {
+    "learnMore": "Learn more",
+    "contactUs": "Contact Us",
+    "getInTouch": "Get in touch",
+    "getConsultation": "Get a Free Consultation",
+    "scheduleConsultation": "Schedule a consultation",
+    "scheduleFreeConsultation": "Schedule a Free Consultation"
+  },
+  "social": {
+    "reviewedOn": "Reviewed on",
+    "clutch": "Clutch",
+    "reviewsCount": "10+ reviews"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "vi": "Tiếng Việt"
+  }
+}

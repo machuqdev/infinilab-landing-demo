@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Product Ecosystem & AI Agents | Infinilab",
+    "description": "Explore all 14 digital transformation product platforms and the autonomous AI Agent ecosystem powered by Infinilab."
+  },
+  "hero": {
+    "badge": "INFINILAB PRODUCT ECOSYSTEM",
+    "title": "14 Enterprise Product Platforms & Autonomous AI Agents",
+    "subtitle": "From unified enterprise operations (ERP, HRM, CRM) and smart education & healthcare to 3D Digital Twin, GIS port monitoring, and specialized AI Agents.",
+    "ctaPrimary": "Explore 14 Products",
+    "ctaAgents": "AI Agent Ecosystem",
+    "ctaConsult": "Request a Live Demo"
+  },
+  "overview": {
+    "totalLabel": "Total Product Platforms",
+    "totalValue": "14",
+    "totalSub": "Core digital transformation suites",
+    "aiLabel": "AI Agent Ecosystem",
+    "aiValue": "GBN & AI",
+    "aiSub": "Multi-task autonomous intelligence",
+    "sectorsLabel": "Industry Verticals",
+    "sectorsValue": "5+",
+    "sectorsSub": "Enterprise, Education, Healthcare, Smart Gov, Logistics",
+    "deployLabel": "Deployment Models",
+    "deployValue": "Cloud / On-Prem",
+    "deploySub": "Flexible enterprise-grade security"
+  },
+  "filters": {
+    "searchPlaceholder": "Search products (ERP, HRM, Digital Twin, LMS, AI Agent...)",
+    "all": "All (14)",
+    "enterprise": "Enterprise & Operations",
+    "smartCity": "Smart City, GIS & Infrastructure",
+    "eduHealth": "Education & Healthcare",
+    "profile": "Company Profile"
+  },
+  "catalog": {
+    "eyebrow": "PRODUCT PORTFOLIO",
+    "title": "Complete Overview of 14 Product Suites",
+    "subtitle": "Select any product to inspect its functional modules, technical architecture, business impact, and presentation decks.",
+    "viewDetail": "View Details",
+    "openPlatform": "Launch Platform",
+    "slideVi": "Deck VIE",
+    "slideEn": "Deck ENG",
+    "modulesCount": "core modules",
+    "emptyTitle": "No matching products found",
+    "emptyDesc": "Try adjusting your search query or switching category filters."
+  },
+  "aiAgents": {
+    "badge": "DEDICATED SHOWCASE • AI AGENT & GBN SERIES",
+    "title": "Autonomous AI Agent Ecosystem",
+    "subtitle": "Purpose-built enterprise AI Agents operating 24/7 across your data and workflows — featuring the flagship GBN AI Agent duo alongside Infinilab Multi-Agent systems.",
+    "gbnTag": "GBN FLAGSHIP AGENT",
+    "architectureTitle": "AI Agent Execution Architecture",
+    "ctaConsult": "Consult on AI Agent Integration"
+  },
+  "detail": {
+    "breadcrumbHome": "Home",
+    "breadcrumbProducts": "Products",
+    "backToCatalog": "Back to 14 Products Overview",
+    "overviewTitle": "Solution Overview",
+    "challengesTitle": "Key Business Challenges",
+    "solutionsTitle": "Core Architecture & Solution",
+    "modulesTitle": "Functional Modules & Capabilities",
+    "benefitsTitle": "Measurable Business Impact",
+    "deckTitle": "Presentation & Product Deck",
+    "deckDesc": "Preview the interactive presentation or open the full deck in a new tab.",
+    "openSlideVi": "Open Vietnamese Deck",
+    "openSlideEn": "Open English Deck",
+    "openLiveApp": "Open Live Platform",
+    "openHrmExperience": "Explore Full HRM Experience",
+    "requestDemo": "Schedule Product Demo",
+    "prevProduct": "Previous Product",
+    "nextProduct": "Next Product",
+    "relatedTitle": "Explore Other Products"
+  },
+  "cta": {
+    "title": "Ready to Transform Operations with Infinilab?",
+    "description": "Our solution architects are ready to tailor our platforms to your exact workflows and run a live demo for your team.",
+    "button": "Schedule Demo & Consultation"
+  }
+}

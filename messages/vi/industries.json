@@ -1,0 +1,229 @@
+{
+  "overview": {
+    "hero": {
+      "eyebrow": "LĨNH VỰC TRỌNG TÂM",
+      "title": "Kỹ thuật chuyên ngành. Tác động toàn cầu.",
+      "description": "Kiến tạo sự xuất sắc kỹ thuật số trong từng lĩnh vực với tốc độ của AI. Chúng tôi không chỉ viết mã nguồn; chúng tôi làm chủ nghiệp vụ kinh doanh của bạn.",
+      "ctaText": "Nhận tư vấn miễn phí"
+    },
+    "intro": {
+      "title": "Chuyển đổi số chuyên biệt theo từng ngành công nghiệp.",
+      "paragraph1": "Từ năm 2018, Infinilab đã thu hẹp khoảng cách giữa những ý tưởng táo bạo và thực tế dẫn đầu thị trường. Chúng tôi kết hợp sự sáng tạo trẻ trung với độ chính xác chuẩn doanh nghiệp để giải quyết các thách thức đặc thù trong ngành của bạn. Nhờ tích hợp quy trình tăng tốc bằng AI, chúng tôi bàn giao giải pháp hiệu năng cao nhanh hơn 40% so với các đơn vị truyền thống, đảm bảo doanh nghiệp luôn dẫn trước xu hướng công nghệ.",
+      "paragraph2": "Chúng tôi không chỉ 'gia công' — chúng tôi đóng vai trò là Đối tác Công nghệ Chiến lược. Đội ngũ của chúng tôi đã bàn giao thành công hơn 50 dự án toàn cầu, sở hữu am hiểu chuyên sâu để xây dựng các hệ sinh thái an toàn, mở rộng và vững bền cho từng phân khúc thị trường."
+    },
+    "items": {
+      "manufacturing": {
+        "title": "Sản xuất công nghiệp",
+        "description": "Dù là duy trì hệ thống IoT hay cập nhật hệ thống ERP vận hành, Infinilab luôn giữ cho dây chuyền của bạn hoạt động trơn tru với nền tảng IT mở rộng linh hoạt."
+      },
+      "transportation": {
+        "title": "Vận tải & Logistics",
+        "description": "Với tư cách nhà phân phối, hàng hóa cần được điều phối chính xác, vận chuyển an toàn và giao đúng hạn theo thời gian thực."
+      },
+      "healthcare": {
+        "title": "Y tế & Chăm sóc sức khỏe",
+        "description": "Tạo lợi thế cạnh tranh cho tổ chức y tế của bạn trên thị trường bằng cách hợp tác cùng nhà cung cấp giải pháp IT hàng đầu khu vực — Infinilab."
+      },
+      "banking": {
+        "title": "Ngân hàng & Bảo hiểm",
+        "description": "Với chuyên ban chuyên trách cho ngành tài chính, Infinilab mang đến chuyên môn sâu rộng cho các tổ chức tín dụng, bảo hiểm và ngân hàng số."
+      },
+      "consulting": {
+        "title": "Dịch vụ tư vấn chuyên nghiệp",
+        "description": "Hệ thống mạng không ổn định hay gián đoạn dịch vụ đồng nghĩa với giao dịch chậm, trễ deadline và mất đi cơ hội kinh doanh."
+      },
+      "nonProfit": {
+        "title": "Tổ chức phi lợi nhuận",
+        "description": "Với các giải pháp chi phí tối ưu và khả năng mở rộng, chúng tôi đảm nhận toàn diện mặt công nghệ từ chiến lược đến vận hành để bạn tập trung vào sứ mệnh cộng đồng."
+      },
+      "telemedicine": {
+        "title": "Khám chữa bệnh từ xa (Telehealth)",
+        "description": "Nâng cấp trải nghiệm chăm sóc sức khỏe với nền tảng web và ứng dụng khám bệnh trực tuyến bảo mật và tiện lợi."
+      },
+      "dating": {
+        "title": "Ứng dụng hẹn hò & Kết nối",
+        "description": "Tìm kiếm nửa kia có thể khó khăn, nhưng xây dựng ứng dụng kết nối cộng đồng thì hoàn toàn khả thi cùng Infinilab."
+      },
+      "fintech": {
+        "title": "Công nghệ tài chính (Fintech)",
+        "description": "Các dự án Fintech đòi hỏi quy chuẩn khắt khe. Chúng tôi mang đến cách tiếp cận đột phá, bảo mật cao và an toàn tuyệt đối."
+      }
+    },
+    "learnMore": "Tìm hiểu thêm",
+    "ctaCard": {
+      "title": "Chưa thấy ngành nghề của bạn?",
+      "text": "Danh sách trên chưa bao quát toàn bộ lĩnh vực.",
+      "link": "Chia sẻ với chúng tôi",
+      "tail": "để trao đổi kinh nghiệm chuyên sâu trong ngành của bạn."
+    },
+    "whyDomain": {
+      "title": "Vì sao kỹ thuật am hiểu chuyên ngành lại then chốt",
+      "description": "Phần mềm chung chung hiếm khi đáp ứng được các quy chuẩn tuân thủ khắt khe, quy trình làm việc và các tình huống thực tế của từng ngành. Chúng tôi ghép nối kỹ sư với ngữ cảnh ngành thực tế — không chỉ là tech stack — để sản phẩm thực sự khớp với vận hành doanh nghiệp.",
+      "item1": {
+        "title": "Sẵn sàng tuân thủ pháp lý theo mặc định",
+        "description": "Từ quy trình bảo mật dữ liệu y tế HIPAA đến bảo mật dữ liệu tài chính khắt khe, chúng tôi thiết kế bám sát thực tế pháp lý ngay từ ngày đầu."
+      },
+      "item2": {
+        "title": "Nhanh hơn nhờ kinh nghiệm thực chiến",
+        "description": "Kinh nghiệm chuyên môn sâu giúp giảm thiểu bất ngờ trong khảo sát — chúng tôi đặt đúng câu hỏi trước khi chúng trở thành sai lầm tốn kém."
+      },
+      "item3": {
+        "title": "Thiết kế chuẩn xác theo cách bạn vận hành",
+        "description": "Phần mềm được mô hình hóa theo quy trình vận hành thực tế của bạn, không phải là một bộ khung có sẵn được chắp vá gượng ép."
+      }
+    }
+  },
+  "shell": {
+    "eyebrow": "LĨNH VỰC TRỌNG TÂM",
+    "ctaText": "Nhận tư vấn miễn phí",
+    "focusEyebrow": "TRỌNG TÂM",
+    "heroDescription": "Dịch vụ IT được quản trị chuyên nghiệp, tin cậy cho một doanh nghiệp hiệu quả và năng suất cao.",
+    "focusParagraph": "Bạn có các đơn hàng cần xử lý, thời hạn cần hoàn thành và khách hàng cần làm hài lòng. Tại sao phải tốn thời gian và nguồn lực lo lắng về hạ tầng CNTT? Với đối tác quản trị dịch vụ phù hợp, bạn hoàn toàn yên tâm khi mọi tác vụ IT hàng ngày đều được đảm bảo — để bạn tập trung tạo ra kết quả. Tại Infinilab, chúng tôi thấu hiểu các yêu cầu độc đáo của ngành, từ duy trì IoT đến nâng cấp vá lỗi hệ thống lõi định kỳ.",
+    "partnerSectionTitle": "Đối tác IT tận tâm, trực tiếp và sẵn sàng hỗ trợ",
+    "partnerParagraph1": "Infinilab mang đến cho khách hàng sự kết hợp hoàn hảo: các kỹ sư, chuyên viên dịch vụ và vCIO (Giám đốc CNTT ảo) trực tiếp quản lý tài khoản và hỗ trợ tại chỗ, kết hợp với mạng lưới kỹ thuật chuyên môn cao. Doanh nghiệp của bạn sẽ được bảo vệ bởi các chuyên gia kỹ thuật đạt chuẩn bất kể thời gian nào.",
+    "partnerParagraph2": "vCIO tận tâm sẽ thực hiện đánh giá chiến lược, phân tích khoảng cách và quản lý dự án IT. Họ đảm bảo khách hàng có đủ năng lực hạ tầng mạng, phần cứng/phần mềm và các giải pháp an ninh mạng cần thiết để đáp ứng mọi mục tiêu kinh doanh.",
+    "midSectionTitle": "Dịch vụ IT triển khai ở quy mô lớn",
+    "midSectionParagraphLeft": "Bạn tốn bao nhiêu thời gian xử lý khi hệ thống gặp sự cố? Bạn mất bao nhiêu năng suất vì đường truyền chậm hoặc gián đoạn kết nối? Infinilab giúp bạn giải quyết dứt điểm các vấn đề cản trở hiệu suất làm việc.",
+    "midSectionParagraphRight": "Đội ngũ kỹ thuật viên của chúng tôi có mặt tại chỗ khi cần, xử lý cài đặt và bảo trì. Chúng tôi làm chuẩn xác ngay từ lần đầu tiên, trang bị cho doanh nghiệp giải pháp phần cứng, phần mềm và mạng tích hợp liền mạch.",
+    "checklistTitle": "Các dịch vụ IT cho ngành của bạn",
+    "checklist": {
+      "item1": "Help desk hỗ trợ kỹ thuật 24/7",
+      "item2": "Thiết kế kiến trúc hệ thống & mạng",
+      "item3": "Quản lý bản quyền phần mềm",
+      "item4": "Cung ứng và quản lý thiết bị phần cứng",
+      "item5": "Hệ thống cáp mạng & viễn thông",
+      "item6": "Bảo trì và khắc phục sự cố tại chỗ",
+      "item7": "Sao lưu đám mây & phục hồi sau thảm họa",
+      "item8": "Bảo mật an ninh mạng chuẩn NIST & CMMC"
+    },
+    "ctaTitle": "Cắt giảm chi phí đồng thời nâng cao năng suất",
+    "ctaDescription": "Với các gói dịch vụ quản trị chuyên nghiệp của chúng tôi, mọi gánh nặng kỹ thuật sẽ được giải quyết trọn gói. Không còn cảnh mất hàng giờ gọi hỗ trợ trong khi hệ thống ngưng trệ. Chúng tôi luôn đồng hành cùng bạn."
+  },
+  "pages": {
+    "bankingFinance": {
+      "name": "Ngân hàng & Tài chính",
+      "heroDescription": "Giải pháp ngân hàng số cấp doanh nghiệp, hạ tầng fintech an toàn và cổng thanh toán tuân thủ nghiêm ngặt các quy chuẩn tài chính quốc tế.",
+      "focusEyebrow": "CHUẨN MỰC TÀI CHÍNH",
+      "focusParagraph": "Trong ngành ngân hàng và tài chính, an ninh bảo mật và tính khả dụng 99.99% là yêu cầu bắt buộc. Infinilab phát triển hệ thống xử lý giao dịch thông lượng cao, quy trình eKYC/AML tự động và ứng dụng mobile banking hiện đại đáp ứng các tiêu chuẩn tài chính quốc tế.",
+      "partnerSectionTitle": "Đối tác Công nghệ Chiến lược trong Lĩnh vực FinTech",
+      "partnerParagraph1": "Chúng tôi cung cấp dịch vụ kỹ thuật toàn diện cho các ngân hàng thương mại, tổ chức tín dụng và công ty fintech tăng trưởng nhanh. Từ tích hợp Core Banking đến bảo mật sinh trắc học di động, chúng tôi bảo vệ tài sản số với mã hóa cấp quân sự.",
+      "partnerParagraph2": "Đội ngũ kỹ sư chuyên trách bảo đảm kiến trúc hệ thống luôn tuân thủ các quy định tài chính nghiêm ngặt như PCI-DSS, SOC 2 và GDPR.",
+      "midSectionTitle": "Hạ tầng Ngân hàng Số Quy mô Lớn",
+      "midSectionParagraphLeft": "Hệ thống legacy cũ kỹ đang cản trở bước tiến chuyển đổi số của bạn? Chúng tôi hiện đại hóa hệ thống tài chính lõi thành các microservice đám mây linh hoạt.",
+      "midSectionParagraphRight": "Phát hiện gian lận thời gian thực, đối soát tự động và kết nối thanh toán tức thì giúp tổ chức của bạn dẫn đầu trong kỷ nguyên tài chính số.",
+      "checklistTitle": "Năng lực Kỹ thuật FinTech & Ngân hàng của Chúng tôi",
+      "checklist": {
+        "item1": "Tích hợp API hệ thống Core Banking",
+        "item2": "Xác thực sinh trắc học (FaceID / Vân tay)",
+        "item3": "Quy trình eKYC & Phòng chống rửa tiền (AML) tự động",
+        "item4": "Cổng xử lý thanh toán thông lượng cao",
+        "item5": "Kiến trúc tuân thủ chuẩn PCI-DSS & SOC 2",
+        "item6": "Hợp đồng thông minh cho công cụ tài chính số",
+        "item7": "Sổ cái giao dịch thời gian thực minh bạch",
+        "item8": "Giám sát an ninh mạng & Vận hành SOC 24/7"
+      },
+      "ctaTitle": "Hiện đại hóa Hạ tầng Tài chính của Bạn Ngay Hôm Nay",
+      "ctaDescription": "Hợp tác cùng đội ngũ kỹ sư thấu hiểu sâu sắc các yêu cầu khắt khe và bảo mật sống còn của ngành tài chính - ngân hàng."
+    },
+    "beautyWellness": {
+      "name": "Làm đẹp & Chăm sóc Sức khỏe",
+      "heroDescription": "Nền tảng đặt lịch thông minh, thương mại điện tử chuyên biệt và hệ sinh thái khách hàng thân thiết cho các thương hiệu làm đẹp, spa và chăm sóc sức khỏe.",
+      "focusEyebrow": "TRẢI NGHIỆM & GẮN KẾT",
+      "focusParagraph": "Ngành làm đẹp và chăm sóc sức khỏe phát triển dựa trên trải nghiệm khách hàng cá nhân hóa. Chúng tôi xây dựng hệ thống đặt lịch hẹn liền mạch, chẩn đoán da bằng AI và chương trình khách hàng thân thiết đa kênh giúp tối đa hóa tỷ lệ quay lại.",
+      "partnerSectionTitle": "Đồng hành cùng Chuỗi Salon, Spa và Thẩm mỹ viện",
+      "partnerParagraph1": "Từ các spa cao cấp đến chuỗi salon toàn quốc, Infinilab xây dựng phần mềm tùy biến tối ưu hóa xếp lịch nhân viên, quản lý tồn kho mỹ phẩm và chăm sóc khách hàng tự động.",
+      "partnerParagraph2": "Gắn kết khách hàng với tin nhắn SMS/Zalo nhắc lịch tự động, gợi ý liệu trình cá nhân hóa và thanh toán di động không tiếp xúc.",
+      "midSectionTitle": "Tối ưu Đặt lịch, Nâng cao Tỷ lệ Lấp đầy Giường / Ghế",
+      "midSectionParagraphLeft": "Loại bỏ tình trạng hủy hẹn vào phút chót với quy trình đặt cọc thông minh, đồng bộ lịch tự động và hiển thị khung giờ trống theo thời gian thực trên mọi kênh số.",
+      "midSectionParagraphRight": "Hệ thống POS tích hợp theo dõi doanh số bán lẻ mỹ phẩm, hoa hồng kỹ thuật viên và điểm thưởng khách hàng trên một dashboard duy nhất.",
+      "checklistTitle": "Giải pháp Chuyên biệt cho Làm đẹp & Chăm sóc Sức khỏe",
+      "checklist": {
+        "item1": "Đặt lịch hẹn đa chi nhánh theo thời gian thực",
+        "item2": "Tự động gửi tin nhắn SMS / Zalo nhắc lịch hẹn",
+        "item3": "Quản lý ca làm việc và tính hoa hồng nhân viên",
+        "item4": "Hệ thống POS bán lẻ & Đồng bộ tồn kho đa kênh",
+        "item5": "Gợi ý phác đồ & Chăm sóc da ứng dụng AI",
+        "item6": "Gói hội viên VIP & Thuê bao định kỳ (Subscription)",
+        "item7": "Tích hợp thẻ quà tặng điện tử (E-Voucher)",
+        "item8": "Thu thập phản hồi & Quản lý đánh giá khách hàng"
+      },
+      "ctaTitle": "Nâng tầm Thương hiệu Làm đẹp & Spa của Bạn",
+      "ctaDescription": "Mang lại trải nghiệm số khó quên cho khách hàng đồng thời tự động hóa toàn bộ quy trình vận hành salon hàng ngày."
+    },
+    "education": {
+      "name": "Giáo dục & Đào tạo",
+      "heroDescription": "Hệ thống quản lý học tập (LMS), lớp học ảo tương tác và nền tảng dữ liệu học sinh phục vụ chuyển đổi số giáo dục toàn diện.",
+      "focusEyebrow": "ĐỔI MỚI SÁNG TẠO EDTECH",
+      "focusParagraph": "Giáo dục đang vượt ra ngoài ranh giới lớp học truyền thống. Chúng tôi phát triển các nền tảng EdTech cuốn hút, trợ lý chấm điểm tự động bằng AI và cổng thông tin nhà trường giúp việc học trở nên dễ tiếp cận và đầy cảm hứng cho học sinh mọi lứa tuổi.",
+      "partnerSectionTitle": "Đối tác Công nghệ cho Giáo dục Hiện đại",
+      "partnerParagraph1": "Infinilab đồng hành cùng các trường học, trường đại học và startup EdTech xây dựng nền tảng e-learning quy mô lớn với bài giảng video tương tác, bài kiểm tra thời gian thực và lộ trình học tập thích ứng.",
+      "partnerParagraph2": "Bảo vệ quyền riêng tư của học sinh với kiến trúc dữ liệu an toàn, phân quyền truy cập chặt chẽ cho phụ huynh - giáo viên và lưu trữ đám mây bảo mật.",
+      "midSectionTitle": "Trao quyền cho Giáo viên, Truyền cảm hứng cho Học sinh",
+      "midSectionParagraphLeft": "Giảm tải gánh nặng hành chính với hệ thống điểm danh tự động, quản lý sổ điểm điện tử và công cụ trao đổi trực tiếp giữa phụ huynh và nhà trường.",
+      "midSectionParagraphRight": "Phản hồi học tập hỗ trợ bởi AI và các module học tập tương tác dạng game (gamification) giúp học sinh hào hứng và giáo viên sớm phát hiện lỗ hổng kiến thức.",
+      "checklistTitle": "Năng lực EdTech & Trường học của Chúng tôi",
+      "checklist": {
+        "item1": "Hệ thống quản trị học tập (LMS) tùy biến chuyên sâu",
+        "item2": "Lớp học ảo trực tuyến tương tác cao & Video bài giảng",
+        "item3": "Hệ thống thi trắc nghiệm & Trợ lý chấm điểm bằng AI",
+        "item4": "Hệ thống quản lý thông tin học sinh (SIS)",
+        "item5": "Cổng tương tác trực tuyến Phụ huynh - Giáo viên",
+        "item6": "Thuật toán học tập thích ứng theo năng lực cá nhân",
+        "item7": "Bảo mật dữ liệu học đường chuẩn quốc tế",
+        "item8": "Cấp phát và xác thực chứng chỉ số (E-Certificate)"
+      },
+      "ctaTitle": "Định hình Tương lai Giáo dục",
+      "ctaDescription": "Xây dựng các nền tảng học tập thế hệ mới truyền cảm hứng cho học sinh và hỗ trợ toàn diện cho giáo viên."
+    },
+    "retail": {
+      "name": "Bán lẻ & Thương mại Điện tử",
+      "heroDescription": "Headless Commerce tải nhanh dưới 1 giây, đồng bộ POS đa kênh và quản lý tồn kho thông minh cho các doanh nghiệp bán lẻ hiện đại.",
+      "focusEyebrow": "BÁN LẺ QUY MÔ LỚN",
+      "focusParagraph": "Bán lẻ hiện đại đòi hỏi sự đồng bộ hoàn hảo giữa gian hàng trực tuyến và chuỗi cửa hàng vật lý. Infinilab xây dựng động cơ thương mại điện tử siêu tốc, hệ thống quản lý kho thời gian thực và công cụ gợi ý sản phẩm bằng AI biến người truy cập thành khách hàng trung thành.",
+      "partnerSectionTitle": "Thương mại Hợp nhất cho các Nhà Bán lẻ Tăng trưởng",
+      "partnerParagraph1": "Chúng tôi phát triển nền tảng Headless Commerce tải trang trong tích tắc, xử lý các đợt flash sale lưu lượng lớn và tích hợp liền mạch với ERP, kho bãi và đơn vị vận chuyển.",
+      "partnerParagraph2": "Kết nối mua sắm online và offline với tài khoản tích điểm thống nhất, quy trình mua online nhận tại cửa hàng (BOPIS) và thanh toán di động không tiếp xúc.",
+      "midSectionTitle": "Thiết kế Chịu tải Cao cho các Đợt Siêu Sale Đa Kênh",
+      "midSectionParagraphLeft": "Không còn nỗi lo sập web trong những dịp khuyến mãi lớn. Nền tảng cloud-native của chúng tôi tự động mở rộng để phục vụ hàng triệu khách hàng cùng lúc.",
+      "midSectionParagraphRight": "Gợi ý sản phẩm thông minh bằng AI và cơ chế giá linh hoạt giúp tối đa hóa giá trị đơn hàng và tốc độ luân chuyển hàng tồn kho.",
+      "checklistTitle": "Năng lực Bán lẻ & Thương mại Điện tử của Chúng tôi",
+      "checklist": {
+        "item1": "Giao diện Headless Storefronts (Tải trang dưới 1 giây)",
+        "item2": "Đồng bộ tồn kho đa kênh thời gian thực",
+        "item3": "Tích hợp đa đơn vị vận chuyển & Xử lý đơn hàng tự động",
+        "item4": "Tìm kiếm thông minh & Gợi ý sản phẩm bằng AI",
+        "item5": "Tích hợp hệ thống máy tính tiền / POS tại cửa hàng",
+        "item6": "Cổng thanh toán đa tiền tệ & Thanh toán quốc tế",
+        "item7": "Chương trình khách hàng thân thiết & Gói mua định kỳ",
+        "item8": "Cổng tự động xử lý đổi trả hàng hóa thuận tiện"
+      },
+      "ctaTitle": "Mở rộng Quy mô Doanh nghiệp Bán lẻ Ngay Hôm Nay",
+      "ctaDescription": "Mang lại trải nghiệm mua sắm mượt mà thúc đẩy tăng trưởng doanh số trên mọi kênh bán hàng."
+    },
+    "transportation": {
+      "name": "Vận tải & Logistics",
+      "heroDescription": "Giám sát đội xe thời gian thực, tối ưu hóa tuyến đường bằng AI và nền tảng điều phối vận tải tự động cho chuỗi cung ứng.",
+      "focusEyebrow": "ĐỘI XE & CHUỖI CUNG ỨNG",
+      "focusParagraph": "Giao hàng đúng hẹn và tối ưu chi phí lộ trình là yếu tố quyết định thành công của chuỗi cung ứng. Infinilab phát triển hệ thống định vị GPS thời gian thực, ứng dụng điều phối tài xế tự động và cổng quản lý kho bãi giúp giảm thiểu chi phí nhiên liệu và loại bỏ trễ chuyến.",
+      "partnerSectionTitle": "Kỹ thuật Công nghệ Logistics Thông minh",
+      "partnerParagraph1": "Chúng tôi xây dựng phần mềm điều phối và viễn trắc tùy biến giúp nhà quản lý đội xe nắm bắt chính xác vị trí phương tiện, hiệu suất tài xế và trạng thái đơn hàng.",
+      "partnerParagraph2": "Tích hợp mượt mà với thiết bị ghi nhận hành trình (ELD), máy quét mã vạch và hệ thống hải quan phục vụ vận chuyển xuyên biên giới thông suốt.",
+      "midSectionTitle": "Tối ưu Tuyến đường, Cắt giảm Số km Chạy Rỗng",
+      "midSectionParagraphLeft": "Thuật toán tối ưu hóa lộ trình bằng AI tính toán theo tình trạng giao thông, thời tiết và tải trọng phương tiện để chọn ra cung đường tiết kiệm chi phí nhất.",
+      "midSectionParagraphRight": "Xác nhận giao hàng điện tử (e-POD) với chữ ký số và ảnh chụp hiện trường bảo đảm tính minh bạch và đẩy nhanh tiến độ thanh toán hóa đơn.",
+      "checklistTitle": "Năng lực Logistics & Quản lý Đội xe",
+      "checklist": {
+        "item1": "Định vị GPS & Giám sát hành trình đội xe thời gian thực",
+        "item2": "Tối ưu hóa tuyến đường di chuyển thông minh bằng AI",
+        "item3": "Ứng dụng di động chuyên dụng cho tài xế (iOS & Android)",
+        "item4": "Tự động phân bổ chuyến và điều phối hàng hóa",
+        "item5": "Xác nhận giao hàng điện tử kèm chữ ký số (e-POD)",
+        "item6": "Quản lý kho hàng & Tích hợp máy quét mã vạch",
+        "item7": "Tính cước vận chuyển tự động & Quản lý hóa đơn",
+        "item8": "Cảnh báo bảo trì dự đoán cho phương tiện vận tải"
+      },
+      "ctaTitle": "Tăng tốc Vận hành Logistics của Doanh nghiệp",
+      "ctaDescription": "Trang bị cho đội xe công cụ số thông minh giúp cắt giảm chi phí vận hành và luôn giao hàng đúng hẹn."
+    }
+  }
+}
